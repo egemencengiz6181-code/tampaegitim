@@ -58,7 +58,7 @@ Referans, sizi tanıyan bir öğretmen veya rehber öğretmen tarafından İngil
 | Bölüm | Ek şart |
 |---|---|
 | Tıp, diş hekimliği | UCAT sınavı, mülakat (MMI), sağlık alanında deneyim |
-| Hukuk (bazı üniversiteler) | LNAT sınavı |
+| Hukuk (bazı üniversiteler) | LNAT sınavı ([İngiltere’de hukuk okumak](/blog/ingilterede-hukuk-okumak)) |
 | Oxford ve Cambridge | Bölüme özel giriş sınavları ve mülakat |
 | Matematik (bazı üniversiteler) | TMUA veya STEP gibi sınavlar |
 | Mimarlık, sanat ve tasarım | Portfolyo, bazen mülakat |

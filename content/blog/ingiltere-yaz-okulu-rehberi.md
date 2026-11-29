@@ -1,6 +1,6 @@
 ## İngiltere yaz okulu nedir?
 
-**İngiltere yaz okulları**, genellikle 7–17 yaş arası öğrencilerin yaz tatilinde 1 ila 6 hafta boyunca İngilizce derslerini spor, sanat, atölye ve gezilerle birleştirdiği yatılı programlardır. Programların büyük bölümü üniversite veya yatılı okul kampüslerinde yürütülür; öğrenciler kampüste konaklar, yemeklerini okulda yer ve 7/24 grup liderlerinin gözetiminde olur.
+**İngiltere yaz okulları**, genellikle 7–17 yaş arası öğrencilerin yaz tatilinde 1 ila 6 hafta boyunca İngilizce derslerini spor, sanat, atölye ve gezilerle birleştirdiği yatılı programlardır. Programların büyük bölümü üniversite veya yatılı okul kampüslerinde yürütülür; öğrenciler kampüste konaklar, yemeklerini okulda yer ve 7/24 grup liderlerinin gözetiminde olur. Hangi sürenin çocuğunuza uyduğunu [İngiltere yaz okulu kaç hafta olmalı?](/blog/ingiltere-yaz-okulu-kac-hafta) yazımızda anlattık.
 
 Yaz okulu, ilk yurt dışı deneyimi için en güvenli başlangıçlardan biridir. Dünyanın dört bir yanından gelen yaşıtlarıyla aynı sınıfı ve aynı yatakhaneyi paylaşan öğrenci, İngilizceyi ders dışında da kullanmak zorunda kalır; bu da konuşma özgüvenini birkaç hafta içinde belirgin şekilde artırır. Tüm program seçeneklerini [İngiltere yaz okulları](/yurtdisi-yaz-okullari/ingiltere) sayfamızda bulabilirsiniz.
 
