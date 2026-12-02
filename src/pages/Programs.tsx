@@ -45,6 +45,16 @@ const crossLinks: Record<string, { text: string; to: string; label: string }[]> 
   ],
   'yuksek-lisans:ispanya': [{ text: 'Valensiya’da İngilizce, 90 AKTS dijital iş ve pazarlama yüksek lisansları:', to: '/valensiya-politeknik-universitesi/yuksek-lisans', label: 'UPV’de Yüksek Lisans' }],
   'dil:ispanya': [{ text: 'İspanyolcayı üniversite kampüsünde öğrenip lisansa geçmek isteyenler için:', to: '/valensiya-politeknik-universitesi/ispanyolca-hazirlik-programi', label: 'UPV İspanyolca Hazırlık Programı' }],
+  'lisans:italya': [
+    { text: 'Üniversiteler, bölümler, giriş sınavları, burs ve vize tek bir yerde:', to: '/italyada-egitim', label: 'İtalya’da Eğitim Rehberi' },
+    { text: 'Ön değerlendirmeden Universitaly ve vizeye adım adım:', to: '/italyada-egitim/basvuru-sureci', label: 'İtalya Üniversite Başvuru Süreci' },
+    { text: 'İngilizce tıp ve diş hekimliği programlarının giriş sınavı:', to: '/italyada-egitim/sinavlar/imat', label: 'IMAT Sınavı Rehberi' },
+  ],
+  'yuksek-lisans:italya': [
+    { text: 'Laurea Magistrale ile Master di I/II livello farkı:', to: '/italyada-egitim/rehber/yuksek-lisans-derece-turleri', label: 'İtalya’da Yüksek Lisans Derece Türleri' },
+    { text: 'Üniversiteler, burslar ve vize için:', to: '/italyada-egitim', label: 'İtalya’da Eğitim Rehberi' },
+  ],
+  'dil:italya': [{ text: 'İtalyanca belgeyle üniversiteye geçmek isteyenler için:', to: '/italyada-egitim/sinavlar/cils-celi', label: 'CILS, CELI ve İtalyanca Dil Belgeleri' }],
   'yuksek-lisans:almanya': [{ text: 'İngilizce yüksek lisans ve MBA programları için:', to: '/almanyadaki-ozel-universiteler', label: 'Almanya’daki Özel Üniversiteler' }],
   'dil:ingiltere': [
     { text: 'Okulları ve fiyatları şehir şehir karşılaştırın:', to: '/ingiltere-dil-okullari-fiyat-listesi', label: 'İngiltere Dil Okulları Fiyat Listesi' },
@@ -637,6 +647,7 @@ export function CountryPage() {
         lead={c.tagline}
       >
         <Btn to="/basvuru" size="lg" icon="arrow">Ücretsiz danışmanlık al</Btn>
+        {c.slug === 'italya' && <Btn to="/italyada-egitim" variant="light" size="lg">İtalya’da eğitim rehberi</Btn>}
       </PageHero>
 
       <section className="section">

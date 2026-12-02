@@ -27,6 +27,10 @@
 /lisans-programlari/  /lisans-programlari  301
 /her-sey-dahil-paketler/  /her-sey-dahil-paketler  301
 
+# 2026-12-02: İtalya bölümü
+/bilgi-bankasi/imat  /italyada-egitim/sinavlar/imat  301
+/bilgi-bankasi/italya-giris-sinavlari  /italyada-egitim/sinavlar  301
+
 # Yönetim paneli: /admin altındaki istemci tarafı yollar admin.html'e proxy'lenir
 # (bilinmeyen diğer adresler Cloudflare Pages tarafından otomatik 404.html ile karşılanır)
 /admin/*  /admin.html  200

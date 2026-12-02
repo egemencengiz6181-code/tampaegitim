@@ -5,6 +5,14 @@ import { ingiltereLondraUnis } from './ingiltere-londra'
 import { ingiltereBolgeUnis } from './ingiltere-bolge'
 import { almanyaUnis } from './almanya'
 import { italyaMacaristanUnis } from './italya-macaristan'
+import { italya1Unis } from './italya-1'
+import { italya2Unis } from './italya-2'
+import { italya3Unis } from './italya-3'
+import { italya4Unis } from './italya-4'
+import { italya5Unis } from './italya-5'
+import { italya6Unis } from './italya-6'
+import { italya7Unis } from './italya-7'
+import { italya8Unis } from './italya-8'
 import { polonyaAvusturyaUnis } from './polonya-avusturya'
 import { kuzeyAmerikaUnis } from './kuzey-amerika'
 import { asyaUnis } from './asya'
@@ -15,6 +23,14 @@ export const universities: University[] = [
   ...ingiltereBolgeUnis,
   ...almanyaUnis,
   ...italyaMacaristanUnis,
+  ...italya1Unis,
+  ...italya2Unis,
+  ...italya3Unis,
+  ...italya4Unis,
+  ...italya5Unis,
+  ...italya6Unis,
+  ...italya7Unis,
+  ...italya8Unis,
   ...polonyaAvusturyaUnis,
   ...kuzeyAmerikaUnis,
   ...asyaUnis,

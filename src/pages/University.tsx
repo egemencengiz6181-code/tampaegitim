@@ -15,13 +15,19 @@ import NotFound from './NotFound'
 const formProgram = 'Üniversite'
 
 /* ---------- /universiteler/:country/:slug ---------- */
-export function UniversityPage({ country, unis }: { country: string; unis: University[] }) {
-  const { slug = '' } = useParams()
+export function UniversityPage({ country, unis, slug: slugProp }: { country: string; unis: University[]; slug?: string }) {
+  const { slug: slugParam = '' } = useParams()
+  const slug = slugProp ?? slugParam
   const u = unis.find((x) => x.country === country && x.slug === slug)
   const c = countryBySlug[country]
   if (!u || !c) return <NotFound />
   const path = universityPath(u)
-  const siblings = universitiesFor(c.slug).filter((x) => x.slug !== u.slug)
+  const allSiblings = universitiesFor(c.slug).filter((x) => x.slug !== u.slug)
+  // Çok üniversiteli ülkelerde (İtalya) önce aynı şehir, sonra aynı türdeki üniversiteler; en fazla 24 bağlantı
+  const city0 = u.city.split(/[ ,/(]/)[0]
+  const siblings = allSiblings.length > 24
+    ? [...allSiblings.filter((x) => x.city.includes(city0)), ...allSiblings.filter((x) => !x.city.includes(city0) && x.type === u.type), ...allSiblings.filter((x) => !x.city.includes(city0) && x.type !== u.type)].slice(0, 24)
+    : allSiblings
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'CollegeOrUniversity',
@@ -163,6 +169,7 @@ export function UniversityPage({ country, unis }: { country: string; unis: Unive
             <div className="related">
               <h2 className="h3">{c.loc} Diğer Üniversiteler</h2>
               <ul className="chips">{siblings.map((s) => <li key={s.slug}><Link to={universityPath(s)}>{s.name}</Link></li>)}</ul>
+              {allSiblings.length > siblings.length && <p className="muted small"><Link to={`/universiteler/${c.slug}`}>Tüm {c.name} üniversiteleri ({allSiblings.length + 1})</Link></p>}
             </div>
           )}
           <div className="related">
@@ -172,6 +179,16 @@ export function UniversityPage({ country, unis }: { country: string; unis: Unive
               {c.programs.includes('yuksek-lisans') && <li><Link to={`/yurtdisi-yuksek-lisans/${c.slug}`}>{c.loc} yüksek lisans</Link></li>}
               {priceList.filter((x) => x.country === c.slug).map((x) => <li key={x.slug}><Link to={pricePath(x)}>{titleCase(x.label)}</Link></li>)}
               <li><Link to={`/ulkeler/${c.slug}`}>{c.name} ülke rehberi</Link></li>
+              {c.slug === 'italya' && (
+                <>
+                  <li><Link to="/italyada-egitim">İtalya’da eğitim</Link></li>
+                  <li><Link to="/italyada-egitim/basvuru-sureci">İtalya üniversite başvuru süreci</Link></li>
+                  <li><Link to="/italyada-egitim/bolumler">İtalya’da bölümler</Link></li>
+                  <li><Link to="/italyada-egitim/sinavlar">İtalya giriş sınavları</Link></li>
+                  <li><Link to="/italyada-egitim/hizmetler/ogrenci-vizesi">İtalya öğrenci vizesi</Link></li>
+                  <li><Link to="/italyada-egitim/hizmetler/burs-basvurusu">DSU burs başvurusu</Link></li>
+                </>
+              )}
             </ul>
           </div>
         </div>
@@ -265,7 +282,15 @@ export function UniversitiesCountry() {
               {priceList.filter((x) => x.country === c.slug).map((x) => <li key={x.slug}><Link to={pricePath(x)}>{titleCase(x.label)}</Link></li>)}
             </ul>
           )}
-          <UniCards items={items} />
+          {items.length > 20 ? (
+            <>
+              <h2 className="h3">Devlet üniversiteleri ({items.filter((u) => u.type === 'Devlet').length})</h2>
+              <UniCards items={items.filter((u) => u.type === 'Devlet')} />
+              <h2 className="h3">Özel üniversiteler ve tasarım okulları ({items.filter((u) => u.type === 'Özel').length})</h2>
+              <UniCards items={items.filter((u) => u.type === 'Özel')} />
+            </>
+          ) : <UniCards items={items} />}
+          {c.slug === 'italya' && <p className="note"><Icon name="bolt" size={16} /> Bölüm seçimi, giriş sınavları, burs ve vize için: <Link to="/italyada-egitim">İtalya’da eğitim rehberi</Link>{' · '}<Link to="/italyada-egitim/bolumler">İtalya’da bölümler</Link>{' · '}<Link to="/italyada-egitim/sinavlar">Giriş sınavları</Link>{' · '}<Link to="/italyada-egitim/basvuru-sureci">Başvuru süreci</Link></p>}
           <p className="note"><Icon name="bolt" size={16} /> Ülke genelinde başvuru, vize ve yaşam bilgisi için: {c.programs.includes('lisans') && <><Link to={`/lisans-programlari/${c.slug}`}>{c.loc} lisans</Link>{' · '}</>}{c.programs.includes('yuksek-lisans') && <><Link to={`/yurtdisi-yuksek-lisans/${c.slug}`}>{c.loc} yüksek lisans</Link>{' · '}</>}<Link to={`/ulkeler/${c.slug}`}>{c.name} ülke rehberi</Link>{priceList.filter((x) => x.country === c.slug).map((x) => <span key={x.slug}>{' · '}<Link to={pricePath(x)}>{titleCase(x.label)}</Link></span>)}</p>
         </div>
       </section>

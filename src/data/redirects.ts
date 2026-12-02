@@ -4,6 +4,9 @@
 // Yeni bir 301 eklerken hem buraya hem public/_redirects'e ekleyin; eski adrese giden
 // iç linkleri de yeni adresle değiştirin (301 zinciri bırakmayın).
 export const redirects: Record<string, string> = {
+  // 2026-12-02: İtalya bölümü (/italyada-egitim) kuruldu; ince sınav rehberleri ayrıntılı sayfalara taşındı
+  '/bilgi-bankasi/imat': '/italyada-egitim/sinavlar/imat',
+  '/bilgi-bankasi/italya-giris-sinavlari': '/italyada-egitim/sinavlar',
   '/universite-basvuru-rehberi': '/bilgi-bankasi/universite-basvuru-rehberi',
   '/ornek-cv': '/kaynaklar/ornek-cv',
   '/ornek-niyet-mektubu-2': '/kaynaklar/ornek-niyet-mektubu',

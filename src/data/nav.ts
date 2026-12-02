@@ -17,6 +17,10 @@ const programLinks: Partial<Record<string, NavLink[]>> = {
     { label: 'Almanya’daki özel üniversiteler', to: '/almanyadaki-ozel-universiteler', note: 'YKS’siz, İngilizce eğitim' },
     { label: 'Çekya üniversiteleri', to: '/cekya-universiteleri', note: 'Çekçe ücretsiz, İngilizce uygun ücretli' },
     { label: 'Valensiya Politeknik Üniversitesi (UPV)', to: '/valensiya-politeknik-universitesi', note: 'İspanya, hazırlık yılıyla' },
+    { label: 'İtalya’da eğitim', to: '/italyada-egitim', note: '97 üniversite, bölümler, IMAT ve TOLC' },
+  ],
+  'yuksek-lisans': [
+    { label: 'İtalya’da eğitim', to: '/italyada-egitim', note: 'İngilizce yüksek lisans, DSU bursu' },
   ],
 }
 
@@ -43,6 +47,7 @@ export const countryMenu = regions.map((r) => ({
 export const programExtras: NavLink[] = [
   { label: 'Online eğitim', to: '/online-egitim', note: 'Kanada online lise, İngiltere online lisans ve MBA' },
   { label: 'Yurt dışındaki üniversiteler', to: '/universiteler', note: 'Kabul şartları, ücretler, bölümler' },
+  { label: 'İtalya’da eğitim', to: '/italyada-egitim', note: 'Üniversiteler, bölümler, sınavlar, vize' },
   { label: 'Öğrenci konaklaması', to: '/ogrenci-konaklama', note: 'Londra yurtları' },
 ]
 
@@ -59,7 +64,11 @@ export const packageMenu: NavLink[] = [
 
 export const resourceMenu = {
   groups: guideGroups.map((gr) => ({ label: gr, count: guides.filter((g) => g.group === gr).length, to: `/bilgi-bankasi#${gr.toLocaleLowerCase('tr').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}` })),
-  exams: guides.filter((g) => g.group === 'Sınavlar').map((g) => ({ label: g.title, to: `/bilgi-bankasi/${g.slug}` })),
+  exams: [
+    ...guides.filter((g) => g.group === 'Sınavlar').map((g) => ({ label: g.title, to: `/bilgi-bankasi/${g.slug}` })),
+    { label: 'IMAT sınavı', to: '/italyada-egitim/sinavlar/imat' },
+    { label: 'İtalya giriş sınavları: TOLC, CEnT-S', to: '/italyada-egitim/sinavlar' },
+  ],
   documents: documents.map((d) => ({ label: d.title, to: `/kaynaklar/${d.slug}` })),
 }
 

@@ -1,0 +1,875 @@
+import type { University } from './types'
+
+// İtalya üniversite detay sayfaları, 4. grup: sanat, tasarım ve moda okulları, AFAM kurumları, konservatuvar ve IUAV.
+// AFAM (Alta Formazione Artistica, Musicale e Coreutica): MUR’a bağlı sanat, müzik ve dans yükseköğretimi.
+// Diploma Accademico di I livello = lisans düzeyi (180 AKTS), II livello = yüksek lisans düzeyi (120 AKTS).
+// Özel okul ücretleri okulların 2026/27 ve 2027 girişleri için yayımladığı listelere göre yuvarlanmıştır; yaklaşıktır.
+// Bu kurumların hiçbiri Tampa’nın anlaşmalı kurumu olarak listelenmemiştir.
+export const italya4Unis: University[] = [
+  // ───────────────────────────── NABA ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'naba-universitesi',
+    name: 'NABA (Nuova Accademia di Belle Arti)',
+    official: 'NABA – Nuova Accademia di Belle Arti',
+    city: 'Milano ve Roma',
+    founded: '1980',
+    type: 'Özel',
+    website: 'https://www.naba.it',
+    seoTitle: 'NABA Milano ve Roma: Bölümler, Ücretler ve Portfolyo',
+    description:
+      'NABA (Nuova Accademia di Belle Arti) rehberi: MUR tanınırlı tasarım ve sanat diplomaları, portfolyo şartları, 2027 ücretleri ve burs yarışmaları.',
+    lead:
+      'NABA, Milano ve Roma kampüsleriyle İtalya’nın en büyük özel sanat ve tasarım akademisi. Lisans ve yüksek lisans programları AFAM sistemi içinde MUR tarafından tanınan akademik diploma verir.',
+    summary:
+      'NABA (Nuova Accademia di Belle Arti), 1980’de Milano’da kurulan özel bir sanat ve tasarım akademisidir. Roma’da ikinci bir kampüsü vardır. Üç yıllık lisansları Diploma Accademico di I livello, iki yıllık yüksek lisansları Diploma Accademico di II livello olarak MUR tarafından tanınır. AB dışı öğrenciler için yıllık ücret yaklaşık 22.000–23.000 €’dur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1980, özel; AFAM kapsamında MUR yetkili akademi' },
+      { label: 'Öğrenci profili', value: 'Binlerce öğrenci; uluslararası öğrenci oranı yüksek' },
+      { label: 'Eğitim dili', value: 'İngilizce ve İtalyanca (çoğu programın iki dilde şubesi var)' },
+      { label: 'Kampüsler', value: 'Milano (Navigli bölgesi) ve Roma' },
+      { label: 'Diploma türleri', value: 'Diploma Accademico di I ve II livello; bir yıllık Master Accademico (60 AKTS)' },
+      { label: 'Kabul yöntemi', value: 'Portfolyo ve/veya mülakat; merkezi sınav yok' },
+    ],
+    intro: [
+      'NABA, 1980’de Milano’da Ausonio Zappa, Guido Ballo ve Tito Varisco tarafından, devlet güzel sanatlar akademilerinin klasik yapısına alternatif olarak kuruldu. Okulun çıkış noktası, sanatı ve tasarımı sektörle iç içe öğretmekti. Bugün grafik tasarımdan moda tasarımına, set tasarımından yaratıcı teknolojilere kadar geniş bir alanda eğitim veren, İtalya’nın en kalabalık özel sanat akademilerinden biridir.',
+      'NABA’yı benzer özel okullardan ayıran en önemli özellik, programlarının resmî statüsüdür. Okul, İtalya’da sanat, müzik ve dans yükseköğretimini kapsayan **AFAM** sistemine bağlıdır ve Üniversite ve Araştırma Bakanlığı (MUR) tarafından akademik diploma vermeye yetkilidir. Üç yıllık lisans programları 180 AKTS’lik **Diploma Accademico di I livello**, iki yıllık yüksek lisanslar 120 AKTS’lik **Diploma Accademico di II livello** ile sonuçlanır. Bu diplomalar yasal olarak üniversite laurea ve laurea magistrale dereceleriyle aynı düzeydedir.',
+      'Bu ayrım Türk öğrenciler için pratik bir anlam taşır. Türkiye’ye dönüp diplomanın tanınmasını isteyen ya da ileride devlet kurumunda çalışmayı düşünen bir öğrenci için [YÖK denkliği](/bilgi-bankasi/yok-denkligi) belirleyicidir. NABA’nın AFAM diplomaları akademik derece olduğu için denklik başvurusuna konu olabilir; kısa kurslar, yaz programları ve kurum sertifikaları ise akademik derece sayılmaz.',
+      'NABA’ya giriş merkezi bir sınava bağlı değildir. Değerlendirme portfolyo, motivasyon mektubu ve gerektiğinde çevrim içi mülakatla yapılır. Başvuru yıl boyunca açık olsa da burs yarışmaları ve kontenjan nedeniyle sonbahar ve kış aylarında başvurmak avantaj sağlar.',
+    ],
+    strengths: [
+      { title: 'Grafik tasarım ve sanat yönetmenliği', text: 'Okulun en kalabalık bölümlerinden biri. Marka kimliği, editoryal tasarım ve reklam yaratıcılığı üzerine kurulu müfredat, Milano’daki ajans ve yayıncılık sektörüyle ortak projelerle ilerler.' },
+      { title: 'Moda tasarımı', text: 'Kalıp, dikim ve koleksiyon geliştirme atölyeleriyle uygulamalıdır. Son sınıf koleksiyonları sektör temsilcilerine sunulur. Alanın genel çerçevesi için [İtalya’da moda ve tasarım](/italyada-egitim/bolumler/moda-ve-tasarim) sayfamıza bakabilirsiniz.' },
+      { title: 'Tasarım (ürün ve iç mekân)', text: 'Ürün, mobilya ve iç mekân tasarımını bir arada ele alan lisans programı, Milano Tasarım Haftası döneminde sergi ve çalıştaylarla desteklenir.' },
+      { title: 'Medya tasarımı ve yaratıcı teknolojiler', text: 'Video, animasyon, etkileşim tasarımı ve oyun sanatına yönelen programlar; dijital üretim laboratuvarları ve yazılım altyapısıyla yürütülür.' },
+      { title: 'Resim, görsel sanatlar ve set tasarımı', text: 'Çağdaş sanat, küratörlük ve sahne-sinema set tasarımı alanları, NABA’nın akademi kökenini en iyi yansıtan programlardır. Daha geniş seçenekler için [güzel sanatlar bölümleri](/italyada-egitim/bolumler/guzel-sanatlar) sayfasına göz atabilirsiniz.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Graphic Design and Art Direction', 'Fashion Design', 'Design (ürün ve iç mekân)', 'Media Design and New Technologies', 'Creative Technologies', 'Set Design', 'Painting and Visual Arts'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma); Roma kampüsünde bölüm sayısı daha azdır.' },
+      { level: 'Yüksek lisans', items: ['Communication Design', 'Interior Design', 'Product and Service Design', 'New Technologies for the Arts', 'Visual Arts and Curatorial Studies', 'Bir yıllık Master Accademico: Creative Advertising, Photography and Visual Design, Contemporary Art Markets, Luxury Brand Management'], note: 'İki yıllık programlar 120 AKTS’lik Diploma Accademico di II livello (ikinci düzey akademik diploma) verir. Bir yıllık Master Accademico 60 AKTS’dir ve lisans sonrası bir uzmanlaşma derecesidir; yüksek lisans (laurea magistrale) düzeyine eşit sayılmaz.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da yükseköğretime erişim için genellikle YKS sonuç belgesi de istenir', 'Portfolyo (zorunluluğu bölüme göre değişir) ve motivasyon mektubu', 'İngilizce programlar için genellikle B2 düzeyi (IELTS 5.5–6.0 civarı) ya da okulun dil değerlendirmesi', 'İtalyanca programlar için genellikle B2 İtalyanca', 'Kabul sonrası Universitaly ön başvurusu ve diploma için CIMEA/DoV belgesi'] },
+      { level: 'Yüksek lisans', items: ['İlgili alanda lisans diploması (üniversite ya da AFAM birinci düzey)', 'Portfolyo ve proje dosyası; çoğu programda çevrim içi mülakat', 'İngilizce için genellikle B2 ve üzeri', 'CV, motivasyon mektubu; bazı programlarda referans', 'Genel koşullar; programa göre değişir'] },
+    ],
+    costs: [
+      { item: 'Lisans ücreti (AB dışı)', value: 'Yaklaşık 22.000 – 23.000 € / yıl', note: '2027 girişleri için yayımlanan listeye göre; AB’de ikamet edenler için gelir dilimli' },
+      { item: 'İki yıllık yüksek lisans (AB dışı)', value: 'Yaklaşık 22.000 – 23.000 € / yıl', note: 'AB’de ikamet eden aileler için yaklaşık 10.500 – 22.000 € arası dilimler' },
+      { item: 'Bir yıllık Master Accademico (AB dışı)', value: 'Yaklaşık 24.000 – 25.000 €', note: 'Programın tamamı için' },
+      { item: 'Bölgesel öğrenim hakkı vergisi', value: 'Yaklaşık 190 € / yıl', note: 'Lombardiya ve Lazio’da AFAM öğrencilerinden alınır' },
+      { item: 'Aylık yaşam gideri (Milano)', value: 'Yaklaşık 1.100 – 1.500 €', note: 'Roma’da biraz daha düşük' },
+      { item: 'Oda kirası', value: 'Yaklaşık 600 – 900 € / ay', note: 'Paylaşımlı daire; Navigli çevresi talep görür' },
+    ],
+    scholarships: [
+      'NABA’s Got Talent ve benzeri portfolyo tabanlı burs yarışmaları: birinci yıl ücretinde kısmi indirim sağlar; başvurular genellikle kış ve bahar aylarında kapanır.',
+      'Roma kampüsü için uluslararası öğrencilere yönelik indirimler (2026/27 için birkaç bin euroya varan tutarlar ilan edildi).',
+      'Yüksek lisans burs yarışmaları: şirketlerle hazırlanan proje brifleri üzerinden değerlendirilir.',
+      'Gelire dayalı bölgesel destekler ve diğer seçenekler için [İtalya’da burslu üniversite](/blog/italyada-burslu-universite) yazımıza bakabilirsiniz.',
+    ],
+    campus: [
+      'Milano kampüsü, kanallarıyla bilinen Navigli semtinin yakınında, eski sanayi yapılarından dönüştürülmüş geniş bir alanda yer alır. Atölyeler, fotoğraf stüdyoları, dijital üretim laboratuvarları ve sergi alanları aynı yerleşkededir. Şehir merkezine metro ve tramvayla kolayca ulaşılır; Domus Academy ile aynı eğitim grubuna bağlı olduğu için bazı ortak etkinlikler düzenlenir.',
+      'Roma kampüsü daha küçük ve butik bir yapıdadır. Grafik tasarım, moda, medya ve görsel sanatlar programları burada da yürütülür. Roma’da yaşam maliyeti Milano’ya göre bir miktar düşüktür, bu da toplam bütçeyi etkiler. Şehir seçimi için [öğrenci şehirleri](/italyada-egitim/rehber/ogrenci-sehirleri) rehberimiz yardımcı olabilir.',
+      'NABA öğrencileri için ilk haftaların listesi her yerde aynıdır: [codice fiscale](/bilgi-bankasi/codice-fiscale-nedir), varıştan sonraki 8 gün içinde [oturma izni](/bilgi-bankasi/permesso-di-soggiorno) başvurusu ve konut. Okulun konut ofisi öğrenci rezidansları ve anlaşmalı yurtlar hakkında bilgi verir, ancak yerler hızla dolar. [Konaklama](/italyada-egitim/hizmetler/konaklama) sürecini kabul mektubu gelir gelmez başlatmanızı öneririz.',
+    ],
+    calendar: [
+      { label: 'Akademik yıl', value: 'Ekim başlangıç; bazı yüksek lisanslarda Şubat girişi de var' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; kontenjan dolana kadar değerlendirme yapılır' },
+      { label: 'Burs yarışmaları', value: 'Genellikle Ocak–Nisan arasında kapanır; tarihler her yıl naba.it’de ilan edilir' },
+      { label: 'Universitaly ve vize', value: 'Kabul ve ön ödeme sonrası, genellikle bahar ve yaz aylarında' },
+    ],
+    faqs: [
+      { q: 'NABA diploması YÖK tarafından tanınıyor mu?', a: 'NABA’nın üç yıllık lisans ve iki yıllık yüksek lisans programları AFAM sistemi içinde MUR tarafından tanınan akademik diploma verir. Bu nedenle denklik başvurusuna konu olabilir. Denklik kararı program, süre ve ders içeriğine göre YÖK tarafından verilir; kayıttan önce güncel mevzuatı kontrol etmenizi öneririz.' },
+      { q: 'NABA ücretleri ne kadar?', a: '2027 girişleri için AB dışı öğrencilere lisans ve iki yıllık yüksek lisansta yaklaşık 22.000–23.000 € yıllık ücret ilan edildi. Bir yıllık Master Accademico programları yaklaşık 24.000–25.000 €’dur. Bunlara bölgesel vergi ve yaşam giderleri eklenir.' },
+      { q: 'NABA’ya girmek için portfolyo şart mı?', a: 'Lisansta bazı programlar yalnızca mülakat ve motivasyon mektubuyla değerlendirilebilir, ancak portfolyo her zaman dosyayı güçlendirir. Yüksek lisansta portfolyo neredeyse her programda zorunludur. Hazırlık için [tasarım portfolyosu](/italyada-egitim/rehber/tasarim-portfolyosu) rehberimize bakabilirsiniz.' },
+      { q: 'NABA’da eğitim İngilizce mi?', a: 'Programların büyük bölümünün İngilizce ve İtalyanca şubeleri vardır. Hangi dilde okuyacağınızı başvuruda seçersiniz. İngilizce şube için genellikle B2 düzeyi beklenir.' },
+      { q: 'NABA ile Domus Academy arasındaki fark nedir?', a: 'İkisi aynı eğitim grubuna bağlıdır. NABA lisans ve yüksek lisans düzeyinde geniş bir yelpaze sunar; Domus Academy ise ağırlıklı olarak lisans sonrası, bir yıllık yoğun master programlarına odaklanır.' },
+      { q: 'NABA’ya YKS puanı olmadan başvurulabilir mi?', a: 'Okulun kendi kabulü portfolyo ve dosyaya dayanır. Ancak İtalya’da yükseköğretime kayıt için lise diplomasının erişim hakkı verdiğinin belgelenmesi gerekir; Türk öğrencilerde bu genellikle YKS sonuç belgesiyle sağlanır. Ayrıntılar için [diploma türlerine göre kayıt şartları](/italyada-egitim/rehber/diploma-turlerine-gore-kayit-sartlari) rehberimize bakın.' },
+    ],
+  },
+  // ───────────────────────────── DOMUS ACADEMY ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'domus-academy',
+    name: 'Domus Academy',
+    official: 'Domus Academy',
+    city: 'Milano',
+    founded: '1982',
+    type: 'Özel',
+    website: 'https://www.domusacademy.com',
+    seoTitle: 'Domus Academy Milano Master Programları ve 2027 Ücretleri',
+    description:
+      'Domus Academy’de bir yıllık tasarım ve moda master’ları: 60 AKTS’lik akademik diploma, portfolyo ile kabul, staj modeli ve AB dışı ücretler bu rehberde.',
+    lead:
+      'Domus Academy, Milano’da lisans sonrası tasarım, moda ve marka yönetimi master’larına odaklanan bir okul. Programlar yoğun, proje tabanlı ve şirket çalıştaylarıyla yürütülür.',
+    summary:
+      'Domus Academy, 1982’de Milano’da kurulan özel bir lisansüstü tasarım okuludur. Ana ürünü 11 aylık, 60 AKTS’lik Academic Master programlarıdır; bu dereceler aynı gruptaki NABA üzerinden AFAM kapsamında verilir. Eğitim İngilizcedir, kabul portfolyo ve mülakatla yapılır. AB dışı öğrenciler için toplam ücret yaklaşık 29.000 €’dur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1982, özel lisansüstü tasarım okulu' },
+      { label: 'Eğitim dili', value: 'İngilizce' },
+      { label: 'Program yapısı', value: '11 aylık Academic Master (60 AKTS); bazı alanlarda iki yıllık MA' },
+      { label: 'Diploma', value: 'Master Accademico di I livello (NABA üzerinden, MUR tanınırlı)' },
+      { label: 'Kampüs', value: 'Milano, Navigli bölgesi' },
+      { label: 'Kabul yöntemi', value: 'Portfolyo, CV ve mülakat' },
+    ],
+    intro: [
+      'Domus Academy, 1982’de Milano’da İtalyan tasarımının önde gelen isimlerinin katkısıyla, dönemin ilk lisansüstü tasarım okullarından biri olarak kuruldu. Okulun fikri baştan beri aynıydı: lisansını bitirmiş genç tasarımcıyı bir yıl boyunca gerçek şirket projeleriyle çalıştırıp sektöre hazırlamak. Bugün de Domus Academy’nin kimliği bu yoğun, uygulamalı master modeline dayanır.',
+      'Programların çoğu 11 ay sürer ve 60 AKTS’lik **Academic Master** ile sonuçlanır. Domus Academy kendi başına AFAM yetkili bir akademi değildir; dereceler, aynı eğitim grubuna bağlı NABA’nın yetkisi kapsamında **Master Accademico di I livello** olarak verilir. Bu, lisans sonrası alınan, MUR’un tanıdığı bir uzmanlaşma derecesidir. Ancak iki yıllık yüksek lisansla (laurea magistrale ya da Diploma Accademico di II livello) aynı şey değildir.',
+      'Bu fark özellikle Türkiye’de akademik kariyer ya da kamu kurumunda kadro planlayan öğrenciler için önemlidir. Bir yıllık master Türkiye’deki tezli yüksek lisansın karşılığı olarak görülmeyebilir; [YÖK denkliği](/bilgi-bankasi/yok-denkligi) beklentiniz varsa iki yıllık MA seçeneklerini ya da üniversite programlarını birlikte değerlendirmek gerekir. Özel sektörde, özellikle moda ve tasarım şirketlerinde ise portfolyo ve staj deneyimi çoğu zaman diplomanın türünden daha belirleyicidir.',
+      'Domus Academy’nin İtalya’daki tasarım ve moda markalarıyla yürüttüğü çalıştaylar programın merkezindedir. Her modülde bir şirket bir brif verir, öğrenciler ekipler hâlinde çalışır ve sonuçları şirket temsilcilerine sunar. Program sonunda staj ya da proje dönemi yer alır.',
+    ],
+    strengths: [
+      { title: 'Moda tasarımı ve moda yönetimi', text: 'Moda tasarımı, moda yönetimi ve moda stil/görsel mağazacılık master’ları, Milano’nun moda sistemine yakınlığı sayesinde marka ziyaretleri ve sektör çalıştaylarıyla yürütülür.' },
+      { title: 'Lüks marka yönetimi', text: 'Lüks tüketim, perakende ve marka stratejisine odaklanan program, işletme altyapısı olan ama yaratıcı sektörde çalışmak isteyen adayların sık tercih ettiği seçenektir.' },
+      { title: 'İç mekân ve yaşam tasarımı', text: 'Interior and Living Design, perakende mekânları, konut ve otel iç mekânları üzerine proje tabanlı çalışır. Lisansta iç mimarlık okuyanlar için doğal bir devamdır; alan için [iç mimarlık](/italyada-egitim/bolumler/ic-mimarlik) sayfamıza bakabilirsiniz.' },
+      { title: 'Ürün, etkileşim ve iş tasarımı', text: 'Design, Interaction Design ve Business Design programları, ürün geliştirme ile kullanıcı deneyimi ve inovasyon yönetimini birleştirir.' },
+      { title: 'Görsel marka tasarımı ve kentsel vizyon', text: 'Visual Brand Design ve mimari ağırlıklı Urban Vision programları, iletişim tasarımcıları ve mimarlar için kısa ve yoğun bir uzmanlaşma imkânı sunar.' },
+    ],
+    programs: [
+      { level: 'Yüksek lisans', items: ['Fashion Design', 'Fashion Management', 'Fashion Styling and Visual Merchandising', 'Luxury Brand Management', 'Interior and Living Design', 'Design / Interaction Design / Business Design', 'Visual Brand Design', 'Urban Vision and Architectural Design'], note: 'Bir yıllık programlar 60 AKTS’lik Master Accademico di I livello (AFAM birinci düzey master) verir ve NABA yetkisiyle düzenlenir. Bazı alanlarda sunulan iki yıllık MA programları 120 AKTS’lik Diploma Accademico di II livello ile sonuçlanır.' },
+      { level: 'Hazırlık / Foundation', items: ['Kısa süreli yaz ve kış programları', 'Sektöre yönelik kısa kurslar'], note: 'Bu programlar kurum sertifikası verir; akademik derece değildir ve YÖK denkliğine konu olmaz.' },
+    ],
+    admission: [
+      { level: 'Master (bir yıllık)', items: ['Lisans diploması (üniversite ya da AFAM); bazı programlarda ilgili alanda iş deneyimi esneklik sağlar', 'Portfolyo: tasarım programlarında zorunlu; yönetim programlarında proje ve deneyim dosyası', 'İngilizce: genellikle IELTS 5.5–6.0 ya da eşdeğeri; belge yoksa okulun dil değerlendirmesi', 'CV ve motivasyon mektubu; çevrim içi mülakat', 'Genel koşullar; programa göre değişir'] },
+      { level: 'İki yıllık MA', items: ['180 AKTS’lik lisans diploması', 'Portfolyo ve mülakat', 'İngilizce B2 ve üzeri', 'Kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+    ],
+    costs: [
+      { item: 'Academic Master toplam ücreti (AB dışı)', value: 'Yaklaşık 28.900 €', note: '2026/27 için okulun yayımladığı tutar; ön kayıt payı dahil' },
+      { item: 'Academic Master toplam ücreti (AB/İsviçre)', value: 'Yaklaşık 23.900 €', note: 'Türk vatandaşları genellikle AB dışı tarifeye tabidir' },
+      { item: 'Ön kayıt payı', value: 'Yaklaşık 3.000 €', note: 'Toplam ücretin parçası; kabul sonrası ödenir' },
+      { item: 'Başvuru ücreti', value: 'Yaklaşık 100 €', note: 'İade edilmez' },
+      { item: 'Aylık yaşam gideri (Milano)', value: 'Yaklaşık 1.200 – 1.600 €', note: 'Konaklama dahil' },
+      { item: 'Malzeme ve proje giderleri', value: 'Yaklaşık 500 – 1.500 € / yıl', note: 'Moda ve ürün programlarında daha yüksek' },
+    ],
+    scholarships: [
+      'Proje yarışmasına dayalı burslar: okulun yayımladığı brife göre hazırlanan projeyle başvurulur, ücretin bir kısmını karşılar.',
+      'Erken başvuru indirimleri: bazı dönemlerde belirli bir tarihe kadar kayıt olanlara toplam ücrette indirim uygulanır; tarihleri her yıl kontrol edin.',
+      'Diğer finansman yolları için [burs başvurusu](/italyada-egitim/hizmetler/burs-basvurusu) hizmetimizden bilgi alabilirsiniz.',
+    ],
+    campus: [
+      'Domus Academy, Milano’nun güneybatısında, Navigli ile Tortona tasarım bölgesine yakın bir kampüste eğitim verir. Tortona, Milano Tasarım Haftası’nın en yoğun sergi alanlarından biridir; öğrenciler nisan ayındaki etkinliklere hem ziyaretçi hem de katılımcı olarak dahil olur.',
+      'Sınıflar küçük, ders programı yoğundur. Hafta içi çalıştaylar, şirket sunumları ve ekip çalışmaları gün boyu sürer; bu nedenle bir yıllık master süresince yarı zamanlı çalışmak pratikte zordur. Bütçeyi tüm yılı karşılayacak şekilde planlamak gerekir. Milano’daki öğrenci yaşamı için [Milano’da öğrenci olmak](/italyada-egitim/rehber/milanoda-ogrenci-olmak) rehberimize bakabilirsiniz.',
+      'Program 11 ay sürdüğü için öğrenci vizesi ve [oturma izni](/italyada-egitim/hizmetler/oturum-izni) süreci de buna göre planlanır. Mezuniyet sonrası İtalya’da iş aramak isteyenler, oturma iznini iş arama amaçlı izne çevirme seçeneklerini önceden araştırmalıdır.',
+    ],
+    calendar: [
+      { label: 'Başlangıç', value: 'Programların çoğu Ekim’de, bazıları Şubat–Mart’ta başlar' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; erken başvuru indirimleri genellikle kış aylarında sona erer' },
+      { label: 'Burs yarışmaları', value: 'Genellikle bahar aylarında kapanır' },
+      { label: 'Vize hazırlığı', value: 'Kabul ve ön kayıt ödemesinden sonra; Ekim girişi için genellikle Haziran–Ağustos' },
+    ],
+    faqs: [
+      { q: 'Domus Academy master’ı resmî bir derece mi?', a: 'Bir yıllık Academic Master programları, aynı gruptaki NABA’nın AFAM yetkisiyle 60 AKTS’lik Master Accademico di I livello olarak verilir ve MUR tarafından tanınır. Ancak bu derece iki yıllık bir yüksek lisansa eşit değildir.' },
+      { q: 'Domus Academy master’ı YÖK denkliği alır mı?', a: 'Bir yıllık master’lar Türkiye’deki yüksek lisans programlarıyla süre ve kredi bakımından birebir örtüşmediği için denklik sonucu önceden bilinemez. Denklik sizin için önemliyse kayıttan önce YÖK mevzuatını kontrol etmeli, gerekirse iki yıllık MA seçeneklerini değerlendirmelisiniz.' },
+      { q: 'Domus Academy ücretleri ne kadar?', a: '2026/27 için Academic Master toplam ücreti AB dışı öğrencilere yaklaşık 28.900 €, AB vatandaşlarına yaklaşık 23.900 € olarak ilan edildi. Milano’da konaklama dahil aylık 1.200–1.600 € yaşam gideri ayrıca hesaplanmalıdır.' },
+      { q: 'Lisansım tasarım değil, Domus Academy’ye başvurabilir miyim?', a: 'Yönetim odaklı programlar (lüks marka yönetimi, moda yönetimi, iş tasarımı) farklı lisans geçmişlerine açıktır. Tasarım programlarında ise güçlü bir portfolyo beklenir; alan değiştirenler için ek çalışma ya da kısa bir hazırlık kursu faydalı olabilir.' },
+      { q: 'Domus Academy’de staj var mı?', a: 'Programların sonunda staj ya da şirket projesi dönemi yer alır. Staj yeri okulun kariyer ofisinin desteğiyle bulunur, ancak yerleştirme kesinleşmiş değildir; portfolyonun ve mülakatın kalitesi belirleyicidir.' },
+    ],
+  },
+  // ───────────────────────────── ISTITUTO MARANGONI ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'istituto-marangoni',
+    name: 'Istituto Marangoni',
+    official: 'Istituto Marangoni',
+    city: 'Milano ve Floransa',
+    founded: '1935',
+    type: 'Özel',
+    website: 'https://www.istitutomarangoni.com',
+    seoTitle: 'Istituto Marangoni Rehberi: Moda Bölümleri ve Ücretler',
+    description:
+      'Istituto Marangoni Milano ve Floransa: moda ve tasarım lisansları, MUR tanınırlı Diploma Accademico, portfolyo ile kabul, 2026 ücretleri ve burslar.',
+    lead:
+      'Istituto Marangoni, 1935’ten beri Milano’da moda eğitimi veren, bugün Floransa’da da okulu bulunan köklü bir moda ve tasarım okulu. Üç yıllık programlarının bir bölümü MUR tanınırlı akademik diploma verir.',
+    summary:
+      'Istituto Marangoni, 1935’te Milano’da kurulan özel bir moda ve tasarım okuludur. İtalya’da Milano (moda ve tasarım okulları) ile Floransa’da, yurt dışında ise Paris, Londra ve Dubai gibi şehirlerde okulları vardır. İtalya’daki üç yıllık programlar 180 AKTS’lik Diploma Accademico di I livello verir. Moda lisansında AB dışı yıllık toplam maliyet yaklaşık 30.000 €’dur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1935, özel; MUR yetkisiyle akademik diploma veren okul' },
+      { label: 'Eğitim dili', value: 'İngilizce ve İtalyanca' },
+      { label: 'İtalya’daki okullar', value: 'Milano Fashion, Milano Design (Via Cerva), Floransa' },
+      { label: 'Diploma türleri', value: 'Diploma Accademico di I livello (180 AKTS); master ve kısa programlar' },
+      { label: 'Uluslararası ağ', value: 'Paris, Londra, Dubai ve Asya’daki okullar' },
+      { label: 'Kabul yöntemi', value: 'Dosya, portfolyo veya yaratıcı proje ve mülakat' },
+    ],
+    intro: [
+      'Istituto Marangoni, 1935’te Milano’da terzi ve modelist Giulio Marangoni tarafından bir giyim sanatları okulu olarak kuruldu. Okul, İtalyan hazır giyim sektörünün yükselişiyle birlikte büyüdü ve mezunları arasında dünyaca tanınmış tasarımcılar yetiştirdiğini sık sık vurgular. Bugün moda tasarımından moda iletişimine, iç mimarlıktan sanat küratörlüğüne kadar geniş bir alanda program sunar.',
+      'Türk öğrenciler açısından en önemli soru diplomanın niteliğidir. Istituto Marangoni, İtalya’daki okulları için MUR tarafından **Diploma Accademico di Primo Livello** vermeye yetkilidir. Bu, 180 AKTS’lik ve yasal olarak üniversite lisansıyla aynı düzeyde sayılan bir akademik derecedir. Buna karşılık bir yıllık kurslar, yoğun programlar, yaz okulları ve bazı lisansüstü kurslar kurum diploması verir; bunlar akademik derece değildir.',
+      'Bu ayrım, Türkiye’de [YÖK denkliği](/bilgi-bankasi/yok-denkligi) almak isteyen öğrenciler için hayati önemdedir. Kayıt olmadan önce seçtiğiniz programın “Diploma Accademico” verip vermediğini kabul mektubunda ve okulun resmî belgelerinde görmek gerekir. Aynı adı taşıyan bir programın Paris ya da Londra okulundaki karşılığı farklı bir derece sistemine tabidir.',
+      'Marangoni’nin ücretleri İtalya’daki özel tasarım okulları arasında üst segmenttedir. Buna karşılık sektör projeleri, Milano Moda Haftası dönemindeki görünürlük ve şehirler arası transfer imkânı (ör. bir yılı Paris’te geçirmek) okulun öne çıkardığı avantajlardır.',
+    ],
+    strengths: [
+      { title: 'Moda tasarımı', text: 'Kadın ve erkek giyim, kalıp ve koleksiyon geliştirme üzerine kurulu lisans programları okulun omurgasıdır. Son sınıfta öğrenciler kendi koleksiyonlarını geliştirip jüri karşısında sunar.' },
+      { title: 'Moda iletişimi ve stil', text: 'Fashion Styling & Creative Direction ile Fashion Communication & Image programları; editoryal stil, fotoğraf çekimi ve dijital içerik üretimine odaklanır.' },
+      { title: 'Moda işletmesi', text: 'Moda pazarlaması, perakende ve marka yönetimi alanındaki programlar, yaratıcı alana işletme tarafından girmek isteyen öğrencilere hitap eder.' },
+      { title: 'İç mimarlık ve ürün tasarımı (Milano Design)', text: 'Milano’nun tasarım bölgesindeki Via Cerva okulunda iç mekân, ürün ve mobilya tasarımı programları yürütülür. Alanın genel çerçevesi için [iç mimarlık](/italyada-egitim/bolumler/ic-mimarlik) sayfamıza bakabilirsiniz.' },
+      { title: 'Sanat ve küratörlük (Floransa)', text: 'Floransa okulu moda ürünleri ve aksesuarın yanında sanat küratörlüğü programlarıyla öne çıkar. Bu programlar Milano’daki moda lisanslarına göre daha düşük ücretlidir.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Fashion Design', 'Fashion Styling & Creative Direction', 'Fashion Communication & Image', 'Fashion Business', 'Interior Design', 'Product Design', 'Arts Curating (Floransa)', 'Luxury Hospitality Experience and Communication'], note: 'Üç yıllık, 180 AKTS. MUR yetkisi kapsamındaki programlar AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma) verir; her programın statüsü ayrıca kontrol edilmelidir.' },
+      { level: 'Yüksek lisans', items: ['Fashion Design (lisansüstü)', 'Fashion Promotion, Communication & Digital Media', 'Luxury Brand Management', 'Interior Design', 'Design Innovation & Management'], note: 'Lisansüstü programların bir kısmı Master Accademico di I livello olarak düzenlenir, bir kısmı kurum diploması verir. Bunlar iki yıllık Diploma Accademico di II livello ile aynı değildir.' },
+      { level: 'Hazırlık / Foundation', items: ['Foundation Year (moda, tasarım)', 'Bir yıllık ve yoğun kurslar', 'Yaz kursları'], note: 'Kurum sertifikası verir; akademik derece değildir.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Portfolyo ya da okulun verdiği yaratıcı proje (bazı programlarda zorunlu)', 'İngilizce programlar için genellikle IELTS 5.5 ya da eşdeğeri; okulun kendi dil testi de kabul edilebilir', 'İtalyanca programlar için genellikle B1–B2 İtalyanca', 'Mülakat; kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV'] },
+      { level: 'Lisansüstü', items: ['Lisans diploması ya da eşdeğer deneyim', 'Portfolyo (tasarım programları) veya proje dosyası', 'İngilizce B2 ve üzeri', 'CV, motivasyon mektubu ve mülakat'] },
+    ],
+    costs: [
+      { item: 'Moda lisansı, Milano (AB dışı)', value: 'Yaklaşık 25.800 € / yıl + 4.000 € kayıt ücreti', note: 'Kayıt ücreti her yıl ödenir; 2026 girişi için ilan edilen tutar' },
+      { item: 'Moda lisansı, Milano (AB)', value: 'Yaklaşık 21.500 € / yıl + 4.000 € kayıt ücreti', note: 'Türk vatandaşları genellikle AB dışı tarifeye tabidir' },
+      { item: 'Tasarım ve sanat programları', value: 'Yaklaşık 15.000 – 22.000 € / yıl', note: 'Floransa’daki sanat programları daha düşük ücretlidir' },
+      { item: 'Lisansüstü programlar', value: 'Yaklaşık 25.000 – 30.000 €', note: 'Kayıt ücreti dahil, programın tamamı için' },
+      { item: 'Aylık yaşam gideri', value: 'Milano yaklaşık 1.200 – 1.600 €, Floransa yaklaşık 1.000 – 1.400 €', note: 'Konaklama dahil' },
+    ],
+    scholarships: [
+      'Marka ortaklı burs yarışmaları: lüks moda ve tasarım şirketleriyle hazırlanan brifler üzerinden verilir, ücretin bir bölümünü karşılar.',
+      'Erken yetenek bursları: lisans adayları için portfolyo ya da yaratıcı proje ile değerlendirilen kısmi burslar.',
+      'Kayıt ücreti burslarda genellikle muaf tutulmaz; burs tutarı yıllık eğitim ücretinden düşülür.',
+    ],
+    campus: [
+      'Milano’da Marangoni’nin iki okulu vardır. Moda okulu şehir merkezindeki moda bölgesine yakındır; tasarım okulu ise Via Cerva’da, mobilya ve aydınlatma markalarının showroom’larının yoğunlaştığı bölgededir. Öğrenciler Milano Moda Haftası ve Tasarım Haftası dönemlerinde etkinliklere yakından erişebilir.',
+      'Floransa okulu, şehrin lüks alışveriş caddesi Via de’ Tornabuoni’de, moda müzelerine ve tarihî merkeze yürüme mesafesindedir. Floransa’da yaşam Milano’ya göre biraz daha uygun maliyetlidir; deri, tekstil ve aksesuar zanaatkârlığı şehrin moda kimliğinin merkezindedir. Şehir hakkında bilgi için [Floransa dil okulları](/yurtdisi-dil-okullari/italya/floransa-dil-okullari) sayfamız da fikir verebilir.',
+      'Marangoni programları yoğun atölye saatleri içerir. Yarı zamanlı çalışma oturma izniyle sınırlı ölçüde mümkündür, ancak bütçeyi buna dayandırmamak gerekir. Ayrıntılar için [öğrenciyken çalışma](/italyada-egitim/rehber/ogrenciyken-calisma) rehberimize bakabilirsiniz.',
+    ],
+    calendar: [
+      { label: 'Başlangıç', value: 'Ekim (ana giriş); bazı programlarda Şubat girişi' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; kontenjan dolunca kapanır' },
+      { label: 'Burs yarışmaları', value: 'Genellikle kış ve bahar aylarında; tarihler her yıl yayımlanır' },
+      { label: 'Vize hazırlığı', value: 'Kabul ve ön ödeme sonrası; Ekim girişi için en geç Haziran’da başlanmalı' },
+    ],
+    faqs: [
+      { q: 'Istituto Marangoni diploması YÖK tarafından tanınır mı?', a: 'İtalya’daki okullarda MUR yetkisi kapsamındaki üç yıllık programlar Diploma Accademico di I livello verir; bu akademik bir derecedir ve denklik başvurusuna konu olabilir. Kısa kurslar ve kurum diplomaları ise denkliğe konu olmaz. Kayıttan önce programın statüsünü yazılı olarak teyit edin.' },
+      { q: 'Istituto Marangoni ücretleri ne kadar?', a: 'Milano’daki moda lisanslarında 2026 girişi için AB dışı öğrencilere yaklaşık 25.800 € yıllık ücret ve her yıl 4.000 € kayıt ücreti ilan edildi. Tasarım ve sanat programları daha düşük ücretlidir. Yaşam giderleri ayrıca hesaplanmalıdır.' },
+      { q: 'Marangoni’ye girmek için çizim bilmek gerekir mi?', a: 'Moda tasarımında temel çizim ve yaratıcı süreç gösteren bir portfolyo beklenir. Moda işletmesi ve iletişim programlarında ise yazılı proje ve mülakat daha belirleyicidir. Hazırlık için [tasarım portfolyosu](/italyada-egitim/rehber/tasarim-portfolyosu) rehberimize göz atın.' },
+      { q: 'Milano mu Floransa mı?', a: 'Milano moda ve tasarım sektörünün merkezidir; ücretler ve yaşam gideri daha yüksektir. Floransa daha sakin ve zanaat odaklıdır, sanat küratörlüğü ve aksesuar gibi programlarda avantaj sağlar.' },
+      { q: 'Marangoni’de İngilizce okumak mümkün mü?', a: 'Evet. Programların çoğunun İngilizce şubesi vardır. İngilizce belgeniz yoksa okulun kendi dil değerlendirmesine girebilirsiniz, ancak vize sürecinde dil yeterliliğinin belgelenmesi faydalıdır.' },
+    ],
+  },
+  // ───────────────────────────── IED ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'ied-istituto-europeo-di-design',
+    name: 'IED – Istituto Europeo di Design',
+    official: 'Istituto Europeo di Design (IED)',
+    city: 'Milano, Roma, Floransa, Torino, Venedik, Cagliari',
+    founded: '1966',
+    type: 'Özel',
+    website: 'https://www.ied.it',
+    seoTitle: 'IED Istituto Europeo di Design: Şehirler, Bölümler, Kabul',
+    description:
+      'IED (Istituto Europeo di Design) İtalya kampüsleri, üç yıllık akademik diplomalar, Türk öğrencilere uygulanan ücret, portfolyo ve başvuru adımları.',
+    lead:
+      'IED, İtalya’nın altı şehrinde tasarım, moda, görsel iletişim ve yönetim eğitimi veren bir tasarım okulları ağı. Üç yıllık programları AFAM kapsamında MUR tanınırlı birinci düzey akademik diploma verir.',
+    summary:
+      'IED (Istituto Europeo di Design), 1966’da Francesco Morelli tarafından Milano’da kurulan özel bir tasarım okulları grubudur. İtalya’da Milano, Roma, Floransa, Torino, Venedik ve Cagliari’de eğitim verir. Üç yıllık programlar Diploma Accademico di I livello ile sonuçlanır. 2026/27 listesine göre Türkiye’den gelen öğrenciler AB aday ülke tarifesinden yaklaşık 15.800 € öder.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1966, özel; AFAM kapsamında MUR yetkili' },
+      { label: 'Eğitim dili', value: 'İtalyanca ve İngilizce (İngilizce şube sayısı şehre göre değişir)' },
+      { label: 'İtalya’daki şehirler', value: 'Milano, Roma, Floransa, Torino, Venedik, Cagliari' },
+      { label: 'Diploma türleri', value: 'Diploma Accademico di I ve II livello; IED Master ve kısa kurslar' },
+      { label: 'Uluslararası ağ', value: 'İspanya ve Brezilya’da da okullar' },
+      { label: 'Kabul yöntemi', value: 'Oryantasyon görüşmesi, portfolyo (programa göre) ve dil şartı' },
+    ],
+    intro: [
+      'IED, 1966’da Milano’da Francesco Morelli tarafından kuruldu ve zamanla İtalya’nın birçok şehrine yayılan bir tasarım okulları ağına dönüştü. Bugün İtalya’da Milano, Roma, Floransa, Torino, Venedik ve Cagliari’de eğitim verir; Como’daki Accademia Aldo Galli da aynı gruba bağlıdır. Okul tasarım, moda, görsel iletişim ve yönetim olmak üzere dört ana alanda örgütlenmiştir.',
+      'IED’nin İtalya’daki üç yıllık programları AFAM sistemi içinde 180 AKTS’lik **Diploma Accademico di I livello** verir. Bu, MUR’un tanıdığı ve yasal olarak üniversite lisansıyla aynı düzeyde kabul edilen bir akademik derecedir. İki yıllık Master of Arts programları ise **Diploma Accademico di II livello** ile sonuçlanır. Buna karşılık bir yıllık “IED Master” programları, yaz kursları ve kısa kurslar kurumun kendi diplomasını verir; bunlar akademik derece değildir.',
+      'Türk öğrenciler için bu ayrımın iki pratik sonucu var. Birincisi, Türkiye’de [YÖK denkliği](/bilgi-bankasi/yok-denkligi) planlıyorsanız üç yıllık akademik diplomaya ya da iki yıllık MA’ya yönelmeniz gerekir. İkincisi, ücret: IED’nin 2026/27 fiyat listesinde Türkiye, AB aday ülkeleri arasında sayılır ve bu öğrencilere AB dışı tarifeden daha düşük bir sabit ücret uygulanır.',
+      'Şehir seçimi IED’de önemli bir karardır, çünkü her şehirde farklı programlar ve farklı diller sunulur. Milano en geniş programa sahipken Floransa moda ve aksesuar, Torino ulaşım ve araç tasarımı, Venedik ise sanat ve tasarım alanlarında karakter kazanmıştır.',
+    ],
+    strengths: [
+      { title: 'Tasarım okulu', text: 'Ürün, iç mekân, ulaşım ve etkileşim tasarımı. Torino’daki araç tasarımı programı otomotiv sektörüyle bağlantısıyla bilinir; Milano’da iç mekân ve ürün tasarımı öne çıkar.' },
+      { title: 'Moda okulu', text: 'Moda tasarımı, moda stil, takı ve aksesuar tasarımı. Floransa okulu deri ve aksesuar zanaatkârlığına, Milano okulu hazır giyime yakınlığıyla öne çıkar. Genel bakış için [moda ve tasarım](/italyada-egitim/bolumler/moda-ve-tasarim) sayfamıza bakabilirsiniz.' },
+      { title: 'Görsel iletişim', text: 'Grafik tasarım, illüstrasyon, fotoğraf, video ve ses tasarımı, animasyon. Roma okulunda sinema ve görsel-işitsel üretim alanları güçlüdür.' },
+      { title: 'Yönetim (IED Management)', text: 'Moda pazarlaması, marka yönetimi ve dijital iletişim stratejileri. Yaratıcı endüstrilerde iş tarafında çalışmak isteyenler için tasarlanmıştır.' },
+      { title: 'Laboratuvar altyapısı', text: 'Model atölyeleri, tekstil ve deri laboratuvarları, takı atölyesi, fotoğraf stüdyosu, karanlık oda, video ve ses laboratuvarları uygulamalı eğitimin temelini oluşturur.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Interior Design', 'Product Design', 'Transportation Design (Torino)', 'Fashion Design', 'Jewelry Design', 'Graphic Design', 'Photography', 'Video Design / Sound Design', 'Fashion Marketing and Communication'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma). Program ve dil seçenekleri şehre göre değişir.' },
+      { level: 'Yüksek lisans', items: ['Master of Arts: Design and Innovation, Interior Design, Visual Arts in the Digital Era', 'Bir yıllık IED Master: marka yönetimi, dijital iletişim stratejileri, moda pazarlaması'], note: 'İki yıllık Master of Arts programları 120 AKTS’lik Diploma Accademico di II livello verir. Bir yıllık IED Master’lar kurum diplomasıdır ve akademik derece sayılmaz.' },
+      { level: 'Hazırlık / Foundation', items: ['Yaz kursları (tasarım, moda, iç mekân)', 'Kısa ve mesleki kurslar', 'Yurt dışı dönem/yıl programları'], note: 'Kurum sertifikası verir.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Oryantasyon görüşmesi; programa göre portfolyo', 'İngilizce şube için genellikle B2 düzeyinde İngilizce', 'İtalyanca şube için genellikle B2 İtalyanca', 'Kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+      { level: 'Yüksek lisans', items: ['180 AKTS’lik lisans diploması (MA için)', 'Portfolyo ve motivasyon mektubu; mülakat', 'İngilizce B2 ve üzeri', 'IED Master’larda iş deneyimi esneklik sağlayabilir'] },
+    ],
+    costs: [
+      { item: 'Üç yıllık program (AB aday ülke tarifesi: Türkiye dahil)', value: 'Yaklaşık 15.800 € / yıl', note: '2.500 € kayıt + yaklaşık 13.300 € eğitim ücreti; 2026/27 listesi' },
+      { item: 'Üç yıllık program (AB dışı)', value: 'Yaklaşık 20.800 € / yıl', note: 'Milano, Roma, Floransa, Torino, Venedik' },
+      { item: 'Cagliari’deki seçili program', value: 'Yaklaşık 5.500 € / yıl', note: 'Grafik/iletişim tasarımı için ilan edilen indirimli tarife' },
+      { item: 'Bölgesel öğrenim hakkı vergisi', value: 'Yaklaşık 130 – 190 € / yıl', note: 'Bölgeye göre' },
+      { item: 'Aylık yaşam gideri', value: 'Yaklaşık 900 – 1.500 €', note: 'Milano en pahalı, Cagliari ve Torino daha uygun' },
+      { item: 'Malzeme giderleri', value: 'Yaklaşık 300 – 1.000 € / yıl', note: 'Moda ve takı programlarında daha yüksek' },
+    ],
+    scholarships: [
+      'IED burs yarışmaları: portfolyo veya proje teslimiyle değerlendirilen, ücretin bir kısmını karşılayan burslar.',
+      'Bölgesel öğrenim hakkı (DSU) bursları: AFAM öğrencileri de gelir şartlarına göre başvurabilir; ayrıntılar için [İtalya DSU bursu ve ISEE](/bilgi-bankasi/italya-dsu-bursu-isee).',
+      'Şehre veya programa özel indirimler: Cagliari gibi bazı okullarda düşük tarifeli programlar sunulur.',
+    ],
+    campus: [
+      'IED okulları büyük kampüsler yerine şehir merkezlerindeki binalarda eğitim verir. Milano’da birden fazla binaya yayılmış okul, şehrin tasarım bölgelerine yakındır. Roma’daki okul görsel iletişim ve sinema alanında, Floransa’daki okul moda ve aksesuarda öne çıkar. Torino okulu otomotiv ve ulaşım tasarımı nedeniyle uluslararası öğrenciler arasında bilinir.',
+      'Venedik’teki okul daha küçük ve sanat odaklıdır; Bienal dönemi öğrenciler için kültürel bir laboratuvar işlevi görür. Cagliari ise Sardunya’da daha sakin ve uygun maliyetli bir yaşam sunar. Şehirler arasındaki yaşam maliyeti farkı için [İtalya’da yaşam maliyeti](/italyada-egitim/rehber/yasam-maliyeti) rehberimize bakabilirsiniz.',
+      'IED’nin konut ofisi öğrencilere rezidans ve kiralık oda kanalları konusunda destek verir, ancak konutu bulmak öğrencinin sorumluluğundadır. Varıştan sonra [codice fiscale](/bilgi-bankasi/codice-fiscale-nedir) ve [oturma izni](/bilgi-bankasi/permesso-di-soggiorno) işlemleri hemen başlatılmalıdır.',
+    ],
+    calendar: [
+      { label: 'Akademik yıl', value: 'Ekim başlangıç' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; popüler programlar ve İngilizce şubeler bahar aylarında dolabilir' },
+      { label: 'Burs yarışmaları', value: 'Genellikle bahar ve yaz başında kapanır' },
+      { label: 'Universitaly ve vize', value: 'Kabul ve kayıt ücretinin ödenmesinden sonra, genellikle Mayıs–Ağustos' },
+    ],
+    faqs: [
+      { q: 'IED diploması YÖK tarafından tanınır mı?', a: 'IED’nin İtalya’daki üç yıllık programları ve iki yıllık Master of Arts programları AFAM sistemi içinde MUR tarafından tanınan akademik diploma verir; bu programlar denklik başvurusuna konu olabilir. Bir yıllık IED Master’lar ve kısa kurslar ise kurum diplomasıdır.' },
+      { q: 'IED’de Türk öğrenciler ne kadar öder?', a: 'IED’nin 2026/27 fiyat listesinde Türkiye AB aday ülkeleri arasında yer alır. Bu gruptaki öğrenciler için üç yıllık programların yıllık toplamı yaklaşık 15.800 € (2.500 € kayıt + 13.300 € eğitim ücreti) olarak ilan edildi. AB dışı tarife yaklaşık 20.800 €’dur. Başvuru yılında güncel listeyi kontrol etmenizi öneririz.' },
+      { q: 'IED’nin hangi şehrini seçmeliyim?', a: 'Program ve dil seçeneği belirleyicidir. Araç tasarımı için Torino, moda ve aksesuar için Floransa veya Milano, sinema ve görsel-işitsel üretim için Roma öne çıkar. Bütçe önemliyse Cagliari ve Torino daha uygun maliyetlidir.' },
+      { q: 'IED’ye girmek için sınav var mı?', a: 'Merkezi bir sınav yoktur. Kabul, oryantasyon görüşmesi, programa göre portfolyo ve dil şartıyla yapılır. Portfolyo hazırlığı için [tasarım portfolyosu](/italyada-egitim/rehber/tasarim-portfolyosu) rehberimize bakabilirsiniz.' },
+      { q: 'IED’de İngilizce lisans var mı?', a: 'Evet, ancak her program her şehirde İngilizce açılmaz. Milano ve Floransa’da İngilizce seçenekler daha geniştir. İngilizce şube için genellikle B2 düzeyi istenir.' },
+      { q: 'IED mezunları iş buluyor mu?', a: 'IED, mezunlarının önemli bir bölümünün mezuniyetten sonraki ilk yıl içinde çalıştığını açıklar. Bu oran program ve şehre göre değişir; iş bulmada portfolyo, staj deneyimi ve İtalyanca bilgisi belirleyicidir.' },
+    ],
+  },
+  // ───────────────────────────── ACCADEMIA ITALIANA ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'accademia-italiana-floransa',
+    name: 'Accademia Italiana',
+    official: 'Accademia Italiana – Arte, Moda, Design',
+    city: 'Floransa ve Roma',
+    founded: '1984',
+    type: 'Özel',
+    website: 'https://www.accademiaitaliana.com',
+    seoTitle: 'Accademia Italiana Floransa ve Roma: Ücretler, Programlar',
+    description:
+      'Accademia Italiana’da moda, iç mekân, fotoğraf ve grafik eğitimi: Floransa ve Roma kampüsleri, MUR tanınırlı diplomalar, 2026/27 ücretleri ve kabul.',
+    lead:
+      'Accademia Italiana, Floransa ve Roma’da sanat, moda ve tasarım eğitimi veren, ücretleri Milano’daki büyük okullara göre daha erişilebilir bir özel akademi.',
+    summary:
+      'Accademia Italiana, 1984’te Floransa’da kurulan, Roma’da da kampüsü bulunan özel bir sanat, moda ve tasarım akademisidir. Üç yıllık lisans programları MUR tarafından tanınan akademik diploma verir. 2026/27 için AB dışı öğrencilere lisansta yaklaşık 13.900 €, yüksek lisansta yaklaşık 14.400 € yıllık ücret ilan edilmiştir.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1984, özel; MUR akreditasyonlu programlar' },
+      { label: 'Eğitim dili', value: 'İngilizce ve İtalyanca' },
+      { label: 'Kampüsler', value: 'Floransa (Oltrarno, Piazza Pitti çevresi) ve Roma' },
+      { label: 'Diploma türleri', value: 'Üç yıllık akademik diploma, iki yıllık master, bir yıllık master, mesleki kurslar' },
+      { label: 'Sınıf yapısı', value: 'Küçük gruplar, atölye ağırlıklı eğitim' },
+      { label: 'Kabul yöntemi', value: 'Dosya incelemesi ve görüşme; programa göre portfolyo' },
+    ],
+    intro: [
+      'Accademia Italiana, 1984’te Floransa’da kuruldu ve uluslararası öğrencilere yönelik bir sanat, moda ve tasarım okulu olarak büyüdü. Ana binası, Arno nehrinin güney yakasında, Pitti Sarayı’nın karşısındaki tarihî bir yapıdadır. Daha sonra açılan Roma kampüsü de moda, takı ve görsel iletişim alanlarında programlar sunar.',
+      'Okul, MUR tarafından akredite edilmiş akademik programlar verir. Üç yıllık lisanslar AFAM sistemindeki **birinci düzey akademik diploma** ile sonuçlanır ve bu diploma yasal olarak üniversite lisansıyla aynı düzeydedir. Bunun yanında okulun bir yıllık mesleki kursları ve yaz kursları vardır; bunlar kurum sertifikasıdır, akademik derece değildir. İki yıllık ve bir yıllık master programlarının statüsü programa göre farklılık gösterebilir; kayıttan önce yazılı teyit almak gerekir.',
+      'Türk öğrenciler açısından Accademia Italiana’nın en belirgin avantajı ücrettir. Milano’daki büyük özel tasarım okulları yılda 20.000 €’yu aşarken, Accademia Italiana’nın lisans ücreti 2026/27 için AB dışı öğrencilere yaklaşık 13.900 €’dur. Floransa’da yaşam gideri de Milano’ya göre daha düşüktür.',
+      'Akademinin eğitim yaklaşımı, öğrencinin sınıfta öğrendiğini sektörle buluşturmaya dayanır. Yıl sonu defilesi ve sergiler, şirketlerin yeni yetenek aradığı kariyer günleriyle birlikte düzenlenir; mezunların profilleri okul tarafından tasarım şirketleriyle paylaşılır.',
+    ],
+    strengths: [
+      { title: 'Moda tasarımı', text: 'Kalıp, dikim, tekstil ve koleksiyon tasarımı. Yıl sonu defilesi öğrencilerin çalışmalarını basına ve sektöre sunduğu en önemli etkinliktir.' },
+      { title: 'İç mekân ve ürün tasarımı', text: 'Floransa’nın zanaat geleneğiyle beslenen iç mimari ve ürün tasarımı programları; mobilya, aydınlatma ve mekân projeleri üzerine kuruludur.' },
+      { title: 'Fotoğraf', text: 'Moda fotoğrafı, belgesel ve stüdyo fotoğrafı üzerine çalışan programlar, kentin tarihî dokusunu açık hava stüdyosu olarak kullanır.' },
+      { title: 'Grafik tasarım ve görsel iletişim', text: 'Tipografi, marka kimliği ve dijital medya tasarımı. Alan hakkında genel bilgi için [güzel sanatlar](/italyada-egitim/bolumler/guzel-sanatlar) sayfamıza göz atabilirsiniz.' },
+      { title: 'Takı tasarımı (Roma)', text: 'Roma kampüsünde çağdaş takı tasarımı programları sunulur; metal işleme ve prototip atölyeleriyle desteklenir.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Fashion Design', 'Interior and Product Design', 'Photography', 'Graphic Design', 'Jewelry Design (Roma)'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma) karşılığıdır.' },
+      { level: 'Yüksek lisans', items: ['Fashion and Textile Design', 'Fashion Design and Management', 'Interior Design / Decoration', 'Product Design', 'Photography', 'Bir yıllık master programları'], note: 'İki yıllık programların Diploma Accademico di II livello (ikinci düzey) olup olmadığı programa göre teyit edilmelidir. Bir yıllık master’lar daha kısa bir uzmanlaşma programıdır.' },
+      { level: 'Hazırlık / Foundation', items: ['Bir yıllık mesleki kurslar: moda mağazacılığı, vitrin tasarımı, çizim ve resim, stil', 'Dört haftalık yaz kursları', 'İtalyanca dil kursları'], note: 'Kurum sertifikası verir; akademik derece değildir ve YÖK denkliğine konu olmaz.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Motivasyon mektubu ve görüşme; programa göre portfolyo', 'İngilizce programlar için genellikle B2 düzeyi', 'İtalyanca programlar için genellikle B1–B2 İtalyanca', 'Kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+      { level: 'Yüksek lisans', items: ['İlgili alanda lisans diploması', 'Portfolyo ve proje dosyası', 'İngilizce ya da İtalyanca B2', 'CV ve görüşme'] },
+    ],
+    costs: [
+      { item: 'Lisans ücreti (AB dışı)', value: 'Yaklaşık 13.900 € / yıl', note: '2026/27; peşin ya da taksitli ödeme seçeneği var' },
+      { item: 'İki yıllık master (AB dışı)', value: 'Yaklaşık 14.400 € / yıl', note: 'AB vatandaşları için yaklaşık 1.000 € daha düşük' },
+      { item: 'Bir yıllık master', value: 'Yaklaşık 10.900 € (toplam)', note: 'Kayıt, atölye ve eğitim ücreti dahil' },
+      { item: 'Bir yıllık mesleki kurs', value: 'Yaklaşık 9.200 €', note: 'Kurum sertifikası; akademik derece değildir' },
+      { item: 'Aylık yaşam gideri (Floransa)', value: 'Yaklaşık 1.000 – 1.400 €', note: 'Konaklama dahil' },
+      { item: 'Oda kirası', value: 'Yaklaşık 500 – 800 € / ay', note: 'Tarihî merkez daha pahalı' },
+    ],
+    scholarships: [
+      'Okulun dönemsel olarak açtığı kısmi burs ve indirimler; başvuru tarihleri her yıl okul tarafından duyurulur.',
+      'Toskana bölgesinin öğrenim hakkı kurumu DSU Toscana, gelir şartlarına göre AFAM öğrencilerine de burs verebilir; başvurunun okulun bölgesel burs sistemine dahil olup olmadığını teyit etmek gerekir.',
+      'Genel seçenekler için [bölgesel burs kurumları](/italyada-egitim/rehber/bolgesel-burs-kurumlari) rehberimize bakabilirsiniz.',
+    ],
+    campus: [
+      'Floransa kampüsü, Oltrarno semtinde, Pitti Sarayı ve Boboli Bahçeleri’nin hemen yakınındadır. Bu bölge kuyumcu, deri ve ahşap atölyeleriyle bilinir; öğrenciler zanaatkârlarla aynı sokakları paylaşır. Ponte Vecchio ve tarihî merkez yürüme mesafesindedir.',
+      'Roma kampüsü takı, moda ve görsel iletişim alanlarında daha küçük bir öğrenci topluluğuna ev sahipliği yapar. Roma’da şehir büyük olduğu için konut seçerken okula ulaşım süresi önemlidir.',
+      'Floransa’da yaşam, Milano’ya göre daha sakin ve yürünebilir bir düzen sunar, ancak turistik yoğunluk kiraları yükseltir. Kabul mektubu gelir gelmez konut aramaya başlamak gerekir; [konaklama](/italyada-egitim/hizmetler/konaklama) ve [karşılama](/italyada-egitim/hizmetler/karsilama) hizmetlerimizle bu süreçte destek veriyoruz.',
+    ],
+    calendar: [
+      { label: 'Başlangıç', value: 'Lisans genellikle Ekim, master programları genellikle Kasım' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; kontenjan dolana kadar değerlendirilir' },
+      { label: 'Yaz kursları', value: 'Genellikle Temmuz’da, dört hafta' },
+      { label: 'Vize hazırlığı', value: 'Kabul ve ödeme sonrası; Ekim girişi için genellikle Haziran–Ağustos' },
+    ],
+    faqs: [
+      { q: 'Accademia Italiana diploması YÖK tarafından tanınır mı?', a: 'Üç yıllık lisans programları MUR tarafından akredite edilen akademik diploma verir ve denklik başvurusuna konu olabilir. Bir yıllık mesleki kurslar ve yaz kursları ise sertifika niteliğindedir. Kayıttan önce seçtiğiniz programın statüsünü yazılı olarak teyit etmenizi öneririz.' },
+      { q: 'Accademia Italiana ücretleri ne kadar?', a: '2026/27 için AB dışı öğrencilere lisansta yaklaşık 13.900 €, iki yıllık master’da yaklaşık 14.400 € yıllık ücret ilan edildi. Bir yıllık master toplamı yaklaşık 10.900 €’dur. Bu ücretler Milano’daki büyük özel okullara göre belirgin şekilde düşüktür.' },
+      { q: 'Accademia Italiana mı, Milano’daki bir okul mu?', a: 'Bütçe ve yaşam tarzı önemli rol oynar. Floransa hem ücret hem yaşam gideri açısından daha uygundur ve zanaat odaklı alanlarda güçlüdür. Milano ise moda ve tasarım sektörünün merkezidir; staj ve iş bağlantıları açısından daha yoğun bir ortam sunar.' },
+      { q: 'Portfolyo zorunlu mu?', a: 'Lisansta programa göre değişir; bazı programlarda görüşme ve motivasyon mektubu yeterli olabilir. Yine de basit bir portfolyo dosyanızı güçlendirir. Yüksek lisansta portfolyo beklenir.' },
+      { q: 'Kısa bir kursla İtalya’da öğrenci vizesi alınabilir mi?', a: 'Bir yıllık mesleki kurslar için de öğrenci vizesi başvurusu yapılabilir; ancak vize koşulları program süresi ve ders saatine göre değerlendirilir. Ayrıntılar için [öğrenci vizesi](/italyada-egitim/hizmetler/ogrenci-vizesi) sayfamıza bakın.' },
+    ],
+  },
+  // ───────────────────────────── FIDI ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'fidi-florence-institute-of-design',
+    name: 'FIDI – Florence Institute of Design International',
+    official: 'Florence Institute of Design International',
+    city: 'Floransa',
+    founded: '2008',
+    type: 'Özel',
+    website: 'https://www.florence-institute.com',
+    seoTitle: 'FIDI Floransa: İç Mimarlık ve Grafik Tasarım Programları',
+    description:
+      'FIDI (Florence Institute of Design International) hakkında: İngilizce iç mimarlık ve grafik tasarım, diploma türleri, YÖK denkliği notu, ücretler ve kabul.',
+    lead:
+      'FIDI, Floransa’nın merkezinde tamamen İngilizce eğitim veren, iç mimarlık, grafik tasarım ve mimarlık alanlarına odaklanan küçük bir uluslararası tasarım okulu.',
+    summary:
+      'FIDI (Florence Institute of Design International), Floransa’da İngilizce eğitim veren özel bir tasarım okuludur. İç mimarlık, mobilya ve grafik tasarım alanlarında lisans, bir yıllık master ve diploma kursları sunar. Lisans dereceleri bir İngiliz üniversitesiyle iş birliği içinde verilir. Bu nedenle diplomanın türü ve YÖK denkliği kayıttan önce mutlaka teyit edilmelidir.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: 'Özel uluslararası tasarım okulu' },
+      { label: 'Eğitim dili', value: 'Tamamen İngilizce' },
+      { label: 'Odak alanlar', value: 'İç mimarlık, mobilya tasarımı, grafik tasarım, mimarlık' },
+      { label: 'Kampüs', value: 'Floransa tarihî merkez, Barok dönem bir saray yapısı' },
+      { label: 'Diploma türleri', value: 'İngiliz üniversitesi iş birliğiyle lisans; okul diplomaları ve master' },
+      { label: 'Sınıf yapısı', value: 'Küçük gruplar, bire bir proje takibi' },
+    ],
+    intro: [
+      'FIDI, Floransa’da uluslararası öğrencilere yönelik kurulmuş, eğitimini tamamen İngilizce yürüten bir tasarım okuludur. Okulun ağırlık merkezi iç mimarlık ve iç mekân tasarımıdır; buna mobilya tasarımı, grafik tasarım ve mimarlık programları eşlik eder. Öğrenci sayısı küçüktür ve bu, atölye derslerinde eğitmenle bire bir çalışma imkânı sağlar.',
+      'FIDI’yi bu listedeki diğer okullardan ayıran nokta diploma yapısıdır. Okul AFAM sisteminde Diploma Accademico veren bir akademi olarak değil, uluslararası bir tasarım okulu olarak çalışır. Lisans programları bir İngiliz üniversitesiyle iş birliği içinde yürütülür ve derece bu üniversite adına verilir. Diploma kursları ve kısa programlar ise okulun kendi sertifikasıdır.',
+      'Bu yapı Türk öğrenciler için önemli bir soru doğurur: Türkiye’de [YÖK denkliği](/bilgi-bankasi/yok-denkligi) alınabilir mi? Başka bir ülkenin üniversitesi adına, üçüncü bir ülkede verilen programlar YÖK mevzuatında ayrıca değerlendirilir ve her zaman denklik alamayabilir. Denklik sizin için önemliyse kayıttan önce derecenin hangi üniversite tarafından, hangi akreditasyonla verildiğini yazılı olarak öğrenmeli ve YÖK’ün güncel kurallarını kontrol etmelisiniz.',
+      'Denklik önceliğiniz değilse, örneğin yurt dışında ya da özel sektörde iç mimar veya grafik tasarımcı olarak çalışmayı planlıyorsanız, FIDI’nin İngilizce, küçük ölçekli ve proje yoğun eğitimi güçlü bir portfolyo oluşturmak için iyi bir ortam sunar.',
+    ],
+    strengths: [
+      { title: 'İç mimarlık ve iç mekân tasarımı', text: 'Okulun en köklü alanı. Konut, otel ve perakende mekânları üzerine projeler; teknik çizim, 3B modelleme ve malzeme bilgisi dersleriyle yürütülür. Alanın genel çerçevesi için [iç mimarlık](/italyada-egitim/bolumler/ic-mimarlik) sayfamıza bakabilirsiniz.' },
+      { title: 'Mobilya tasarımı', text: 'Floransa’nın ahşap ve döşeme zanaatkârlığıyla bağlantılı bir program; tasarım fikrinden prototipe uzanan süreci ele alır.' },
+      { title: 'Grafik tasarım', text: 'Marka kimliği, tipografi ve dijital iletişim tasarımı. İngilizce eğitim, uluslararası ajanslarda çalışmak isteyenler için avantaj sağlar.' },
+      { title: 'Mimarlık ve sanat tarihi', text: 'Mimarlık ve sanat tarihi dersleri, Floransa’nın Rönesans mirası üzerinden yerinde gözlemle desteklenir.' },
+      { title: 'Kısa ve esnek programlar', text: 'Bir yıllık diploma kursları, yaz programları ve yurt dışında bir dönem okumak isteyen üniversite öğrencilerine yönelik programlar.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Interior Design (İngilizce)', 'Graphic Design (İngilizce)'], note: 'Lisans dereceleri bir İngiliz üniversitesiyle iş birliği içinde verilir; AFAM sistemindeki Diploma Accademico değildir. Partner üniversite ve derece türü başvuru yılında teyit edilmelidir.' },
+      { level: 'Yüksek lisans', items: ['Interior Design (bir yıllık master)', 'Furniture Design', 'Graphic Design'], note: 'Bir yıllık master’ların derece mi yoksa okul diploması mı olduğu programa göre değişir; YÖK denkliği beklentisi olan adaylar için ayrıca kontrol gerekir.' },
+      { level: 'Hazırlık / Foundation', items: ['Bir, iki ya da üç yıllık diploma kursları', 'Yaz programları (iç mimarlık, mimarlık)', 'Yurt dışında dönem programları ve çevrim içi kurslar'], note: 'Okul sertifikası verir; akademik derece değildir.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması ve transkript', 'İngilizce: genellikle IELTS 5.5–6.0 ya da eşdeğeri', 'Motivasyon mektubu; portfolyo dosyayı güçlendirir', 'CV ve gerekirse çevrim içi görüşme', 'Vize için kabul mektubu ve ödeme belgesi'] },
+      { level: 'Master ve diploma kursları', items: ['Master için ilgili alanda lisans ya da eşdeğer deneyim', 'Portfolyo (tasarım programları)', 'İngilizce B2', 'Diploma kurslarında lise diploması genellikle yeterlidir'] },
+    ],
+    costs: [
+      { item: 'Lisans ücreti', value: 'Yaklaşık 9.000 – 12.000 € / yıl', note: 'Kaynaklar arasında farklılık var; güncel tutar okuldan teyit edilmeli' },
+      { item: 'Bir yıllık master', value: 'Yaklaşık 9.000 – 14.000 €', note: 'Programa göre' },
+      { item: 'Diploma kursları', value: 'Yaklaşık 7.000 – 10.000 € / yıl', note: 'Okul sertifikası' },
+      { item: 'Aylık yaşam gideri (Floransa)', value: 'Yaklaşık 1.000 – 1.400 €', note: 'Konaklama dahil' },
+      { item: 'Oda kirası', value: 'Yaklaşık 500 – 800 € / ay', note: 'Daire kiralamak 800 €’nun üzerine çıkabilir' },
+    ],
+    scholarships: [
+      'FIDI’nin dönemsel indirimleri ve kısmi bursları; başvuru tarihlerini doğrudan okuldan teyit etmek gerekir.',
+      'Okul AFAM kurumu olmadığı için bölgesel öğrenim hakkı (DSU) burslarına erişim sınırlı olabilir; bu konuda okulla yazılı teyit alınmalıdır.',
+      'Alternatif finansman yolları için [İtalya’da burslu üniversite](/blog/italyada-burslu-universite) yazımıza bakabilirsiniz.',
+    ],
+    campus: [
+      'FIDI, Floransa’nın tarihî merkezinde, 18. yüzyıl Barok döneminden kalma, freskli tavanları ve alçı süslemeleriyle korunan bir yapıda eğitim verir. Floransa’da Barok iç mekânlar nadir olduğu için bina, öğrenciler için başlı başına bir inceleme nesnesidir. Sınıflar projektör ve bilgisayarlarla donatılmıştır; bilgisayar laboratuvarları ve tasarım kütüphanesi öğrencilerin kullanımına açıktır.',
+      'Floransa küçük ve yürünebilir bir şehirdir. Müzeler, kiliseler ve zanaat atölyeleri tasarım öğrencisi için açık hava sınıfı işlevi görür. Turistik yoğunluk nedeniyle kiralar yüksektir; paylaşımlı oda ya da şehir merkezinin biraz dışındaki semtler bütçeyi rahatlatır.',
+      'Eğitim İngilizce olsa da günlük hayat, staj ve resmi işlemler için temel İtalyanca büyük kolaylık sağlar. Gelmeden önce ya da ilk dönemde [Floransa dil okulları](/yurtdisi-dil-okullari/italya/floransa-dil-okullari) seçeneklerinden yararlanmak mümkündür.',
+    ],
+    calendar: [
+      { label: 'Başlangıç', value: 'Genellikle Eylül–Ekim; bazı kurslarda Ocak–Şubat girişi' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; kontenjan sınırlıdır' },
+      { label: 'Yaz programları', value: 'Genellikle Haziran–Temmuz' },
+      { label: 'Vize hazırlığı', value: 'Kabul ve ödeme sonrası, başlangıçtan en az 3 ay önce' },
+    ],
+    faqs: [
+      { q: 'FIDI diploması YÖK tarafından tanınır mı?', a: 'FIDI, AFAM sisteminde Diploma Accademico veren bir akademi değildir; lisans dereceleri bir İngiliz üniversitesiyle iş birliği içinde verilir. Bu tür programların denkliği YÖK mevzuatında ayrıca değerlendirilir ve her zaman mümkün olmayabilir. Kayıttan önce derecenin türünü ve YÖK’ün güncel kurallarını kontrol etmeniz gerekir.' },
+      { q: 'FIDI’de eğitim dili nedir?', a: 'Tüm programlar İngilizcedir. Bu, İtalyanca bilmeyen öğrenciler için önemli bir kolaylıktır.' },
+      { q: 'FIDI ücretleri ne kadar?', a: 'Lisans ve master programları için yıllık yaklaşık 9.000–14.000 € aralığında rakamlar görülür. Kaynaklar arasında farklılık olduğu için güncel tutarı başvuru döneminde okuldan teyit etmek gerekir.' },
+      { q: 'FIDI kimler için uygun?', a: 'İngilizce eğitim isteyen, iç mimarlık veya grafik tasarımda küçük sınıflarda uygulamalı eğitim arayan ve özellikle YÖK denkliğine ihtiyaç duymayan öğrenciler için uygundur. Denklik şartsa AFAM ya da üniversite programları da değerlendirilmelidir.' },
+      { q: 'Üniversite öğrencisiyken FIDI’de bir dönem okunabilir mi?', a: 'Evet. FIDI, başka bir üniversitede kayıtlı öğrencilere yönelik dönem ve yaz programları sunar. Kredi transferi için kendi üniversitenizin onayını önceden almanız gerekir.' },
+    ],
+  },
+  // ───────────────────────────── SPD ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'scuola-politecnica-di-design',
+    name: 'Scuola Politecnica di Design (SPD)',
+    official: 'Scuola Politecnica di Design',
+    city: 'Milano',
+    founded: '1954',
+    type: 'Özel',
+    website: 'https://www.scuoladesign.com',
+    seoTitle: 'Scuola Politecnica di Design (SPD) Milano Rehberi 2027',
+    description:
+      'Scuola Politecnica di Design (SPD) Milano: endüstriyel, ulaşım, iç mekân ve görsel tasarım master’ları, diploma türleri, portfolyo şartı ve ücretler.',
+    lead:
+      'SPD, 1954’ten beri Milano’da endüstriyel tasarım eğitimi veren, bugün ağırlıklı olarak İngilizce master programlarıyla bilinen özel bir tasarım okulu.',
+    summary:
+      'Scuola Politecnica di Design (SPD), 1954’te Milano’da kurulan özel bir tasarım okuludur. Endüstriyel ürün, ulaşım ve araç, iç mekân, görsel ve dijital tasarım ile gıda tasarımı alanlarında İngilizce master programları sunar. Bazı master’lar üniversite ortaklığıyla Master universitario di I livello olarak verilir. Ücretler yaklaşık 16.000–22.000 € arasındadır.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1954, özel tasarım okulu' },
+      { label: 'Eğitim dili', value: 'Ağırlıklı olarak İngilizce' },
+      { label: 'Program yapısı', value: 'Uzmanlaşma master’ları (staj dahil 12–16 ay), lisans programları' },
+      { label: 'Diploma', value: 'Programa göre üniversite ortaklı birinci düzey master ya da okul diploması' },
+      { label: 'Kampüs', value: 'Milano' },
+      { label: 'Kabul yöntemi', value: 'CV, portfolyo ve çevrim içi mülakat' },
+    ],
+    intro: [
+      'Scuola Politecnica di Design, 1954’te Milano’da, İtalyan endüstriyel tasarımının yükseliş döneminde kuruldu ve kendini İtalya’nın ilk tasarım okullarından biri olarak tanımlar. Okulun kimliği, tasarımı büyük üreticilerle birlikte öğretmeye dayanır. Mobilya, aydınlatma, otomotiv ve tüketim ürünleri şirketleri yıllardır SPD öğrencilerine proje brifleri verir.',
+      'SPD’nin en bilinen ürünü lisansüstü düzeydeki uzmanlaşma master’larıdır. Bu programlar ders dönemi ve şirket stajından oluşur, toplamda bir yılı biraz aşar. Programların bir kısmı İtalyan üniversiteleri ya da üniversite konsorsiyumlarıyla ortak yürütülür ve mezunlara **Master universitario di I livello** verilir. Bu, lisans sonrası alınan ve MUR tarafından tanınan bir uzmanlaşma derecesidir; ancak iki yıllık laurea magistrale ile aynı düzeyde değildir. Diğer programlar okulun kendi diplomasını verir.',
+      'Bu nedenle SPD’ye başvuran Türk öğrencinin ilk sorusu şu olmalıdır: seçtiğim program hangi diplomayı verecek? Türkiye’de akademik kariyer ya da [YÖK denkliği](/bilgi-bankasi/yok-denkligi) gerektiren bir iş planlıyorsanız, bir yıllık master’ların yüksek lisans denkliği sağlamayabileceğini bilmeniz gerekir. Özel sektörde, özellikle tasarım ofislerinde ise SPD’nin şirket projeleri ve staj ağı daha belirleyici bir avantajdır.',
+      'Okul ayrıca lisans düzeyinde tasarım programları sunar. Bu programların hangi diploma türüyle sonuçlandığı ve AFAM sistemi içinde tanınıp tanınmadığı başvuru yılında okuldan yazılı olarak teyit edilmelidir.',
+    ],
+    strengths: [
+      { title: 'Endüstriyel ve ürün tasarımı', text: 'Okulun kuruluşundan bu yana ana alanı. Mobilya ve aydınlatma üreticileriyle proje tabanlı çalışır; prototip ve sunum aşamaları şirket temsilcileriyle değerlendirilir.' },
+      { title: 'Ulaşım ve araç tasarımı', text: 'Otomotiv ve mobilite tasarımına yönelen program, Milano ve Torino çevresindeki otomotiv sektörüne yakınlığıyla öne çıkar.' },
+      { title: 'İç mekân tasarımı', text: 'Perakende, ofis ve konut mekânları üzerine projeler. Bir yıllık iç mekân master’ı bazı yıllarda üniversite ortaklığıyla birinci düzey master olarak verilmiştir. Alan için [iç mimarlık](/italyada-egitim/bolumler/ic-mimarlik) sayfamıza bakabilirsiniz.' },
+      { title: 'Görsel ve dijital tasarım', text: 'Marka kimliği, web ve dijital ürün tasarımı, kullanıcı deneyimi. Ajans ve teknoloji şirketleriyle ortak projeler yürütülür.' },
+      { title: 'Gıda tasarımı', text: 'Gıda ürünleri, ambalaj ve yeme-içme deneyimlerini tasarım bakış açısıyla ele alan, İtalya’ya özgü bir uzmanlaşma alanı. İlgili alanlar için [gastronomi](/italyada-egitim/bolumler/gastronomi) sayfamıza da göz atabilirsiniz.' },
+    ],
+    programs: [
+      { level: 'Yüksek lisans', items: ['Industrial / Product Design', 'Transportation and Automobile Design', 'Interior Design', 'Visual Design', 'Web and Digital Design', 'Food Design', 'Çift alanlı master’lar (ör. iç mekân ve ürün)'], note: 'Ders dönemi ve staj dahil yaklaşık 12–16 ay. Üniversite ortaklı programlar Master universitario di I livello (MUR tanınırlı birinci düzey master) verir; diğerleri okul diplomasıdır. İki yıllık yüksek lisans düzeyine eşit değildir.' },
+      { level: 'Lisans', items: ['Design (ürün ve iç mekân)', 'Görsel iletişim ve dijital tasarım'], note: 'Diploma türü ve AFAM birinci düzey (Diploma Accademico di I livello) statüsü başvuru yılında teyit edilmelidir.' },
+      { level: 'Hazırlık / Foundation', items: ['Kısa kurslar ve yaz programları'], note: 'Okul sertifikası verir.' },
+    ],
+    admission: [
+      { level: 'Master', items: ['Lisans diploması (tasarım, mimarlık, mühendislik veya ilgili alan)', 'Portfolyo: belirleyici kriter', 'CV ve motivasyon mektubu', 'Çevrim içi mülakat', 'İngilizce: genellikle B2 düzeyi (IELTS 5.5–6.0 ya da eşdeğeri)'] },
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Motivasyon mektubu, portfolyo ya da yaratıcı çalışmalar', 'İngilizce B2', 'Kabul sonrası Universitaly ön başvurusu (akademik derece veren programlarda)'] },
+    ],
+    costs: [
+      { item: 'Bir yıllık master', value: 'Yaklaşık 16.000 – 18.000 €', note: 'Programın tamamı için; programa göre değişir' },
+      { item: 'Uzatılmış uygulamalı master', value: 'Yaklaşık 22.000 €', note: 'Ek uygulama dönemi içeren seçenekler' },
+      { item: 'Lisans', value: 'Yaklaşık 12.000 – 18.000 € / yıl', note: 'Güncel tutar okuldan teyit edilmeli' },
+      { item: 'Aylık yaşam gideri (Milano)', value: 'Yaklaşık 1.200 – 1.600 €', note: 'Konaklama dahil' },
+      { item: 'Model ve prototip giderleri', value: 'Yaklaşık 300 – 1.000 €', note: 'Ürün ve ulaşım tasarımında daha yüksek' },
+    ],
+    scholarships: [
+      'SPD’nin dönemsel burs yarışmaları ve kısmi ücret indirimleri: portfolyo ya da proje teslimiyle değerlendirilir.',
+      'Erken başvuru indirimleri bazı dönemlerde uygulanır; tarihleri her yıl kontrol edin.',
+      'Finansman seçeneklerini birlikte değerlendirmek için [burs başvurusu](/italyada-egitim/hizmetler/burs-basvurusu) hizmetimize bakabilirsiniz.',
+    ],
+    campus: [
+      'SPD Milano’da, tasarım ofisleri ve showroom’lara kolay ulaşılabilen bir konumda eğitim verir. Sınıflar küçüktür; her öğrenci tasarımcı, akademisyen ve şirket yöneticilerinden oluşan bir kadro tarafından bireysel olarak takip edilir.',
+      'Master programlarının staj dönemi genellikle Milano ve çevresindeki tasarım şirketlerinde geçer. Staj yeri okulun desteğiyle bulunur, ancak yerleştirme portfolyo ve mülakata bağlıdır. İtalyanca bilmek, özellikle küçük ve orta ölçekli İtalyan tasarım ofislerinde belirgin bir avantajdır.',
+      'Milano’da konut en zor kalemdir. Kısa süreli programlar için rezidans ve paylaşımlı daireler en yaygın seçeneklerdir. Şehirde öğrenci yaşamına dair ipuçları için [Milano’da öğrenci olmak](/italyada-egitim/rehber/milanoda-ogrenci-olmak) rehberimize bakabilirsiniz.',
+    ],
+    calendar: [
+      { label: 'Başlangıç', value: 'Programların çoğu Ekim’de, bazıları Şubat–Mart’ta başlar' },
+      { label: 'Başvuru', value: 'Yıl boyunca açık; kontenjan sınırlıdır' },
+      { label: 'Burs ve indirimler', value: 'Genellikle kış ve bahar aylarında' },
+      { label: 'Vize hazırlığı', value: 'Kabul ve ödeme sonrası; Ekim girişi için genellikle Haziran–Ağustos' },
+    ],
+    faqs: [
+      { q: 'SPD master’ı resmî bir derece mi?', a: 'Programa göre değişir. Üniversite ortaklığıyla yürütülen master’lar Master universitario di I livello verir ve MUR tarafından tanınır; diğerleri okul diplomasıdır. Başvurmadan önce seçtiğiniz programın hangi diplomayı verdiğini yazılı olarak öğrenin.' },
+      { q: 'SPD master’ı Türkiye’de yüksek lisans sayılır mı?', a: 'Bir yıllık birinci düzey master’lar, Türkiye’deki iki yıllık yüksek lisans programlarıyla süre ve kredi bakımından örtüşmez; bu yüzden YÖK denkliği sonucu önceden bilinemez. Denklik önceliğinizse üniversitelerin laurea magistrale programlarını da değerlendirin.' },
+      { q: 'SPD ücretleri ne kadar?', a: 'Bir yıllık master’lar programa göre yaklaşık 16.000–18.000 €, uzatılmış uygulama dönemi içeren seçenekler yaklaşık 22.000 € civarındadır. Milano’daki yaşam gideri ayrıca hesaplanmalıdır.' },
+      { q: 'Mühendislik mezunu SPD’de tasarım master’ı yapabilir mi?', a: 'Evet. Özellikle endüstriyel ve ulaşım tasarımı programları makine ve endüstri mühendisliği mezunlarına açıktır. Ancak yaratıcı süreci gösteren bir portfolyo beklenir; eskiz ve 3B modelleme çalışmaları dosyayı güçlendirir.' },
+      { q: 'SPD’ye başvuru için sınav var mı?', a: 'Hayır. Kabul CV, portfolyo ve çevrim içi mülakatla yapılır. Kontenjan sınırlı olduğu için erken başvurmak avantaj sağlar.' },
+    ],
+  },
+  // ───────────────────────────── RUFA ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'rufa-roma-guzel-sanatlar-universitesi',
+    name: 'RUFA – Rome University of Fine Arts',
+    official: 'RUFA – Rome University of Fine Arts',
+    city: 'Roma',
+    founded: '1998',
+    type: 'Özel',
+    website: 'https://www.unirufa.it',
+    seoTitle: 'RUFA Roma Güzel Sanatlar: Kabul, Ücret ve Bölüm Rehberi',
+    description:
+      'RUFA (Rome University of Fine Arts) rehberi: sinema, animasyon, grafik ve resim bölümleri, AFAM diplomaları, Türk öğrencilere ücret notu ve başvuru.',
+    lead:
+      'RUFA, Roma’da görsel sanatlar, tasarım, sinema ve animasyon alanlarında eğitim veren, MUR tarafından yetkilendirilmiş özel bir güzel sanatlar akademisi.',
+    summary:
+      'RUFA (Rome University of Fine Arts), heykeltıraş Alfio Mongelli tarafından 1998’de Roma’da kurulan özel bir güzel sanatlar akademisidir. Üç yıllık lisansları Diploma Accademico di I livello, iki yıllık yüksek lisansları Diploma Accademico di II livello verir. AB dışı öğrenciler için yıllık ücret yaklaşık 14.000–16.500 €’dur; Türkiye için gelir dilimi istisnası bulunur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1998, özel; AFAM kapsamında MUR yetkili akademi' },
+      { label: 'Eğitim dili', value: 'İtalyanca ve İngilizce (programların çoğunda iki şube)' },
+      { label: 'Kampüsler', value: 'Roma: Ostiense/Garbatella ve Trieste semtleri' },
+      { label: 'Bölümler', value: 'Görsel Sanatlar; Tasarım ve Uygulamalı Sanatlar' },
+      { label: 'Diploma türleri', value: 'Diploma Accademico di I ve II livello; akademik master ve kısa kurslar' },
+      { label: 'Kabul yöntemi', value: 'Programa göre giriş sınavı, portfolyo ve mülakat' },
+    ],
+    intro: [
+      'RUFA, 1998’de heykeltıraş Alfio Mongelli tarafından, Roma’da çağdaş sanata ve yeni medyaya açık bir güzel sanatlar akademisi kurma fikriyle açıldı. Okul bugün resim ve heykelden sinemaya, grafik tasarımdan bilgisayar animasyonu ve görsel efektlere kadar yaklaşık on beş lisans ve yüksek lisans programı sunar.',
+      'RUFA, İtalya’nın sanat ve müzik yükseköğretim sistemi **AFAM** içinde, MUR tarafından akademik diploma vermeye yetkilendirilmiş özel bir akademidir. Üç yıllık lisans 180 AKTS’lik **Diploma Accademico di I livello**, iki yıllık yüksek lisans 120 AKTS’lik **Diploma Accademico di II livello** ile sonuçlanır. Bu diplomalar yasal olarak üniversitelerin laurea ve laurea magistrale dereceleriyle aynı düzeydedir; bu nedenle [YÖK denkliği](/bilgi-bankasi/yok-denkligi) başvurusuna konu olabilir. Kısa kurslar, mesleki gelişim programları ve yaz akademisi ise sertifika verir.',
+      'Türk öğrenciler için RUFA’nın ücret politikasında dikkat çeken bir ayrıntı var. Okul, AB dışı öğrencilere en üst gelir dilimini uyguladığını, ancak Türkiye’yi bu kuralın dışında tuttuğunu açıklar. Bu, Türk öğrencilerin gelir belgeleriyle daha düşük bir dilime yerleştirilebileceği anlamına gelebilir. Uygulamanın ayrıntılarını başvuru sırasında okulla birlikte teyit ediyoruz.',
+      'Roma’da yaşam maliyeti Milano’ya göre biraz daha düşüktür. Sinema, televizyon ve görsel-işitsel üretim sektörünün İtalya’daki merkezi olan Roma, RUFA’nın sinema ve animasyon programlarına doğal bir sektör ortamı sağlar.',
+    ],
+    strengths: [
+      { title: 'Sinema ve film sanatları', text: 'Yönetmenlik, görüntü yönetimi ve kurgu üzerine çalışan sinema programı, Roma’nın film sektörüyle iç içe yürütülür. Yüksek lisans düzeyinde Film Arts programı vardır.' },
+      { title: 'Bilgisayar animasyonu ve görsel efektler', text: 'İki yıllık Computer Animation and Visual Effects programı, 3B modelleme, animasyon ve VFX boru hattını uygulamalı olarak öğretir.' },
+      { title: 'Grafik tasarım, çizgi roman ve illüstrasyon', text: 'Grafik tasarım ile çizgi roman ve illüstrasyon programları, yayıncılık ve reklam sektörüne yönelik portfolyo oluşturmaya odaklanır.' },
+      { title: 'Resim, heykel ve baskı resim', text: 'Akademinin kurucu ruhunu taşıyan güzel sanatlar programları; atölye, sergi ve sanatçı söyleşileriyle yürütülür. Alan için [güzel sanatlar](/italyada-egitim/bolumler/guzel-sanatlar) sayfamıza bakabilirsiniz.' },
+      { title: 'Multimedya, oyun sanatı ve sürdürülebilir moda', text: 'Multimedya ve oyun sanatı, set tasarımı ile sürdürülebilir moda tasarımı programları okulun daha yeni ve disiplinler arası alanlarıdır.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Painting / Sculpture and Installation', 'Set Design', 'Cinema', 'Design', 'Sustainable Fashion Design', 'Photography and Audiovisual', 'Graphic Design', 'Comics and Illustration', 'Multimedia and Game Art'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma).' },
+      { level: 'Yüksek lisans', items: ['Visual and Innovation Design', 'Multimedia Arts and Design', 'Computer Animation and Visual Effects', 'Painting, Sculpture and Printmaking', 'Film Arts'], note: 'İki yıllık, 120 AKTS. AFAM sistemindeki Diploma Accademico di II livello (ikinci düzey akademik diploma). Ayrıca bir yıllık akademik master’lar sunulur.' },
+      { level: 'Hazırlık / Foundation', items: ['Kısa kurslar ve mesleki gelişim programları', 'Yaz akademisi'], note: 'Sertifika verir; akademik derece değildir.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Bazı programlarda giriş sınavı ya da yetenek değerlendirmesi, bazılarında yalnızca mülakat', 'Portfolyo dosyayı güçlendirir', 'İngilizce şube için genellikle B2; İtalyanca şube için CILS/PLIDA gibi bir İtalyanca belgesi', 'Kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+      { level: 'Yüksek lisans', items: ['180 AKTS’lik lisans diploması (üniversite ya da AFAM)', 'Portfolyo zorunlu', 'Mülakat', 'İngilizce ya da İtalyanca B2'] },
+    ],
+    costs: [
+      { item: 'Lisans ücreti (AB dışı, en üst dilim)', value: 'Yaklaşık 14.000 – 16.000 € / yıl', note: 'İngilizce şube ve sinema programı daha yüksek; 1.800 € kayıt ücreti dahil' },
+      { item: 'Yüksek lisans ücreti (AB dışı, en üst dilim)', value: 'Yaklaşık 14.800 – 16.500 € / yıl', note: 'İtalyanca ve İngilizce şubeye göre' },
+      { item: 'Türk öğrenciler için not', value: 'Gelir dilimi istisnası', note: 'Okul Türkiye’yi en üst dilim kuralının dışında tutar; uygulanacak tutar okulla teyit edilmeli' },
+      { item: 'Peşin ödeme indirimi', value: 'Yaklaşık %5', note: 'AB dışı öğrenciler için belirli tarihe kadar tek seferde ödemede' },
+      { item: 'Aylık yaşam gideri (Roma)', value: 'Yaklaşık 950 – 1.300 €', note: 'Konaklama dahil' },
+      { item: 'Öğrenci rezidansı', value: 'Yaklaşık 500 – 700 € / ay', note: 'Anlaşmalı rezidans seçenekleri' },
+    ],
+    scholarships: [
+      'RUFA uluslararası bursları: AB ve AB dışı lisans ve yüksek lisans öğrencilerine ücretin %30–50’sini karşılayan sınırlı sayıda burs; başvurular genellikle Haziran başında kapanır.',
+      'Birinci sınıf öğrencilerine yönelik proje tabanlı burslar.',
+      'Lazio bölgesinin öğrenim hakkı kurumu DiSCo, gelir şartlarına göre AFAM öğrencilerine de burs verebilir; ayrıntılar için [İtalya DSU bursu ve ISEE](/bilgi-bankasi/italya-dsu-bursu-isee).',
+    ],
+    campus: [
+      'RUFA’nın Ostiense/Garbatella kampüsü, Roma’nın sokak sanatı ve alternatif kültür sahnesiyle bilinen bir bölgede, 6.000 metrekarelik bir alana yayılır. Atölyeler, sergi alanları, gösterim salonu ve öğrencilerin buluştuğu ortak alanlar aynı yerleşkededir; kampüs mahalleye açık etkinlikler de düzenler.',
+      'Trieste semtindeki kampüs daha tarihî bir dokuda yer alır. Burada kütüphane, öğrenci hizmetleri, oryantasyon ofisi ve sekreterlik bulunur. İki kampüs arasında toplu taşımayla ulaşım mümkündür.',
+      'Roma, Cinecittà stüdyoları, müzeleri ve sergi alanlarıyla sanat öğrencisi için zengin bir ortamdır. Şehir büyük olduğu için konut seçerken kampüse ulaşımı hesaba katmak gerekir. [Roma dil okulları](/yurtdisi-dil-okullari/italya/roma-dil-okullari) ile İtalyanca hazırlığı, özellikle İtalyanca şubeyi seçecekler için faydalıdır.',
+    ],
+    calendar: [
+      { label: 'Akademik yıl', value: 'Ekim başlangıç' },
+      { label: 'Başvuru', value: 'Genellikle kış ve bahar aylarında; kontenjan dolana kadar ek oturumlar' },
+      { label: 'Burs başvuruları', value: 'Genellikle Mayıs–Haziran başında kapanır' },
+      { label: 'Universitaly ve vize', value: 'Kabul sonrası, genellikle bahar ve yaz aylarında' },
+    ],
+    faqs: [
+      { q: 'RUFA diploması YÖK tarafından tanınır mı?', a: 'RUFA’nın üç yıllık ve iki yıllık programları AFAM sisteminde MUR tarafından tanınan akademik diploma verir; bu nedenle denklik başvurusuna konu olabilir. Denklik kararı program ve ders içeriğine göre YÖK tarafından verilir.' },
+      { q: 'RUFA ücretleri ne kadar?', a: 'AB dışı öğrencilere uygulanan en üst dilimde lisans yaklaşık 14.000–16.000 €, yüksek lisans yaklaşık 14.800–16.500 €’dur. Okul Türkiye’yi en üst dilim kuralından muaf tuttuğunu belirtir; bu nedenle Türk öğrenciler için tutar gelir belgelerine göre değişebilir.' },
+      { q: 'RUFA’da sinema okumak için ne gerekir?', a: 'Lise diploması, dil belgesi ve programın istediği değerlendirme (mülakat, kısa film ya da fotoğraf çalışmalarından oluşan bir portfolyo) gerekir. Portfolyo hazırlığı için [tasarım portfolyosu](/italyada-egitim/rehber/tasarim-portfolyosu) rehberimize bakabilirsiniz.' },
+      { q: 'RUFA’da İngilizce eğitim var mı?', a: 'Evet. Programların çoğunun İngilizce şubesi vardır; İngilizce şube ücretleri İtalyanca şubeye göre biraz daha yüksektir.' },
+      { q: 'RUFA ile Brera arasındaki fark nedir?', a: 'Brera bir devlet akademisidir; ücretleri düşüktür ama eğitim büyük ölçüde İtalyancadır ve giriş sınavları rekabetçidir. RUFA özeldir, ücretleri daha yüksektir, ancak İngilizce şubeler ve sinema-animasyon gibi yeni medya alanlarında daha geniş seçenek sunar.' },
+    ],
+  },
+  // ───────────────────────────── BRERA ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'brera-guzel-sanatlar-akademisi',
+    name: 'Brera Güzel Sanatlar Akademisi',
+    official: 'Accademia di Belle Arti di Brera',
+    city: 'Milano',
+    founded: '1776',
+    type: 'Devlet',
+    website: 'https://www.accademiadibrera.milano.it',
+    seoTitle: 'Brera Güzel Sanatlar Akademisi: Giriş Sınavı ve Ücretler',
+    description:
+      'Accademia di Belle Arti di Brera rehberi: devlet akademisinde resim, heykel, tasarım ve restorasyon, giriş sınavları, İtalyanca şartı ve düşük katkı payı.',
+    lead:
+      'Brera, 1776’dan beri Milano’nun tarihî Palazzo Brera’sında eğitim veren, İtalya’nın en köklü ve en çok başvuru alan devlet güzel sanatlar akademisi.',
+    summary:
+      'Accademia di Belle Arti di Brera, 1776’da Milano’da kurulan bir devlet güzel sanatlar akademisidir. AFAM sistemi içinde üç yıllık Diploma Accademico di I livello ve iki yıllık Diploma Accademico di II livello verir. Kabul giriş sınavıyla yapılır; eğitim büyük ölçüde İtalyancadır. Yurt dışında yaşayan AB dışı öğrenciler için 2026/27 sabit katkı payı yaklaşık 1.300 €’dur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1776, devlet akademisi (AFAM)' },
+      { label: 'Öğrenci sayısı', value: 'Birkaç bin; önemli bir bölümü yabancı öğrenci' },
+      { label: 'Eğitim dili', value: 'Ağırlıklı olarak İtalyanca' },
+      { label: 'Yerleşke', value: 'Palazzo Brera (Pinacoteca di Brera ile aynı bina) ve ek binalar' },
+      { label: 'Diploma türleri', value: 'Diploma Accademico di I ve II livello; restorasyonda 5 yıllık tek döngü' },
+      { label: 'Kabul yöntemi', value: 'Okul bazında giriş sınavı ve mülakat; yabancılar için İtalyanca sınavı' },
+    ],
+    intro: [
+      'Accademia di Belle Arti di Brera, 1776’da Avusturya İmparatoriçesi Maria Theresa döneminde, Milano’daki Palazzo Brera’da kuruldu. Aynı bina bugün İtalya’nın en önemli resim koleksiyonlarından birine sahip Pinacoteca di Brera’ya, bir kütüphaneye ve gözlemevine ev sahipliği yapar. Akademi, Milano’nun sanatçı semti Brera’ya adını veren kurumdur.',
+      'Brera bir **devlet akademisidir** ve İtalya’nın sanat yükseköğretim sistemi AFAM’a bağlıdır. Üniversite değildir, ama verdiği diplomalar yasal olarak üniversite dereceleriyle aynı düzeydedir: üç yıllık **Diploma Accademico di I livello** (180 AKTS) lisansa, iki yıllık **Diploma Accademico di II livello** (120 AKTS) yüksek lisansa karşılık gelir. Restorasyon programı ise beş yıllık tek döngülü bir programdır ve yüksek lisans düzeyinde diploma verir.',
+      'Türk öğrenciler için Brera’nın iki belirgin özelliği var. Birincisi maliyet: yurt dışında yaşayan AB dışı öğrenciler için 2026/27 katkı payı yaklaşık 1.300 € olarak sabitlenmiştir; bu, özel tasarım okullarının çok altındadır. İkincisi dil ve rekabet: eğitim büyük ölçüde İtalyancadır, AB dışı öğrenciler için kontenjan sınırlıdır ve kabul uygulamalı giriş sınavlarına bağlıdır.',
+      'Devlet akademisi diplomaları akademik derece olduğu için [YÖK denkliği](/bilgi-bankasi/yok-denkligi) başvurusuna konu olabilir. Denklik değerlendirmesi program süresi ve ders içeriğine göre yapılır; Türkiye’de güzel sanatlar fakültelerinin dört yıllık olduğu düşünüldüğünde, üç yıllık diplomaların değerlendirilmesinde ek koşullar gündeme gelebilir.',
+    ],
+    strengths: [
+      { title: 'Resim, heykel, grafik ve dekorasyon', text: 'Akademinin tarihî okulları. Atölye geleneği güçlüdür ve öğrenciler çağdaş sanat sahnesinde öne çıkan sanatçılarla çalışır.' },
+      { title: 'Restorasyon', text: 'Beş yıllık, sınırlı kontenjanlı restorasyon programı, kültürel mirasın korunması alanında uzmanlaşmak isteyenler için İtalya’nın saygın seçeneklerindendir.' },
+      { title: 'Sahne tasarımı ve kostüm', text: 'Senografi, sahne kostümü ve tiyatro alanları, Milano’nun opera ve tiyatro kurumlarıyla bağlantılıdır.' },
+      { title: 'Tasarım, moda ve yeni teknolojiler', text: 'Sanatsal tasarım, moda tasarımı, fotoğraf, sinema-video ve yeni sanat teknolojileri programları, akademinin çağdaş yüzünü oluşturur. Moda alanının genel çerçevesi için [moda ve tasarım](/italyada-egitim/bolumler/moda-ve-tasarim) sayfamıza bakabilirsiniz.' },
+      { title: 'Kültürel miras, küratörlük ve sanat terapisi', text: 'Görsel kültür ve küratörlük, kültürel mirasın iletişimi ve sanat terapisi gibi ikinci düzey programlar, sanat ile toplum arasındaki alanlara yönelir.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Pittura (Resim)', 'Scultura (Heykel)', 'Grafica (Grafik / Baskı)', 'Decorazione (Dekorasyon)', 'Scenografia ve Costume per lo spettacolo', 'Progettazione artistica per l’impresa (Sanatsal tasarım)', 'Fotografia, Cinema e video, Nuove tecnologie dell’arte', 'Comunicazione e didattica dell’arte'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma).' },
+      { level: 'Yüksek lisans', items: ['Resim, heykel, grafik ve dekorasyonda ikinci düzey', 'Görsel kültür ve küratörlük', 'Kültürel mirasın değerlendirilmesi ve yaratıcı iletişimi', 'Sanat terapisi', 'Ürün ve moda tasarımı', 'Restorasyon (5 yıllık tek döngü)'], note: 'İki yıllık programlar 120 AKTS’lik Diploma Accademico di II livello (ikinci düzey akademik diploma) verir. Restorasyon, sınırlı kontenjanlı tek döngülü bir programdır.' },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Universitaly ön başvurusu ve AB dışı öğrenci kontenjanı', 'Yabancı öğrenciler için İtalyanca yeterlik sınavı (genellikle B1–B2 düzeyi beklenir)', 'Okula göre giriş sınavı: genel kültür ve alan soruları, uygulamalı çizim veya serbest konulu çalışma, ardından mülakat', 'Restorasyonda ayrı ve daha rekabetçi sınav'] },
+      { level: 'Yüksek lisans', items: ['180 AKTS’lik lisans diploması (AFAM ya da üniversite)', 'Portfolyo ve mülakat; bazı programlarda yazılı değerlendirme', 'İtalyanca yeterlik', 'Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+    ],
+    costs: [
+      { item: 'Yıllık katkı payı (yurt dışında yaşayan AB dışı öğrenci)', value: 'Yaklaşık 1.300 €', note: '2026/27 için sabit tutar; iki taksitte ödenir' },
+      { item: 'Bölgesel öğrenim hakkı vergisi', value: 'Yaklaşık 190 € / yıl', note: 'Lombardiya; ayrıca 16 € damga vergisi' },
+      { item: 'Devlet harcı', value: 'Küçük bir yıllık tutar', note: 'Posta yoluyla Gelir İdaresi’ne ödenir' },
+      { item: 'Aylık yaşam gideri (Milano)', value: 'Yaklaşık 1.100 – 1.500 €', note: 'Konaklama dahil' },
+      { item: 'Malzeme giderleri', value: 'Yaklaşık 300 – 1.000 € / yıl', note: 'Resim, heykel ve restorasyonda daha yüksek' },
+    ],
+    scholarships: [
+      'Lombardiya bölgesel öğrenim hakkı bursu (DSU): AFAM öğrencileri de gelir şartlarına göre katkı payı muafiyeti ve burs alabilir. Ayrıntılar için [İtalya DSU bursu ve ISEE](/bilgi-bankasi/italya-dsu-bursu-isee).',
+      'Burs sahibi öğrencilere yönelik özel katkı payı düzenlemesi.',
+      'İtalyan hükümeti bursları için [hükümet bursları](/italyada-egitim/rehber/hukumet-burslari) rehberimize bakabilirsiniz.',
+    ],
+    campus: [
+      'Derslerin önemli bölümü, Milano’nun en sevilen semtlerinden Brera’daki tarihî Palazzo Brera’da yapılır. Öğrenciler her gün Pinacoteca’daki Rönesans ve Barok başyapıtlarının bulunduğu binaya girer; avlu, akademinin buluşma noktasıdır. Öğrenci sayısındaki artış nedeniyle bazı programlar şehirdeki ek binalarda yürütülür.',
+      'Brera semti galeriler, kafeler ve sanatçı atölyeleriyle doludur, ancak kiralar yüksektir. Öğrencilerin çoğu metroyla ulaşılabilen daha uygun semtlerde paylaşımlı daire tutar. Bütçe planı için [yaşam maliyeti](/italyada-egitim/rehber/yasam-maliyeti) rehberimize bakabilirsiniz.',
+      'Brera’ya hazırlık uzun soluklu bir süreçtir: İtalyanca en az B1–B2 düzeyine getirilmeli, uygulamalı sınava yönelik çizim çalışmaları yapılmalıdır. Dil hazırlığı için [Milano dil okulları](/yurtdisi-dil-okullari/italya/milano-dil-okullari) ve [CILS/CELI sınavları](/italyada-egitim/sinavlar/cils-celi) iyi bir başlangıçtır.',
+    ],
+    calendar: [
+      { label: 'Universitaly ön başvurusu', value: 'Genellikle bahar aylarında açılır; AB dışı kontenjan için vize sürecinden önce tamamlanmalı' },
+      { label: 'Giriş sınavları', value: 'Genellikle Eylül’de; İtalyanca sınavı akademik sınavlardan önce yapılır' },
+      { label: 'Kayıt', value: 'Sınav sonuçlarının ardından Eylül sonu–Ekim; geç kayıtta ek ücret uygulanır' },
+      { label: 'Akademik yıl', value: 'Ekim–Kasım başlangıç' },
+    ],
+    faqs: [
+      { q: 'Brera bir üniversite mi?', a: 'Hayır, Brera bir devlet güzel sanatlar akademisidir ve AFAM sistemine bağlıdır. Ancak verdiği Diploma Accademico di I ve II livello dereceleri yasal olarak üniversite lisans ve yüksek lisans dereceleriyle aynı düzeydedir.' },
+      { q: 'Brera’da eğitim ücretli mi?', a: 'Devlet akademisi olduğu için ücretler düşüktür. Yurt dışında yaşayan ve ISEE hesaplanamayan AB dışı öğrenciler için 2026/27 katkı payı yaklaşık 1.300 € olarak belirlenmiştir; buna bölgesel vergi ve damga vergisi eklenir.' },
+      { q: 'Brera’ya İngilizce bilerek girilebilir mi?', a: 'Eğitim büyük ölçüde İtalyancadır ve yabancı öğrencilerden İtalyanca yeterlik sınavını geçmeleri beklenir. İtalyanca bilmeden Brera’da okumak gerçekçi değildir; en az B1–B2 düzeyine ulaşmak gerekir.' },
+      { q: 'Brera giriş sınavı nasıl yapılır?', a: 'Okula göre değişir. Resim gibi programlarda genel kültür ve alan bilgisini ölçen sorular, belirlenen konuda uygulamalı çizim, adayın seçtiği temada çalışma ve ardından mülakat yer alabilir. Sınav aşamaları genellikle birkaç güne yayılır.' },
+      { q: 'Brera diploması YÖK denkliği alır mı?', a: 'Brera’nın diplomaları akademik derece olduğu için denklik başvurusuna konu olabilir. Üç yıllık lisansların Türkiye’deki dört yıllık programlarla karşılaştırılmasında ek koşullar gündeme gelebilir; kayıttan önce güncel mevzuatı kontrol etmenizi öneririz.' },
+      { q: 'Brera mı, özel bir tasarım okulu mu?', a: 'Brera düşük ücretli ve köklü bir devlet akademisidir, ama İtalyanca ve uygulamalı sınav gerektirir. Özel okullar İngilizce eğitim ve portfolyoya dayalı kabul sunar, ancak yıllık ücretleri 13.000–26.000 € aralığındadır. Bütçe, dil ve hedef alana göre karar vermek gerekir.' },
+    ],
+  },
+  // ───────────────────────────── KONSERVATUVAR ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'milano-giuseppe-verdi-konservatuvari',
+    name: 'Milano Giuseppe Verdi Konservatuvarı',
+    official: 'Conservatorio di Musica "Giuseppe Verdi" di Milano',
+    city: 'Milano',
+    founded: '1807',
+    type: 'Devlet',
+    website: 'https://www.consmi.it',
+    seoTitle: 'Milano Giuseppe Verdi Konservatuvarı: Yetenek Sınavı 2027',
+    description:
+      'Milano Giuseppe Verdi Konservatuvarı’na giriş: triennio ve biennio programları, yetenek sınavı, İtalyanca testi, katkı payı ve 2027 başvuru takvimi.',
+    lead:
+      'Conservatorio “Giuseppe Verdi”, 1807’den beri Milano’da müzik eğitimi veren, İtalya’nın en büyük devlet konservatuvarı. Kabul yalnızca yetenek sınavıyla yapılır.',
+    summary:
+      'Milano Giuseppe Verdi Konservatuvarı, 1807’de kurulan bir devlet müzik yükseköğretim kurumudur. AFAM sistemi içinde üç yıllık Triennio (Diploma Accademico di I livello, 180 AKTS) ve iki yıllık Biennio (II livello, 120 AKTS) verir. Kabul; müzik teorisi testi ve enstrüman veya ses icrasından oluşan yetenek sınavıyla yapılır. Yabancılar ayrıca İtalyanca testine girer.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1807, devlet konservatuvarı (AFAM)' },
+      { label: 'Eğitim dili', value: 'İtalyanca (bireysel derslerde İngilizce mümkün olabilir)' },
+      { label: 'Diploma türleri', value: 'Triennio (I livello), Biennio (II livello); doktora programı' },
+      { label: 'Konser salonları', value: 'Sala Verdi (yaklaşık 1.400 kişilik) ve daha küçük Sala Puccini' },
+      { label: 'Kabul yöntemi', value: 'Teori testi (%20) ve uygulamalı yetenek sınavı (%80)' },
+      { label: 'Konum', value: 'Milano merkezi, Santa Maria della Passione kilisesine bitişik tarihî manastır' },
+    ],
+    intro: [
+      'Milano Konservatuvarı, Napolyon döneminde 1807’de çıkarılan bir kararnameyle kuruldu ve ertesi yıl eğitime başladı. Okulun en bilinen hikâyesi, genç Giuseppe Verdi’nin giriş başvurusunun reddedilmesi ve konservatuvarın sonradan onun adını almasıdır. Kuruluşundan bu yana aynı yerde, Santa Maria della Passione kilisesinin yanındaki tarihî manastır binasında eğitim verir.',
+      'Konservatuvar, İtalya’nın sanat ve müzik yükseköğretim sistemi **AFAM**’a bağlı bir devlet kurumudur. Üç yıllık **Triennio** programı 180 AKTS’lik **Diploma Accademico di I livello**, iki yıllık **Biennio** programı 120 AKTS’lik **Diploma Accademico di II livello** verir. Bu diplomalar yasal olarak üniversite lisans ve yüksek lisans dereceleriyle aynı düzeydedir. Konservatuvar son yıllarda AFAM doktora programları da açmıştır.',
+      'Konservatuvarda ayrıca yükseköğretim öncesi **hazırlık (propedeutico)** kursları, tek ders kayıtları ve gençlere yönelik programlar vardır. Bunlar akademik derece değildir. Türkiye’de [YÖK denkliği](/bilgi-bankasi/yok-denkligi) ya da akademik kariyer planlayan bir öğrencinin Triennio veya Biennio programına kayıt olması gerekir.',
+      'Kabul tamamen yeteneğe dayalıdır. Konservatuvar kontenjanlarını sınav sıralamasıyla doldurur; teori testi puanın yüzde 20’sini, uygulamalı sınav yüzde 80’ini oluşturur. Yabancı adaylar akademik sınavlardan önce İtalyanca yeterlik testine girer. Hazırlık sürecinde enstrüman repertuvarı kadar İtalyanca da ciddiye alınmalıdır.',
+    ],
+    strengths: [
+      { title: 'Enstrüman icrası', text: 'Piyano, yaylı çalgılar, nefesli çalgılar, arp, gitar, org ve vurmalı çalgılar. Bireysel ders, oda müziği ve orkestra çalışması programın temelidir.' },
+      { title: 'Şan ve opera', text: 'Milano’nun opera geleneği ve La Scala’ya yakınlık, şan öğrencileri için güçlü bir ortam sağlar. Opera repertuvarı ve sahne çalışmaları programın parçasıdır.' },
+      { title: 'Kompozisyon ve şeflik', text: 'Kompozisyon, orkestra şefliği ve koro şefliği bölümleri, konservatuvarın tarihsel olarak güçlü olduğu alanlardır.' },
+      { title: 'Caz ve elektronik müzik', text: 'Caz bölümü ve konservatuvarın caz orkestrası, elektronik müzik ve ses teknolojileri programları çağdaş müziğe yönelen öğrencilere hitap eder.' },
+      { title: 'Konser hayatı ve kütüphane', text: 'Konservatuvar yılda çok sayıda konser düzenler; öğrenciler Sala Verdi ve Sala Puccini’de sahneye çıkar. Kütüphanesi İtalya’nın en zengin müzik koleksiyonlarından birine sahiptir. Alan için [İtalya’da müzik eğitimi](/italyada-egitim/bolumler/muzik) sayfamıza bakabilirsiniz.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Triennio: piyano, keman, viyola, viyolonsel, kontrbas', 'Nefesli ve vurmalı çalgılar, arp, gitar, org', 'Şan (lirik şan)', 'Kompozisyon', 'Caz', 'Elektronik müzik', 'Eski müzik çalgıları'], note: 'Üç yıllık, 180 AKTS. AFAM sistemindeki Diploma Accademico di I livello (birinci düzey akademik diploma).' },
+      { level: 'Yüksek lisans', items: ['Biennio: enstrüman ve şan icrası', 'Kompozisyon ve orkestra şefliği', 'Oda müziği', 'Caz ve elektronik müzik', 'Müzik eğitimi alanları'], note: 'İki yıllık, 120 AKTS. AFAM sistemindeki Diploma Accademico di II livello (ikinci düzey akademik diploma).' },
+      { level: 'Doktora', items: ['AFAM doktora programı (müzik, sahne sanatları ve disiplinler arası alanlar)'], note: 'Çağrılar genellikle yaz aylarında yayımlanır.' },
+      { level: 'Hazırlık / Foundation', items: ['Propedeutico (hazırlık) kursları', 'Tek ders kayıtları'], note: 'Akademik derece değildir.' },
+    ],
+    admission: [
+      { level: 'Triennio', items: ['Lise diploması (12 yıllık); İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Universitaly ön başvurusu (AB dışı adaylar)', 'İtalyanca yeterlik testi (yabancılar için)', 'Müzik teorisi ve kültürü testi (%20)', 'Enstrüman veya ses icrasından oluşan uygulamalı yetenek sınavı (%80); repertuvar programdan programa değişir'] },
+      { level: 'Biennio', items: ['Birinci düzey akademik diploma ya da müzikte lisans', 'Uygulamalı yetenek sınavı ve mülakat', 'İtalyanca yeterlik testi', 'Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+    ],
+    costs: [
+      { item: 'Yıllık katkı payı (AB dışı)', value: 'En üst dilim; yaklaşık 2.000 – 2.500 €', note: 'AB dışı öğrencilere ISEE indirimi uygulanmaz; güncel tutar konservatuvardan teyit edilmeli' },
+      { item: 'Kayıt ücreti', value: 'Yaklaşık 150 €', note: 'Bölgesel öğrenim hakkı vergisi dahil' },
+      { item: 'Sınav ücreti', value: 'Yaklaşık 56 € + İtalyanca testi için yaklaşık 50 €', note: '2026/27 için ilan edilen tutarlar' },
+      { item: 'Aylık yaşam gideri (Milano)', value: 'Yaklaşık 1.100 – 1.500 €', note: 'Konaklama dahil' },
+      { item: 'Enstrüman ve çalışma odası', value: 'Değişken', note: 'Evde çalışma için ses yalıtımı ve komşu izni önemli; bazı öğrenciler stüdyo kiralar' },
+    ],
+    scholarships: [
+      'Lombardiya bölgesel öğrenim hakkı bursu (DSU): konservatuvar öğrencileri de gelir şartlarına göre başvurabilir. Ayrıntılar için [İtalya DSU bursu ve ISEE](/bilgi-bankasi/italya-dsu-bursu-isee).',
+      'Konservatuvarın iç ödülleri ve yarışmaları; başarılı öğrencilere verilen ödüller ve konser fırsatları.',
+      'Yarı zamanlı öğrenci işleri (200 saatlik iş bursları) gibi kurum içi imkânlar.',
+    ],
+    campus: [
+      'Konservatuvar, Milano’nun merkezinde, Duomo’ya yürüme mesafesindeki tarihî bir manastır yapısında yer alır. İç avlular, çalışma odaları ve konser salonları aynı binadadır. Yaklaşık 1.400 kişilik Sala Verdi, akustiğiyle Avrupa’nın önemli salonlarından biri olarak anılır; daha küçük Sala Puccini oda müziği ve öğrenci konserlerine ev sahipliği yapar.',
+      'Milano, La Scala başta olmak üzere opera evleri, orkestralar ve konser salonlarıyla müzik öğrencisi için yoğun bir kültürel ortam sunar. Öğrenciler indirimli bilet imkânlarından yararlanabilir. Şehirdeki genel yaşam için [Milano’da öğrenci olmak](/italyada-egitim/rehber/milanoda-ogrenci-olmak) rehberimize bakabilirsiniz.',
+      'Müzik öğrencisinin konut aramasında farklı bir ölçüt vardır: evde enstrüman çalışabilmek. Kira sözleşmesinde bu konunun açıkça konuşulması gerekir. [Konaklama](/italyada-egitim/hizmetler/konaklama) sürecinde bu ihtiyacı dikkate alarak destek veriyoruz.',
+    ],
+    calendar: [
+      { label: 'Ana başvuru dönemi', value: 'Genellikle bahar aylarında; sınavlar yaz başında yapılır' },
+      { label: 'Ek (suppletiva) oturum', value: 'Başvurular genellikle Temmuz–Ağustos, sınavlar Eylül’de' },
+      { label: 'İtalyanca ve teori testleri', value: 'Uygulamalı sınavlardan önce, genellikle Eylül başında' },
+      { label: 'Universitaly ön başvurusu', value: 'Vize başvurusundan önce, genellikle bahar ve yaz aylarında' },
+    ],
+    faqs: [
+      { q: 'Milano Konservatuvarı’na nasıl girilir?', a: 'Kabul yetenek sınavıyla yapılır. Müzik teorisi ve kültürü testi puanın yüzde 20’sini, enstrüman veya ses icrasından oluşan uygulamalı sınav yüzde 80’ini oluşturur. Yabancı adaylar ayrıca İtalyanca testine girer. Kontenjanlar sınav sıralamasına göre dağıtılır.' },
+      { q: 'Konservatuvar diploması üniversite diploması yerine geçer mi?', a: 'Triennio ve Biennio programları AFAM sisteminde Diploma Accademico di I ve II livello verir; bunlar yasal olarak üniversite lisans ve yüksek lisans dereceleriyle aynı düzeydedir. Hazırlık kursları ise akademik derece değildir.' },
+      { q: 'Konservatuvar ücretleri ne kadar?', a: 'Devlet kurumu olduğu için ücretler düşüktür. AB dışı öğrencilere en üst katkı payı dilimi uygulanır; bu tutar geçmiş yıllarda yıllık yaklaşık 2.000–2.500 € civarında olmuştur. Ayrıca kayıt ve sınav ücretleri ödenir.' },
+      { q: 'İtalyanca bilmeden konservatuvara girilebilir mi?', a: 'Yabancı adaylar İtalyanca yeterlik testine girer ve teorik dersler ağırlıklı olarak İtalyancadır. Bireysel derslerde İngilizce kullanılabilse de en az orta düzey İtalyanca gereklidir. Hazırlık için [CILS/CELI sınavları](/italyada-egitim/sinavlar/cils-celi) sayfamıza bakabilirsiniz.' },
+      { q: 'Konservatuvar sınavına nasıl hazırlanmalıyım?', a: 'Seçtiğiniz bölümün sınav programını (repertuvar listesi, etüt ve eser sayısı) konservatuvarın yayımladığı belgelerden takip etmeli, teori ve kulak eğitimi çalışmalı ve İtalyancanızı geliştirmelisiniz. Başvuru takvimini kaçırmamak için hazırlığa en az bir yıl önceden başlamanızı öneririz.' },
+    ],
+  },
+  // ───────────────────────────── IUAV ─────────────────────────────
+  {
+    country: 'italya',
+    slug: 'venedik-iuav-universitesi',
+    name: 'Venedik IUAV Üniversitesi',
+    official: 'Università Iuav di Venezia',
+    city: 'Venedik',
+    founded: '1926',
+    type: 'Devlet',
+    website: 'https://www.iuav.it',
+    seoTitle: 'Venedik IUAV Üniversitesi: Mimarlık ve Tasarım Rehberi',
+    description:
+      'Università Iuav di Venezia: mimarlık, şehircilik, tasarım, moda ve sanat bölümleri, İngilizce yüksek lisanslar, 2026/27 katkı payı ve kabul şartları.',
+    lead:
+      'Iuav, mimarlık okulu olarak kurulan ve bugün mimarlık, şehircilik, tasarım, moda, görsel sanatlar ve tiyatroya odaklanan Venedik’teki küçük ölçekli devlet üniversitesi.',
+    summary:
+      'Università Iuav di Venezia, 1926’da bir mimarlık enstitüsü olarak kurulan devlet üniversitesidir. Mimarlık, şehir ve bölge planlama, ürün ve iletişim tasarımı, moda, görsel sanatlar ve tiyatro alanlarında laurea ve laurea magistrale verir. Lisanslar ağırlıklı İtalyancadır, İngilizce yüksek lisanslar vardır. 2026/27 en üst katkı payı yaklaşık 3.000 €’dur.',
+    facts: [
+      { label: 'Kuruluş ve statü', value: '1926, devlet üniversitesi' },
+      { label: 'Ölçek', value: 'Küçük ve uzmanlaşmış; proje alanlarına odaklı' },
+      { label: 'Eğitim dili', value: 'Lisans İtalyanca; bazı yüksek lisanslar İngilizce' },
+      { label: 'Yerleşkeler', value: 'Tolentini, Cotonificio Veneziano, Magazzini Ligabue, Terese (Venedik)' },
+      { label: 'Diploma türleri', value: 'Laurea, laurea magistrale, master ve doktora (üniversite dereceleri)' },
+      { label: 'Ücret sistemi', value: 'Gelire dayalı katkı payı; uluslararası öğrenciler için sabit tarife seçeneği' },
+    ],
+    intro: [
+      'Iuav, 1926’da Venedik’te mimar yetiştirmek amacıyla bir yükseköğretim enstitüsü olarak kuruldu. 20. yüzyılın ortasında Carlo Scarpa ve Bruno Zevi gibi isimlerin ders verdiği okul, İtalyan mimarlık eleştirisinin ve tarih yazımının merkezlerinden biri oldu. 2001’de üniversite statüsüne geçti ve programlarını şehircilik, tasarım, moda, görsel sanatlar ve tiyatro alanlarına genişletti.',
+      'Bu listede Iuav’ı diğer kurumlardan ayıran nokta statüsüdür. Iuav bir AFAM akademisi değil, **devlet üniversitesidir**. Verdiği dereceler klasik üniversite dereceleridir: üç yıllık **laurea**, iki yıllık **laurea magistrale**, birinci ve ikinci düzey master’lar ve doktora. Bu nedenle mimarlık ve tasarım alanında, [YÖK denkliği](/bilgi-bankasi/yok-denkligi) süreci açısından en tanıdık diploma yapısını sunan kurumlardan biridir.',
+      'Ücretler de devlet üniversitesi mantığıyla belirlenir. 2026/27 için tüm programlarda geçerli en yüksek toplam katkı payı yaklaşık 3.000 €’dur ve tutar aile gelirine göre düşebilir. Iuav, belirli gelir seviyesinin altındaki ülkelerden gelen uluslararası öğrenciler için sabit bir tarife de uygular; bu seçenek bölgesel bursla birlikte kullanılamaz.',
+      'Dil konusunda gerçekçi olmak gerekir. Lisans programlarının neredeyse tamamı İtalyancadır. İngilizce seçenekler yüksek lisansta yoğunlaşır; özellikle İngilizce Architecture laurea magistrale programı ve şehir planlama alanındaki İngilizce program uluslararası öğrencilerin en çok başvurduğu seçeneklerdir.',
+    ],
+    strengths: [
+      { title: 'Mimarlık', text: 'Iuav’ın kuruluş alanı. Lisans ve yüksek lisans düzeyinde mimari tasarım, restorasyon ve yapı teknolojisi; yüksek lisansta İngilizce Architecture programı. Alanın genel çerçevesi için [İtalya’da mimarlık](/italyada-egitim/bolumler/mimarlik) sayfamıza bakabilirsiniz.' },
+      { title: 'Şehir ve bölge planlama', text: 'İtalya’da şehircilik eğitiminin öncü merkezlerinden biri. Kentsel dönüşüm, iklim uyumu ve kıyı kentleri üzerine çalışmalarda Venedik’in kendisi bir laboratuvardır.' },
+      { title: 'Ürün ve iletişim tasarımı', text: 'Endüstriyel ürün ve görsel iletişim tasarımı programları, Veneto bölgesinin mobilya, gözlük ve üretim sanayisiyle bağlantılıdır.' },
+      { title: 'Moda ve multimedya sanatları', text: 'Moda tasarımı ve multimedya sanatları lisansı, moda sistemini kültürel ve sanatsal boyutuyla ele alan bir üniversite programıdır.' },
+      { title: 'Görsel sanatlar ve tiyatro', text: 'Görsel sanatlar ile tiyatro ve sahne sanatları programları, Venedik Bienali’nin sanat ve mimarlık sergileriyle beslenen bir ortamda yürütülür.' },
+    ],
+    programs: [
+      { level: 'Lisans', items: ['Architettura (Mimarlık)', 'Urbanistica e pianificazione del territorio (Şehir ve bölge planlama)', 'Design del prodotto e della comunicazione visiva', 'Design della moda e arti multimediali', 'Arti visive (Görsel sanatlar)', 'Teatro e arti performative'], note: 'Üç yıllık laurea, 180 AKTS; eğitim dili İtalyanca.' },
+      { level: 'Yüksek lisans', items: ['Architecture (İngilizce) ve Architettura (İtalyanca)', 'Şehir planlama (İngilizce seçenekli)', 'Ürün tasarımı ve iletişim tasarımı', 'Moda tasarımı', 'Görsel sanatlar', 'Tiyatro ve sahne sanatları'], note: 'İki yıllık laurea magistrale, 120 AKTS. İngilizce program listesi her yıl güncellenir.' },
+      { level: 'Doktora', items: ['Mimarlık, şehircilik, tasarım ve sanat alanlarında doktora programları'] },
+    ],
+    admission: [
+      { level: 'Lisans', items: ['12 yıllık lise diploması; İtalya’da kayıt için genellikle YKS sonuç belgesi', 'Universitaly ön başvurusu ve AB dışı kontenjan', 'Mimarlıkta sınırlı kontenjanlı giriş testi; ayrıntılar için [mimarlık sınavı](/italyada-egitim/sinavlar/mimarlik-sinavi) sayfamız', 'Diğer programlarda test ya da sözlü değerlendirme', 'İtalyanca yeterlik: genellikle B2'] },
+      { level: 'Yüksek lisans', items: ['İlgili alanda lisans diploması ve transkript', 'Portfolyo (mimarlık ve tasarım programlarında)', 'İngilizce programlarda genellikle B2 düzeyi (IELTS 6.0 civarı) ya da eşdeğeri', 'Motivasyon mektubu; bazı programlarda mülakat', 'Kabul sonrası Universitaly ön başvurusu ve CIMEA/DoV belgesi'] },
+    ],
+    costs: [
+      { item: 'Yıllık katkı payı (en üst)', value: 'Yaklaşık 3.000 €', note: '2026/27; bölgesel vergi ve damga vergisi dahil, üç taksitte ödenir' },
+      { item: 'Gelire göre katkı payı', value: 'Yaklaşık 900 – 3.000 €', note: 'ISEE parificato belgesiyle düşük dilime geçilebilir' },
+      { item: 'Uluslararası sabit tarife', value: 'Gelir şartına bağlı', note: 'Belirli gelir seviyesinin altındaki ülkelerden gelenler için; uygunluk okulla teyit edilmeli' },
+      { item: 'Aylık yaşam gideri (Venedik)', value: 'Yaklaşık 1.000 – 1.400 €', note: 'Konaklama dahil; Mestre’de daha uygun' },
+      { item: 'Oda kirası', value: 'Yaklaşık 450 – 750 € / ay', note: 'Tarihî merkezde yüksek; Mestre ve Padova hattı alternatif' },
+    ],
+    scholarships: [
+      'Study@Iuav: İngilizce yüksek lisanslara kabul edilen başarılı uluslararası öğrencilere katkı payı muafiyeti (2026/27 için 40 kontenjan); ilk başvuru dönemindeki adaylar otomatik olarak değerlendirilir.',
+      'Veneto bölgesel öğrenim hakkı bursu (ESU Venezia): gelir şartlarına göre burs, yurt ve yemek desteği. Ayrıntılar için [İtalya DSU bursu ve ISEE](/bilgi-bankasi/italya-dsu-bursu-isee).',
+      'Gelire dayalı katkı payı indirimi: ISEE parificato ile en üst dilimden daha düşük bir dilime geçmek mümkündür.',
+    ],
+    campus: [
+      'Iuav’ın yerleşkeleri Venedik’in tarihî dokusuna dağılmıştır. Ana bina Tolentini, eski bir manastırdan dönüştürülmüştür ve girişi Carlo Scarpa tasarımıdır. Santa Marta’daki Cotonificio Veneziano, eski bir pamuk fabrikasının yeniden kullanımıyla oluşturulan stüdyo ve laboratuvar alanlarına sahiptir. Magazzini Ligabue ve Terese gibi yapılar da derslik ve atölye olarak kullanılır.',
+      'Venedik’te öğrenci olmak benzersiz bir deneyimdir: ulaşım vaporetto ve yürüyüşle sağlanır, şehir bir mimarlık ve şehircilik laboratuvarı gibidir. Mimarlık ve sanat bienalleri, öğrencilerin dünyanın önde gelen tasarımcı ve sanatçılarının işlerini yakından izlemesini sağlar.',
+      'Tarihî merkezde kiralar yüksek ve turist yoğunluğu fazladır. Birçok öğrenci anakaradaki Mestre’de ya da trenle yakın şehirlerde yaşar. Şehir seçenekleri ve yaşam maliyeti için [öğrenci şehirleri](/italyada-egitim/rehber/ogrenci-sehirleri) rehberimize bakabilirsiniz; aynı bölgede bir başka seçenek olarak [Ca’ Foscari Üniversitesi](/universiteler/italya/ca-foscari-universitesi) de Venedik’tedir.',
+    ],
+    calendar: [
+      { label: 'İngilizce yüksek lisans başvuruları', value: 'Genellikle kış ve bahar başında birkaç çağrı dönemi (ilk dönem genellikle Mart’ta kapanır)' },
+      { label: 'Lisans giriş testleri', value: 'Genellikle bahar ve yaz aylarında; mimarlıkta kontenjan sınırlı' },
+      { label: 'Universitaly ön başvurusu', value: 'Kabulden sonra, vize başvurusundan önce' },
+      { label: 'Akademik yıl', value: 'Eylül sonu–Ekim başlangıç' },
+    ],
+    faqs: [
+      { q: 'Venedik IUAV Üniversitesi devlet üniversitesi mi?', a: 'Evet. Iuav bir devlet üniversitesidir ve laurea, laurea magistrale ve doktora gibi klasik üniversite dereceleri verir. Bu yönüyle AFAM akademilerinden ve özel tasarım okullarından ayrılır.' },
+      { q: 'IUAV ücretleri ne kadar?', a: '2026/27 için en yüksek toplam katkı payı yaklaşık 3.000 €’dur ve aile gelirine göre düşebilir. Belirli gelir seviyesinin altındaki ülkelerden gelenler için sabit tarife seçeneği vardır. İngilizce yüksek lisanslarda başarılı öğrencilere Study@Iuav muafiyeti verilir.' },
+      { q: 'IUAV’da İngilizce mimarlık okunabilir mi?', a: 'Lisans İtalyancadır. Yüksek lisansta İngilizce Architecture programı vardır. İngilizce lisans arayanlar diğer üniversitelerin seçeneklerine de bakmalıdır; genel liste için [İngilizce programlar ve dil belgesi](/italyada-egitim/rehber/ingilizce-programlar-ve-dil-belgesi) rehberimize göz atın.' },
+      { q: 'IUAV diploması YÖK tarafından tanınır mı?', a: 'Iuav bir devlet üniversitesi olduğu için diplomaları genellikle denklik sürecinde tanınan türdendir. Mimarlık gibi meslek alanlarında ise Türkiye’de mesleki yetki için ek değerlendirmeler gerekebilir; kayıttan önce güncel mevzuatı kontrol etmenizi öneririz.' },
+      { q: 'IUAV mı, Milano Politeknik mi?', a: 'Milano Politeknik çok daha büyük bir teknik üniversitedir ve İngilizce program sayısı fazladır. Iuav ise küçük, mimarlık-şehircilik-sanat odaklı ve Venedik gibi benzersiz bir şehirde yer alır. Karşılaştırma için [Milano Politeknik Üniversitesi](/universiteler/italya/milano-politeknik-universitesi) sayfamıza bakabilirsiniz.' },
+      { q: 'IUAV’da moda okunabilir mi?', a: 'Evet. Iuav’ın moda tasarımı ve multimedya sanatları lisansı ile moda alanında yüksek lisansı vardır. Bu programlar üniversite derecesi verir ve eğitim dili ağırlıklı olarak İtalyancadır.' },
+    ],
+  },
+]

@@ -5,7 +5,8 @@ import Home from './pages/Home'
 import { programs } from './data/programs'
 import { services } from './data/services'
 import { redirects } from './data/redirects'
-import { languageCityRouting, universityRouting, glossaryRouting, localSlugs, priceRouting } from './data/routing'
+import { languageCityRouting, universityRouting, universitySlugRouting, priceUniversityFiles, glossaryRouting, localSlugs, priceRouting, italyRouting } from './data/routing'
+import { italyLoaders } from './data/italy/load'
 import { priceLoaders } from './data/prices/load'
 import { universityLoaders } from './data/universities/load'
 import { glossaryLoaders } from './data/glossary/load'
@@ -44,6 +45,7 @@ const langCityMod = () => import('./pages/LanguageCity')
 const localMod = () => import('./pages/Local')
 const uniMod = () => import('./pages/University')
 const pricesMod = () => import('./pages/Prices')
+const italyMod = () => import('./pages/Italy')
 
 const programRoutes: RouteObject[] = programs.flatMap((p) => [
   { path: p.slug, ...page(programsMod, 'ProgramHub', { programKey: p.key }) },
@@ -64,17 +66,31 @@ const langCityRoutes: RouteObject[] = Object.entries(languageCityRouting).map(([
   }
 })
 
-// Üniversite detay sayfaları: her ülke yalnızca kendi içerik dosyasını yükler
-const uniRoutes: RouteObject[] = Object.entries(universityRouting).map(([country, files]) => {
-  return {
-    path: `universiteler/${country}/:slug`,
-    lazy: async () => {
-      const [m, ...data] = await Promise.all([uniMod(), ...files.map((f) => universityLoaders[f]())])
-      const C = m.UniversityPage
-      return { element: <C country={country} unis={data.flat()} /> }
-    },
-  }
+// Üniversite detay sayfaları: her ülke yalnızca kendi içerik dosyasını yükler.
+// Çok üniversiteli ülkelerde (universitySlugRouting) her üniversite yalnızca kendi dosyasını yükler.
+const uniRoute = (path: string, country: string, files: string[], slug?: string): RouteObject => ({
+  path,
+  lazy: async () => {
+    const [m, ...data] = await Promise.all([uniMod(), ...files.map((f) => universityLoaders[f as keyof typeof universityLoaders]())])
+    const C = m.UniversityPage
+    return { element: <C country={country} unis={data.flat()} slug={slug} /> }
+  },
 })
+const uniRoutes: RouteObject[] = Object.entries(universityRouting).flatMap(([country, files]) => {
+  const bySlug = universitySlugRouting[country]
+  if (bySlug) return Object.entries(bySlug).map(([slug, file]) => uniRoute(`universiteler/${country}/${slug}`, country, [file], slug))
+  return [uniRoute(`universiteler/${country}/:slug`, country, files)]
+})
+
+// İtalya bölümü (/italyada-egitim): her sayfa yalnızca kendi içerik dosyasını yükler
+const italyRoutes: RouteObject[] = Object.entries(italyRouting).map(([path, file]) => ({
+  path,
+  lazy: async () => {
+    const [m, list] = await Promise.all([italyMod(), italyLoaders[file]()])
+    const C = m.ItalyArticlePage
+    return { element: <C path={`/${path}`} articles={list} /> }
+  },
+}))
 
 // Kavram rehberleri: liste menüde, tam içerik yalnızca rehber sayfasında yüklenir
 const glossaryRoutes: RouteObject[] = Object.entries(glossaryRouting).map(([slug, file]) => ({
@@ -90,7 +106,7 @@ const glossaryRoutes: RouteObject[] = Object.entries(glossaryRouting).map(([slug
 const priceRoutes: RouteObject[] = Object.entries(priceRouting).map(([slug, { country, file }]) => ({
   path: `fiyatlar/${slug}`,
   lazy: async () => {
-    const uniFiles = universityRouting[country] ?? []
+    const uniFiles = priceUniversityFiles[country] ?? universityRouting[country] ?? []
     const [m, pages, ...unis] = await Promise.all([pricesMod(), priceLoaders[file](), ...uniFiles.map((f) => universityLoaders[f]())])
     const C = m.PricePageRoute
     return { element: <C slug={slug} pages={pages} unis={unis.flat()} /> }
@@ -126,6 +142,13 @@ export const routes: RouteObject[] = [
       { path: 'almanyadaki-ozel-universiteler', ...page(germanyMod, 'GermanUnisHub') },
       { path: 'almanyadaki-ozel-universiteler/:slug', ...page(germanyMod, 'GermanUniPage') },
       { path: 'cekya-universiteleri', ...page(czechMod, 'CzechUnisHub') },
+      { path: 'italyada-egitim', ...page(italyMod, 'ItalyHub') },
+      { path: 'italyada-egitim/bolumler', ...page(italyMod, 'ItalyListHub', { kind: 'bolum' }) },
+      { path: 'italyada-egitim/hizmetler', ...page(italyMod, 'ItalyListHub', { kind: 'hizmet' }) },
+      { path: 'italyada-egitim/sinavlar', ...page(italyMod, 'ItalyListHub', { kind: 'sinav' }) },
+      { path: 'italyada-egitim/rehber', ...page(italyMod, 'ItalyListHub', { kind: 'rehber' }) },
+      { path: 'italyada-egitim/sinavlar/imat-puan-hesaplama', ...page(italyMod, 'ImatCalculatorPage') },
+      ...italyRoutes,
       { path: 'valensiya-politeknik-universitesi', ...page(upvMod, 'UpvHub') },
       { path: 'valensiya-politeknik-universitesi/ispanyolca-hazirlik-programi', ...page(upvMod, 'UpvFoundation') },
       { path: 'valensiya-politeknik-universitesi/pce-universite-giris-kursu', ...page(upvMod, 'UpvPce') },

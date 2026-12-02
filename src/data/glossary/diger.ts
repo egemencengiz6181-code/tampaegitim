@@ -72,7 +72,7 @@ export const digerGuides: Guide[] = [
         list: [
           'Lisans adayı: Lise diploması, son üç yılın notları ve YKS sonuç belgesi istenebilir. İtalya, Türk lise diplomasıyla doğrudan lisansa başvuruyu genellikle kabul eder; ancak bazı okullar ek koşul koyabilir.',
           'Yüksek lisans adayı: Lisans diploması, transkript ve mümkünse Diploma Supplement (Diploma Eki). Avrupa formatında Diploma Eki olan Türk üniversitelerinin mezunları bazı okullarda bu belgeyle de ilerleyebilir.',
-          'Tıp ve diş hekimliği: Belgelere ek olarak [IMAT](/bilgi-bankasi/imat) sonucu ve kontenjan sırası belirleyicidir.',
+          'Tıp ve diş hekimliği: Belgelere ek olarak [IMAT](/italyada-egitim/sinavlar/imat) sonucu ve kontenjan sırası belirleyicidir.',
         ],
       },
       {
@@ -153,7 +153,7 @@ export const digerGuides: Guide[] = [
             ['Değer belgesi', '[DoV veya CIMEA beyanı](/bilgi-bankasi/cimea-dov-nedir); bazı okullar sonradan yüklemeye izin verir'],
             ['Kabul mektubu', 'Üniversitenin verdiği kabul ya da şartlı kabul'],
             ['Dil belgesi', 'Programın dili için istenen sertifika (IELTS, TOEFL, CILS, CELI vb.)'],
-            ['Giriş sınavı sonucu', 'Gerekiyorsa [IMAT](/bilgi-bankasi/imat), TOLC veya CEnT-S'],
+            ['Giriş sınavı sonucu', 'Gerekiyorsa [IMAT](/italyada-egitim/sinavlar/imat), TOLC veya CEnT-S'],
           ],
         },
       },
@@ -161,7 +161,7 @@ export const digerGuides: Guide[] = [
         h: 'Zamanlama: Türk öğrenciler için gerçekçi takvim',
         p: [
           'Bakanlık, kontenjanlı programlar dışında ön başvuru son tarihlerinin her üniversite tarafından belirlendiğini duyuruyor. Örneğin 2026/27 döneminde bazı üniversiteler son tarihi Temmuz sonuna, bazıları Eylül sonuna koydu. Vize başvurusu için ise çoğu temsilcilikte son gün 30 Kasım’dır; ancak derslerin Eylül veya Ekim’de başladığını düşünürseniz Kasım’a bırakmak gerçekçi değildir.',
-          'Türkiye’de yaz aylarında İtalya vize randevuları yoğundur. Bu nedenle üniversite onayı geldiği gün randevu sistemini kontrol etmeyi, belgelerinizi ise onaydan önce tamamlamayı öneriyoruz. Giriş sınavı gereken bölümlerde sınav tarihleri takvimi belirler; ayrıntı için [İtalya giriş sınavları](/bilgi-bankasi/italya-giris-sinavlari) sayfamıza bakın.',
+          'Türkiye’de yaz aylarında İtalya vize randevuları yoğundur. Bu nedenle üniversite onayı geldiği gün randevu sistemini kontrol etmeyi, belgelerinizi ise onaydan önce tamamlamayı öneriyoruz. Giriş sınavı gereken bölümlerde sınav tarihleri takvimi belirler; ayrıntı için [İtalya giriş sınavları](/italyada-egitim/sinavlar) sayfamıza bakın.',
           '**Kontenjan ve “quota” konusu:** İtalyan üniversiteleri her yıl AB dışı öğrenciler için programa göre ayrı kontenjan (contingente) ilan eder. Kontenjanlı programlarda (tıp, diş hekimliği, mimarlık gibi) ön başvuru takvimi bakanlık tarafından merkezi olarak belirlenebilir ve sıralama sınav sonucuna göre yapılır. Bir programa kabul almak, o programın AB dışı kontenjanında yer aldığınız anlamına gelir; ön başvuru da bu kontenjanla eşleşir.',
         ],
       },

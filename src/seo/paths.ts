@@ -17,6 +17,7 @@ import { localPages } from '../data/local'
 import { universityList, universityPath } from '../data/universities/list'
 import { priceList, pricePath } from '../data/prices/list'
 import { languageCityList, languageCityPath } from '../data/languageCities/list'
+import { italyBase, italyHubs, italyList, italyPath, italyImatCalcPath } from '../data/italy'
 
 export type SitePath = { path: string; priority: number; changefreq: 'daily' | 'weekly' | 'monthly' | 'yearly'; lastmod?: string; index?: boolean }
 
@@ -51,6 +52,10 @@ function allPaths(): SitePath[] {
     p('/almanyadaki-ozel-universiteler', 0.8),
     ...germanUnis.map((u) => p(`/almanyadaki-ozel-universiteler/${u.slug}`, 0.7)),
     p('/cekya-universiteleri', 0.8),
+    p(italyBase, 0.9, 'weekly'),
+    ...italyHubs.map((h) => p(h.path, 0.8)),
+    ...italyList.map((x) => p(italyPath(x), x.kind === 'rehber' ? 0.7 : 0.8)),
+    p(italyImatCalcPath, 0.7),
     ...Object.values(upvPaths).map((u) => p(u, 0.8)),
     p('/hizmetler', 0.7),
     ...services.map((s) => p(s.path, 0.7)),

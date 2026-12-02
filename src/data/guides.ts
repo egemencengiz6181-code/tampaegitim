@@ -506,30 +506,6 @@ export const guides: Guide[] = [
       { h: 'Hazırlık', p: ['Almanya’daki dil okullarında bu sınavlara yönelik hazırlık kursları düzenlenir. Dil eğitimi ve sınav takvimini üniversite başvuru tarihleriyle birlikte planlıyoruz.'] },
     ],
   },
-  {
-    slug: 'imat',
-    title: 'IMAT sınavı',
-    group: 'Sınavlar',
-    countries: ['italya'],
-    summary: 'İtalya’daki devlet üniversitelerinin İngilizce tıp ve diş hekimliği programlarına giriş sınavı.',
-    sections: [
-      { h: 'Sınav içeriği', p: ['IMAT; mantık ve problem çözme, genel bilgi, biyoloji, kimya, fizik ve matematik sorularından oluşan çoktan seçmeli bir sınavdır.'] },
-      { h: 'Takvim', p: ['Sınav yılda bir kez yapılır; kayıt ve sınav tarihleri her yıl İtalya Eğitim Bakanlığı tarafından duyurulur. Universitaly ön kaydı ve vize süreci bu takvimle birlikte planlanmalıdır.'] },
-      { h: 'Hazırlık', p: ['Biyoloji ve kimya ağırlıklı olduğundan lise müfredatının iyi tekrar edilmesi ve geçmiş yılların sorularıyla deneme yapılması önerilir.'] },
-    ],
-  },
-  {
-    slug: 'italya-giris-sinavlari',
-    title: 'İtalya giriş sınavları: TOLC ve CEnT-S',
-    group: 'Sınavlar',
-    countries: ['italya'],
-    summary: 'Mühendislik, ekonomi ve fen bölümleri için İtalyan üniversitelerinin kullandığı giriş sınavları.',
-    sections: [
-      { h: 'TOLC', p: ['TOLC, CISIA konsorsiyumuna üye üniversitelerin kullandığı online giriş sınavlarıdır. TOLC-I mühendislik, TOLC-E ekonomi, TOLC-F eczacılık gibi alanlara yöneliktir.'] },
-      { h: 'CEnT-S', p: ['CEnT-S, uluslararası öğrencilerin İngilizce programlara başvurusunda kullanılan, birçok ülkede alınabilen bir giriş sınavıdır.'] },
-      { h: 'Hangi sınav gerekir?', p: ['Gereken sınav üniversiteye ve bölüme göre değişir. Hedef programlarınızın şartlarını başvuru takviminizle birlikte değerlendiriyoruz.'] },
-    ],
-  },
 
   /* ================= BAŞVURU ================= */
   {

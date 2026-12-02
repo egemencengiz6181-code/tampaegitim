@@ -445,7 +445,7 @@ export const dachItalyaPrices: PricePage[] = [
       rows: [
         ['Devlet üniversitesi lisans (laurea triennale)', 'Yaklaşık 0–4.000 €', 'ISEE / ISEE parificato', 'Belge yoksa en üst dilim; üst dilim üniversiteye göre ~2.500–4.000 €'],
         ['Devlet üniversitesi yüksek lisans (laurea magistrale)', 'Yaklaşık 0–4.000 €', 'ISEE parificato, kredi sayısı', 'Polimi’de burssuz AB dışı YL öğrencisi en üst tutarı öder'],
-        ['Devlet tıp / diş (İngilizce, tek döngü 6 yıl)', 'Lisansla aynı tarife', 'ISEE parificato', 'Giriş sınavı ve AB dışı kontenjanı belirleyici; bkz. [IMAT](/bilgi-bankasi/imat)'],
+        ['Devlet tıp / diş (İngilizce, tek döngü 6 yıl)', 'Lisansla aynı tarife', 'ISEE parificato', 'Giriş sınavı ve AB dışı kontenjanı belirleyici; bkz. [IMAT](/italyada-egitim/sinavlar/imat)'],
         ['Sabit ücret uygulayan devlet üniversiteleri', 'Örn. Ca’ Foscari lisans 2.100 €, YL 2.300 €', 'Ülke grubu (OECD)', 'Bazı özel programlar sabit tarifenin dışındadır'],
         ['Devlet sanat ve müzik kurumları (AFAM)', 'Genellikle birkaç yüz € ile birkaç bin €', 'ISEE', 'Accademia di Belle Arti ve konservatuvarlar; giriş sınavı var'],
         ['Özel üniversite – Cattolica', '8.800 € (lisans), 9.350 € (YL)', 'AB dışı gelir grubu', '2026/27 ilk yıl tutarı; UCSC uluslararası bursuyla lisans 5.900 €'],
@@ -475,7 +475,7 @@ export const dachItalyaPrices: PricePage[] = [
     },
     prep: {
       text: [
-        'İtalya, 12 yıllık lise eğitimini tamamlayan adayları lisansa doğrudan kabul eder; bu yüzden Türk öğrenciler için çoğu zaman ayrı bir foundation yılı gerekmez. Bazı üniversiteler Türk diplomasının yanında YKS sonuç belgesi veya diploma karşılaştırma belgesi (CIMEA) isteyebilir; İngilizce programlar ayrıca IELTS/TOEFL ve kendi giriş sınavlarını (TOLC, SAT, CEnT-S vb.) talep eder. Sınavlar için [İtalya giriş sınavları](/bilgi-bankasi/italya-giris-sinavlari) rehberine bakın.',
+        'İtalya, 12 yıllık lise eğitimini tamamlayan adayları lisansa doğrudan kabul eder; bu yüzden Türk öğrenciler için çoğu zaman ayrı bir foundation yılı gerekmez. Bazı üniversiteler Türk diplomasının yanında YKS sonuç belgesi veya diploma karşılaştırma belgesi (CIMEA) isteyebilir; İngilizce programlar ayrıca IELTS/TOEFL ve kendi giriş sınavlarını (TOLC, SAT, CEnT-S vb.) talep eder. Sınavlar için [İtalya giriş sınavları](/italyada-egitim/sinavlar) rehberine bakın.',
         'İtalyanca programlar için genellikle B2 seviyesi istenir. Üniversitelerin dil merkezleri dönem içinde uygun fiyatlı İtalyanca dersleri açar; varış öncesi yoğun kurs düşünen öğrenciler [Roma](/yurtdisi-dil-okullari/italya/roma-dil-okullari) ve [Milano](/yurtdisi-dil-okullari/italya/milano-dil-okullari) dil okulu sayfalarındaki konaklama ve kurs giderlerini inceleyebilir.',
       ],
       table: {

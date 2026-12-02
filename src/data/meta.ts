@@ -61,7 +61,7 @@ export const metaOverrides: Record<string, string> = {
   '/universiteler/amerika': 'Amerika üniversiteleri rehberi: NYU, Boston Üniversitesi ve co-op modelli Northeastern dahil 8 üniversitenin kabul şartları, ücretleri, bölümleri.',
   '/universiteler/avusturya': 'Avusturya üniversiteleri rehberi: Viyana Üniversitesi, TU Wien ve WU Wien için kabul şartları, düşük dönemlik harçlar, bölümler ve başvuru takvimi.',
   '/universiteler/ingiltere': 'İngiltere üniversiteleri rehberi: UCL, Imperial, King’s College London ve LSE dahil 29 üniversitenin kabul şartları, yaklaşık ücretleri ve başvuru takvimi.',
-  '/universiteler/italya': 'İtalya üniversiteleri rehberi: Politecnico di Milano, Bologna ve Sapienza dahil 10 üniversitenin kabul şartları, ücretleri ve İngilizce programları.',
+  '/universiteler/italya': 'İtalya üniversiteleri: Politecnico di Milano, Bologna, Sapienza, Humanitas, NABA dahil 97 üniversite ve akademinin kabul şartları, ücretleri, bölümleri.',
   '/universiteler/kanada': 'Kanada üniversiteleri rehberi: Toronto Üniversitesi, UBC ve McGill dahil Türklerin en çok tercih ettiği 8 üniversitenin kabul şartları ve ücretleri.',
   '/universiteler/kore': 'Güney Kore üniversiteleri rehberi: Seul Ulusal Üniversitesi, Yonsei, Korea University ve KAIST dahil 8 üniversitenin kabul şartları, ücretleri ve takvimi.',
   '/universiteler/macaristan': 'Macaristan üniversiteleri rehberi: İngilizce tıp programlarıyla bilinen Semmelweis ve Debrecen ile ELTE dahil 6 üniversitenin kabul şartları ve ücretleri.',
