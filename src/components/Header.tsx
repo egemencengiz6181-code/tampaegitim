@@ -2,17 +2,18 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Icon } from './Icon'
 import { site } from '../data/site'
-import { programMenu, programExtras, countryMenu, serviceMenu, packageMenu, resourceMenu, corporateMenu } from '../data/nav'
+import { programMenu, programExtras, countryMenu, serviceMenu, packageMenu, resourceMenu, corporateMenu, italyMenu } from '../data/nav'
 import { posts } from '../data/blog'
 import { ukRepresentationPath } from '../data/uk'
 import { adLandingPaths } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
 
-type MenuKey = 'programs' | 'countries' | 'packages' | 'services' | 'resources' | 'corporate'
+type MenuKey = 'programs' | 'countries' | 'italy' | 'packages' | 'services' | 'resources' | 'corporate'
 
 const topItems: { key: MenuKey; label: string; to: string }[] = [
   { key: 'programs', label: 'Programlar', to: '/yurtdisi-egitim' },
   { key: 'countries', label: 'Ülkeler', to: '/ulkeler' },
+  { key: 'italy', label: 'İtalya', to: '/italyada-egitim' },
   { key: 'packages', label: 'Her Şey Dahil', to: '/her-sey-dahil-paketler' },
   { key: 'services', label: 'Hizmetler', to: '/hizmetler' },
   { key: 'resources', label: 'Kaynaklar', to: '/bilgi-bankasi' },
@@ -194,6 +195,31 @@ export function Header() {
               </div>
             </div>
 
+            {/* İtalya */}
+            <div id="mega-italy" className={`mega ${open === 'italy' ? 'is-open' : ''}`} onMouseEnter={() => enter('italy')}>
+              <div className="container mega__in mega__in--cols">
+                <div className="mega__col">
+                  <p className="mega__h">İtalya’da eğitim</p>
+                  <ul>{italyMenu.main.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}</ul>
+                  <p className="muted small">İtalya’da eğitim alanında uzman çözüm ortağımızla, başvurudan İtalya’daki ilk haftanıza kadar yanınızdayız.</p>
+                </div>
+                <div className="mega__col mega__col--split">
+                  <p className="mega__h">Bölümler</p>
+                  <ul>{italyMenu.departments.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}</ul>
+                </div>
+                <div className="mega__col">
+                  <p className="mega__h">Giriş sınavları</p>
+                  <ul>{italyMenu.exams.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}</ul>
+                  <p className="mega__h">Hizmetler</p>
+                  <ul>{italyMenu.services.slice(0, 5).map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}<li><Link to="/italyada-egitim/hizmetler">Tüm hizmetler</Link></li></ul>
+                </div>
+                <div className="mega__col">
+                  <p className="mega__h">Öne çıkan üniversiteler</p>
+                  <ul>{italyMenu.unis.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}<li><Link to="/universiteler/italya">Tüm İtalya üniversiteleri</Link></li></ul>
+                </div>
+              </div>
+            </div>
+
             {/* Paketler */}
             <div id="mega-packages" className={`mega mega--narrow ${open === 'packages' ? 'is-open' : ''}`} onMouseEnter={() => enter('packages')}>
               <div className="container mega__in mega__in--list">
@@ -307,6 +333,15 @@ function MobileDrawer({ open, onClose }: { open: boolean; onClose: () => void })
             <summary>Ülkeler <Icon name="chevronDown" size={18} /></summary>
             <ul className="drawer__chips">
               {countryMenu.flatMap((r) => r.items).map((c) => <li key={c.to}><NavLink to={c.to}>{c.label}</NavLink></li>)}
+            </ul>
+          </details>
+          <details>
+            <summary>İtalya <Icon name="chevronDown" size={18} /></summary>
+            <ul>
+              {italyMenu.main.map((x) => <li key={x.to}><NavLink to={x.to}>{x.label}</NavLink></li>)}
+              <li><NavLink to="/italyada-egitim/bolumler">Bölümler</NavLink></li>
+              <li><NavLink to="/italyada-egitim/sinavlar">Giriş sınavları</NavLink></li>
+              <li><NavLink to="/italyada-egitim/hizmetler">Hizmetler</NavLink></li>
             </ul>
           </details>
           <details>

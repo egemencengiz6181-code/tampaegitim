@@ -4,6 +4,7 @@ import { services } from './services'
 import { guides, guideGroups, guidesForProgram } from './guides'
 import { documents } from './documents'
 import { packages } from './packages'
+import { italyList, italyPath, italyBase, italyImatCalcPath } from './italy'
 
 export type NavLink = { label: string; to: string; note?: string }
 
@@ -81,3 +82,31 @@ export const corporateMenu: NavLink[] = [
   { label: 'Blog', to: '/blog' },
   { label: 'İletişim', to: '/iletisim' },
 ]
+
+/** Üst menüdeki "İtalya" başlığı (çözüm ortaklığıyla güçlü olduğumuz ülke) */
+const italyItems = (kind: 'bolum' | 'hizmet' | 'sinav') => italyList.filter((x) => x.kind === kind).map((x) => ({ label: x.label, to: italyPath(x) }))
+export const italyMenu = {
+  main: [
+    { label: 'İtalya’da eğitim', to: italyBase, note: 'Genel bakış' },
+    { label: 'Başvuru süreci', to: `${italyBase}/basvuru-sureci`, note: 'Adım adım 2027/28' },
+    { label: 'İtalya üniversiteleri', to: '/universiteler/italya', note: '97 üniversite ve akademi' },
+    { label: 'Üniversite fiyatları', to: '/fiyatlar/italya-universite-fiyatlari', note: 'Ücret ve yaşam maliyeti' },
+    { label: 'İtalya’da eğitim rehberi', to: `${italyBase}/rehber`, note: 'Sistem, yaşam, burs, kariyer' },
+    { label: 'IMAT puan hesaplama', to: italyImatCalcPath, note: 'Araç' },
+  ] as NavLink[],
+  departments: italyItems('bolum'),
+  exams: italyItems('sinav'),
+  services: italyItems('hizmet'),
+  unis: [
+    { label: 'Milano Politeknik', to: '/universiteler/italya/milano-politeknik-universitesi' },
+    { label: 'Torino Politeknik', to: '/universiteler/italya/torino-politeknik-universitesi' },
+    { label: 'Bologna Üniversitesi', to: '/universiteler/italya/bologna-universitesi' },
+    { label: 'Milano Üniversitesi', to: '/universiteler/italya/milano-universitesi' },
+    { label: 'Padova Üniversitesi', to: '/universiteler/italya/padova-universitesi' },
+    { label: 'Roma Sapienza', to: '/universiteler/italya/roma-sapienza-universitesi' },
+    { label: 'Bocconi Üniversitesi', to: '/universiteler/italya/bocconi-universitesi' },
+    { label: 'Humanitas Üniversitesi', to: '/universiteler/italya/humanitas-universitesi' },
+    { label: 'NABA', to: '/universiteler/italya/naba-universitesi' },
+    { label: 'Istituto Marangoni', to: '/universiteler/italya/istituto-marangoni' },
+  ] as NavLink[],
+}
