@@ -12,13 +12,15 @@ type Props = {
   defaultProgram?: string
   defaultCountry?: string
   title?: string
+  /** Başlığın altında, nottan önce tek cümlelik beklenti metni */
+  intro?: string
   note?: string
   tone?: 'light' | 'dark'
   /**
    * Reklam landing page formları: program/ülke sabit (gizli alan), kısa alan seti.
    * university: Ad soyad · Telefon · Öğrencinin durumu · Bütçe · E-posta (isteğe bağlı) · KVKK
    * summer: Veli ad soyad · Telefon · Çocuğun yaşı · Bütçe · KVKK
-   * education: Ad soyad · Telefon · Eğitim durumu · E-posta (isteğe bağlı) · Not · KVKK (bütçe yok)
+   * education: Ad soyad · Telefon · Kim dolduruyor / öğrencinin durumu · Bütçe (university aralıkları) · E-posta (isteğe bağlı) · Not · KVKK
    */
   kind?: 'default' | BudgetKind | 'education'
   submitLabel?: string
@@ -39,7 +41,7 @@ type Errors = Partial<Record<'name' | 'phone' | 'email' | 'kvkk' | 'budget' | 's
 
 const phoneOk = (v: string) => v.replace(/\D/g, '').length >= 10
 
-export function LeadForm({ variant = 'full', source, defaultProgram = '', defaultCountry = '', title, note, tone = 'light', kind = 'default', submitLabel, anchor, id: formId, mobileSteps, titleAs: TitleTag = 'h3' }: Props) {
+export function LeadForm({ variant = 'full', source, defaultProgram = '', defaultCountry = '', title, intro, note, tone = 'light', kind = 'default', submitLabel, anchor, id: formId, mobileSteps, titleAs: TitleTag = 'h3' }: Props) {
   const id = useId()
   const nav = useNavigate()
   const [errors, setErrors] = useState<Errors>({})
@@ -53,7 +55,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
   const ads = kind !== 'default'
   const compact = variant === 'compact' && !ads
   // Bütçe alanı: landing formlarında sabit, diğer formlarda seçilen programa göre (İngiltere / ülke seçilmemiş)
-  const budgetKind: BudgetKind | undefined = ads ? (kind === 'education' ? undefined : kind) : budgetKindFor(program, compact ? defaultCountry : country)
+  const budgetKind: BudgetKind | undefined = ads ? (kind === 'education' ? 'university' : kind) : budgetKindFor(program, compact ? defaultCountry : country)
   // Tek gönderim: başarıdan sonra yönlendirme sürerken ikinci tıklama yeni olay üretmesin
   const sent = useRef(false)
   // Bot koruması: formun ekranda kalma süresi
@@ -99,7 +101,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
     if (!compact && v('email') && !/^\S+@\S+\.\S+$/.test(v('email'))) errs.email = 'E-posta adresi eksik veya hatalı görünüyor.'
     if (budgetKind && !v('budget')) errs.budget = 'Planladığınız bütçe aralığını seçin.'
     if (kind === 'university' && !v('status')) errs.status = 'Öğrencinin durumunu seçin.'
-    if (kind === 'education' && !v('status')) errs.status = 'Eğitim durumunuzu seçin.'
+    if (kind === 'education' && !v('status')) errs.status = 'Formu kimin doldurduğunu veya öğrencinin durumunu seçin.'
     if (kind === 'summer' && !v('age')) errs.age = 'Çocuğunuzun yaşını seçin.'
     if (!fd.get('kvkk')) errs.kvkk = 'Devam etmek için aydınlatma metnini onaylayın.'
     setErrors(errs)
@@ -144,6 +146,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
   return (
     <form ref={formRef} id={formId} className={`lead lead--${ads ? 'compact lead--ads' : variant} lead--${tone}${mobileSteps ? ` lead--steps lead--step${step}` : ''}`} onSubmit={onSubmit} noValidate data-form-anchor={anchor ? '' : undefined}>
       {title && <TitleTag className="lead__title">{title}</TitleTag>}
+      {intro && <p className="lead__note lead__intro">{intro}</p>}
       {note && <p className="lead__note">{note}</p>}
       {/* Honeypot (bot tuzağı): ekran dışı, odaklanamaz, ekran okuyucu ve otomatik doldurma görmez.
           Doluysa sunucu başarı döner ama kaydetmez (api/lead.js). */}
@@ -168,7 +171,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
           <SelectField id={f('status')} name="status" label="Öğrencinin durumu" options={studentStatusOptions} error={errors.status} />
         )}
         {kind === 'education' && (
-          <SelectField id={f('status')} name="status" label="Eğitim durumu" options={educationStatusOptions} error={errors.status} />
+          <SelectField id={f('status')} name="status" label="Kim dolduruyor / öğrencinin durumu" options={educationStatusOptions} error={errors.status} wide />
         )}
         {kind === 'summer' && (
           <SelectField id={f('age')} name="age" label="Çocuğun yaşı" options={childAgeOptions} error={errors.age} />
@@ -199,7 +202,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
           </div>
         )}
         {budgetKind && (
-          <SelectField id={f('budget')} name="budget" label={kind === 'summer' ? 'Planlanan bütçe' : 'Planlanan yıllık bütçe'} options={budgetOptions[budgetKind]} error={errors.budget} wide={!compact && !ads} />
+          <SelectField id={f('budget')} name="budget" label={kind === 'summer' ? 'Planlanan bütçe' : kind === 'education' ? 'Planlanan yıllık bütçe (eğitim + yaşam)' : 'Planlanan yıllık bütçe'} options={budgetOptions[budgetKind]} error={errors.budget} wide={kind === 'education' || (!compact && !ads)} />
         )}
         {!compact && kind !== 'summer' && (
           <div className="field field--wide">

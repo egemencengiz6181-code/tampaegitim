@@ -16,7 +16,7 @@ export type AdLanding = {
   /** "15 yıllık deneyim · 5.000+ öğrenci · Google'da 5.0 (89 yorum)" */
   trust: string
   region: string
-  form: { kind: 'university' | 'summer' | 'education'; title: string; note: string; cta: string; program: string }
+  form: { kind: 'university' | 'summer' | 'education'; title: string; intro?: string; note: string; cta: string; program: string }
   /** src/data/social.ts > universities içindeki adlar (form civarında logo şeridi) */
   logos?: string[]
 }

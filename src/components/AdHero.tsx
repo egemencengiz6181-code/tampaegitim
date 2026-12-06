@@ -42,6 +42,7 @@ export function AdHero({ ad, crumbs, source, country }: { ad: AdLanding; crumbs:
               defaultProgram={ad.form.program}
               defaultCountry={country}
               title={ad.form.title}
+              intro={ad.form.intro}
               note={ad.form.note}
               submitLabel={ad.form.cta}
             />

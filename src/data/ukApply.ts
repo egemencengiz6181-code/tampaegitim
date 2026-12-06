@@ -22,7 +22,7 @@ export const ukApplyLanding: AdLanding = {
   ],
   trust: `${site.experienceYears} yıllık deneyim · ${site.studentCount} öğrenci · Google’da ${site.googleRating} (${site.googleReviewCount} yorum)`,
   region: 'İzmir ve Aydın ofislerimizde ya da online görüşmeyle.',
-  form: { kind: 'education', title: 'Ücretsiz Danışmanlık Görüşmesi', note: 'Formu bırakın, eğitim danışmanımız sizi arasın.', cta: 'Ücretsiz danışmanlık al', program: 'Üniversite' },
+  form: { kind: 'education', title: 'Ücretsiz Danışmanlık Görüşmesi', intro: 'İngiltere’de lisans eğitimi için yıllık eğitim ve yaşam bütçesini birlikte planlıyoruz.', note: 'Formu bırakın, eğitim danışmanımız sizi arasın.', cta: 'Ücretsiz danışmanlık al', program: 'Üniversite' },
   logos: ['Queen Mary University of London', 'Manchester Metropolitan University', 'University of Liverpool'],
 }
 

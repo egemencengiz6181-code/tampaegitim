@@ -3295,6 +3295,13 @@ a.filter {
     margin-top: 0.75rem;
     margin-inline: calc(var(--gutter, 1rem) * -0.5);
   }
+  /* Beklenti cümlesi olan form: "Devam" düğmesi çerez çubuğunun üstünde kalsın */
+  .lead--ads .lead__intro,
+  .lead--ads .lead__intro + .lead__note {
+    font-size: 0.875rem;
+    line-height: 1.35;
+    margin-bottom: 0.2rem;
+  }
 }
 /* Fiyat sayfası hero'su: mobilde (≤ 1000 px) form başlık + kısa açıklamanın hemen altında, ilk ekranda.
    Masaüstünde form gizli (yandaki .detail__side formu zaten ilk ekranda), hero butonu görünür. */
