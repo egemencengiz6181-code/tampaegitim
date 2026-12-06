@@ -14,7 +14,7 @@ export function localBusinessLd(o: Office) {
     name: `${site.name} ${o.city} Ofisi`,
     parentOrganization: { '@id': ORG_ID },
     url: `${site.url}/ofislerimiz`,
-    image: `${site.url}${o.image}`,
+    image: `${site.url}/img/brand/logo-full.jpg`,
     logo: `${site.url}/img/brand/logo-stacked.png`,
     telephone: o.phoneHref?.replace('tel:', ''),
     email: site.email,

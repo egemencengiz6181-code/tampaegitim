@@ -1245,32 +1245,33 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
-.officestrip figure {
-  margin: 0;
-}
-.officestrip img {
-  width: 100%;
-  aspect-ratio: 4/3;
-  object-fit: cover;
-  border-radius: var(--r-md);
-  margin-bottom: 0.85rem;
-}
-.officestrip figcaption {
+.officestrip article {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: var(--r-lg);
+  background: rgb(255 255 255 / 0.06);
 }
-.officestrip strong {
+.officestrip__pin {
+  color: var(--bolt);
+}
+.officestrip h3 {
   font-family: var(--f-body);
   font-size: 1.3rem;
 }
-.officestrip span {
+.officestrip p {
   color: var(--teal-100);
   font-size: var(--fs-sm);
 }
+.officestrip .textlink {
+  margin-top: auto;
+}
 @media (max-width: 900px) {
   .officestrip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 }
 .pillars3 {
@@ -1387,18 +1388,48 @@
 }
 .officecards {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
 }
 .officecard {
-  display: grid;
-  gap: 1.25rem;
-}
-.officecard img {
-  width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
   border-radius: var(--r-lg);
+  background: var(--paper);
+  overflow: hidden;
+}
+.officecard__head {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 9.5rem;
+  padding: 1.5rem;
+  background: var(--teal-900);
+  color: #fff;
+}
+.officecard__head h2 {
+  color: inherit;
+}
+.officecard__pin {
+  color: var(--bolt);
+}
+.officecard__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1.5rem;
+}
+.officecard .officecard__map {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  color: var(--coral);
+}
+.officecard .officecard__map:hover {
+  text-decoration: underline;
 }
 .officecard p {
   color: var(--ink-2);
@@ -1421,7 +1452,7 @@
   margin-top: 0.2em;
   color: var(--coral);
 }
-@media (max-width: 760px) {
+@media (max-width: 960px) {
   .officecards {
     grid-template-columns: 1fr;
   }

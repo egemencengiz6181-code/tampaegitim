@@ -46,10 +46,12 @@ export function About() {
           <SectionHead title="İki Ofis, Tek Ekip" intro="İzmir ve Aydın ofislerimiz ile İzmir’deki İngiltere Üniversite Temsilciliğimizde öğrencilerimizin yanındayız." action={{ label: 'Ofislerimiz', to: '/ofislerimiz' }} />
           <div className="officestrip">
             {offices.map((o) => (
-              <figure key={o.slug}>
-                <img src={o.image} alt={`${o.city} ofisi`} loading="lazy" width="480" height="340" />
-                <figcaption><strong>{o.city}</strong><span>{o.note}</span>{o.localPage && <Link to={o.localPage.to} className="textlink">{o.localPage.label}</Link>}</figcaption>
-              </figure>
+              <article key={o.slug}>
+                <span className="officestrip__pin" aria-hidden="true"><Icon name="pin" size={22} /></span>
+                <h3>{o.city}</h3>
+                <p>{o.note}</p>
+                {o.localPage && <Link to={o.localPage.to} className="textlink">{o.localPage.label}</Link>}
+              </article>
             ))}
           </div>
         </div>
@@ -280,15 +282,17 @@ export function Offices() {
         <div className="container officecards">
           {offices.map((o) => (
             <article key={o.slug} id={o.slug} className="officecard">
-              <img src={o.image} alt="" loading="lazy" width="560" height="360" />
-              <div>
+              <header className="officecard__head">
+                <span className="officecard__pin" aria-hidden="true"><Icon name="pin" size={24} /></span>
                 <h2 className="h3">{o.title}</h2>
+              </header>
+              <div className="officecard__body">
                 <p>{o.note}</p>
                 {localPages.some((l) => l.office === o.slug) && <p><Link to={`/${localPages.find((l) => l.office === o.slug)!.slug}`} className="textlink">{o.city} yurt dışı eğitim danışmanlığı</Link></p>}
                 {o.slug === 'ingiltere-universite-temsilciligi' && <p><Link to={ukRepresentationPath} className="textlink">Temsilcilik hizmetleri ve randevu</Link></p>}
                 <p className="officecard__addr"><Icon name="pin" size={18} /> {o.address}</p>
                 {o.phone && <p><a href={o.phoneHref}><Icon name="phone" size={18} /> {o.phone}</a></p>}
-                <a className="textlink" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.mapQuery)}`} target="_blank" rel="noopener noreferrer">Yol tarifi alın <Icon name="external" size={15} /></a>
+                <a className="officecard__map" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.mapQuery)}`} target="_blank" rel="noopener noreferrer">Yol tarifi alın <Icon name="external" size={15} /></a>
               </div>
             </article>
           ))}
