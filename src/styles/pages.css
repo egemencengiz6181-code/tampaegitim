@@ -179,7 +179,7 @@
 }
 @media (max-width: 1080px) {
   .finder {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .finder__tabs {
     flex-direction: row;
@@ -200,11 +200,15 @@
 }
 @media (max-width: 760px) {
   .finder__panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .finder__img {
     min-height: 0;
     aspect-ratio: 16/9;
+  }
+  .finder__body .btn {
+    max-width: 100%;
+    white-space: normal;
   }
 }
 
@@ -288,7 +292,7 @@
 .ticket__code {
   font-family: var(--f-mono);
   font-size: 0.8rem;
-  color: var(--coral);
+  color: var(--coral-600);
 }
 .ticket h3 {
   font-family: var(--f-display);
@@ -804,6 +808,7 @@
   grid-template-rows: auto auto;
   gap: 0.15rem 1rem;
   align-items: center;
+  align-content: center;
   padding: 1.15rem 1.3rem;
   background: var(--paper);
   border: 1px solid var(--line);
@@ -836,6 +841,27 @@
   .minipkgs {
     grid-template-columns: 1fr;
   }
+}
+
+.passgrid__more {
+  margin: 2.5rem 0 1rem;
+}
+
+/* Program sayfalarında kartların altındaki ek blog bağlantıları */
+.moreposts {
+  list-style: none;
+  margin-top: 1.25rem;
+  columns: 2 280px;
+  column-gap: 2rem;
+}
+.moreposts li {
+  break-inside: avoid;
+}
+.moreposts a {
+  display: block;
+  padding: 0.45rem 0;
+  font-size: var(--fs-sm);
+  color: var(--teal-700);
 }
 
 /* Anchors */
@@ -2271,6 +2297,15 @@
 .article__list--ol li::marker {
   color: var(--teal);
   font-weight: 700;
+}
+.keypages {
+  margin: 1rem 0 1.75rem;
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+.keypages a {
+  font-weight: 600;
+  color: var(--teal-700);
 }
 .relbox {
   margin: 2.5rem 0;

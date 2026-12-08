@@ -7,6 +7,7 @@ import { LeadForm } from '../components/LeadForm'
 import { landingBySlug } from '../data/landings'
 import { site } from '../data/site'
 import NotFound from './NotFound'
+import { heroImg } from '../lib/img'
 
 export default function Landing() {
   const { slug = '' } = useParams()
@@ -18,7 +19,7 @@ export default function Landing() {
       <Seo title={`${l.label} | Tampa Yurtdışı Eğitim`} description={l.sub} path={`/lp/${l.slug}`} image={l.image} noindex />
 
       <section className="lp-hero">
-        <div className="lp-hero__bg" aria-hidden="true"><img src={l.image} alt="" fetchPriority="high" /></div>
+        <div className="lp-hero__bg" aria-hidden="true"><img {...heroImg(l.image)} alt="" fetchPriority="high" width="1400" height="933" /></div>
         <div className="container lp-hero__in">
           <div className="lp-hero__head">
             <p className="lp-hero__label"><RouteCode to={l.code} light /> {l.label}</p>

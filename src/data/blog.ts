@@ -47,12 +47,11 @@ export type Post = {
   countries?: string[]
   programs?: ProgramKey[]
   keywords?: string[]
-  faqs: Faq[]
   readMin: number
   author?: string
 }
 
-const files = import.meta.glob<PostFile>('../../content/blog/*.json', { eager: true, import: 'default' })
+const files = import.meta.glob<PostFile>('../../content/blog/*.json', { eager: true, query: '?meta', import: 'default' })
 
 export const posts: Post[] = Object.values(files)
   .filter((f) => !f.draft)
@@ -69,11 +68,18 @@ export const posts: Post[] = Object.values(files)
     countries: f.countries?.length ? f.countries : undefined,
     programs: f.programs?.length ? f.programs : undefined,
     keywords: f.keywords?.length ? f.keywords : undefined,
-    faqs: f.faqs ?? [],
     author: f.author || undefined,
     readMin: f.readMin ?? 5,
   }))
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'tr'))
+
+// Yazı metni ve SSS: her yazı yalnızca kendi dosyalarını yükler (routes.tsx > blogRoutes)
+const bodies = import.meta.glob<string>('../../content/blog/*.md', { query: '?raw', import: 'default' })
+const details = import.meta.glob<PostFile>('../../content/blog/*.json', { import: 'default' })
+export async function loadPost(slug: string): Promise<{ body: string; faqs: Faq[] }> {
+  const [body, file] = await Promise.all([bodies[`../../content/blog/${slug}.md`]?.() ?? '', details[`../../content/blog/${slug}.json`]()])
+  return { body, faqs: file.faqs ?? [] }
+}
 
 export const postBySlug = Object.fromEntries(posts.map((p) => [p.slug, p])) as Record<string, Post>
 

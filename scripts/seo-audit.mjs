@@ -43,6 +43,11 @@ for (const [route, html] of pages) {
     const legacy = ['/ornek-cv', '/universite-basvuru-rehberi']
     if (!pages.has(href) && !legacy.includes(href)) issues.push(`${route}: kırık iç link -> ${href}`)
   }
+  // Bağlantıya dönüşmemiş Markdown (görünen metin ve yapılandırılmış veri)
+  if (/\]\((?:\/|https?:)/.test(html)) issues.push(`${route}: ham Markdown bağlantısı görünüyor`)
+  // src/srcset içindeki her yerel görsel dist'te olmalı
+  for (const m of html.matchAll(/["\s,](\/img\/[^"\s,)]+\.(?:jpg|png|webp|avif))/g)) if (!fs.existsSync(path.join(dist, m[1]))) issues.push(`${route}: eksik görsel -> ${m[1]}`)
+  if (/^\/blog\/(?!kategori)/.test(route) && !/class="keypages">[^<]*<a /.test(html)) issues.push(`${route}: yazıda site sayfası bağlantısı yok`)
   for (const m of html.matchAll(/<img\b[^>]*>/g)) if (!/\balt=/.test(m[0])) issues.push(`${route}: alt özniteliği olmayan görsel`)
 }
 for (const [t, rs] of titles) if (rs.length > 1) issues.push(`yinelenen title "${t}": ${rs.join(', ')}`)

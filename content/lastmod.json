@@ -1,115 +1,115 @@
 {
  "/": {
-  "h": "02d493df8a210867",
-  "d": "2026-11-29"
+  "h": "2f721375e079504c",
+  "d": "2026-12-07"
  },
  "/yurtdisi-egitim": {
   "h": "16896be794554a34",
   "d": "2026-10-22"
  },
  "/yurtdisi-dil-okullari": {
-  "h": "c46591f66e888309",
-  "d": "2026-11-03"
+  "h": "80181b27335d872b",
+  "d": "2026-12-08"
  },
  "/yurtdisi-yaz-okullari": {
-  "h": "3476412a31cbe63f",
-  "d": "2026-11-29"
+  "h": "dfdcbbccb6f76ad0",
+  "d": "2026-12-08"
  },
  "/yurtdisi-lise-egitimi": {
-  "h": "c4b20d59b9dddc32",
-  "d": "2026-11-03"
+  "h": "78caa8df0e37763e",
+  "d": "2026-12-08"
  },
  "/lisans-programlari": {
-  "h": "4f9e6e4b58335f99",
-  "d": "2026-11-29"
+  "h": "c69484c5d75613f2",
+  "d": "2026-12-08"
  },
  "/yurtdisi-yuksek-lisans": {
-  "h": "79097ac918e7f8aa",
-  "d": "2026-11-29"
+  "h": "59daefe6b9250d6d",
+  "d": "2026-12-08"
  },
  "/work-and-study": {
-  "h": "f4ae479f16983c18",
-  "d": "2026-11-03"
+  "h": "938f108ab499ceaf",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere": {
-  "h": "aef0b68d16b399fe",
-  "d": "2026-11-16"
+  "h": "1db900c240742077",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/amerika": {
-  "h": "61ea458c3ad3c1e6",
-  "d": "2026-11-16"
+  "h": "e3fc10a623a172a8",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/kanada": {
-  "h": "d4e83e07a1581d7f",
-  "d": "2026-11-16"
+  "h": "e213640562a707f8",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/avustralya": {
-  "h": "e4083f9433a2e495",
-  "d": "2026-11-16"
+  "h": "669d5d237ac2383e",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/irlanda": {
-  "h": "9f57dda18d22302b",
-  "d": "2026-11-16"
+  "h": "22f73529aed5bc80",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/malta": {
-  "h": "78a2953b29da999a",
-  "d": "2026-11-16"
+  "h": "c6992df6d68b7084",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/almanya": {
-  "h": "de7ac29045aca922",
-  "d": "2026-11-16"
+  "h": "acc37d20150fba4d",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/avusturya": {
-  "h": "ac6bef2f284176c4",
-  "d": "2026-11-16"
+  "h": "1220b20bab160e0f",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/ispanya": {
-  "h": "61220788e95e49b7",
-  "d": "2026-11-16"
+  "h": "7dcfce4c0dd315cb",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/fransa": {
-  "h": "5ac7f51d6c727786",
-  "d": "2026-11-16"
+  "h": "e5eeb5447f0fbdce",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/italya": {
-  "h": "62c9bc404c6b1519",
-  "d": "2026-12-02"
+  "h": "fa6af9182145c683",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/rusya": {
-  "h": "f7d0107319982afa",
-  "d": "2026-11-16"
+  "h": "61a40820f58913ab",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/yeni-zelanda": {
-  "h": "f48e85024d97a27b",
-  "d": "2026-11-16"
+  "h": "2370a0ac8ba7aeee",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/dubai": {
-  "h": "0990a5c235b6a084",
-  "d": "2026-11-03"
+  "h": "cd110350d89b74d4",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/guney-amerika": {
-  "h": "dd67a95705df8efa",
-  "d": "2026-11-16"
+  "h": "d40f88dfd37bbcb6",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/arjantin": {
-  "h": "a8d5fbbe87536f89",
-  "d": "2026-11-16"
+  "h": "1be61906d9045530",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/japonya": {
-  "h": "7131ff8828bf0310",
-  "d": "2026-11-16"
+  "h": "f24550e2dd2a588d",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/kore": {
-  "h": "666fc55450397c0d",
-  "d": "2026-11-03"
+  "h": "fa9d7819126073e8",
+  "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/isvicre": {
-  "h": "a3bc29002844ae7e",
-  "d": "2026-11-16"
+  "h": "84c0649c71afba28",
+  "d": "2026-12-07"
  },
  "/yurtdisi-yaz-okullari/ingiltere": {
-  "h": "fd3c21b3ec82dbe9",
-  "d": "2026-11-29"
+  "h": "047d71785b289e4a",
+  "d": "2026-12-08"
  },
  "/yurtdisi-yaz-okullari/amerika": {
   "h": "ebdf388aa7bc06c7",
@@ -148,108 +148,108 @@
   "d": "2026-11-29"
  },
  "/yurtdisi-lise-egitimi/ingiltere": {
-  "h": "b56f90c96daca621",
-  "d": "2026-11-16"
+  "h": "4b789905a7ecdc7b",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/amerika": {
-  "h": "590155e90512138b",
-  "d": "2026-11-16"
+  "h": "c6bead07b2cb764a",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/kanada": {
-  "h": "8c10141be3e4d15b",
-  "d": "2026-11-03"
+  "h": "ce2b523c062f3c9d",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/irlanda": {
-  "h": "0ecc2d047ff92bd1",
-  "d": "2026-11-16"
+  "h": "6d572669c5725753",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/almanya": {
-  "h": "0749f075aed17dc4",
-  "d": "2026-11-16"
+  "h": "a7de605548d918cf",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/ispanya": {
-  "h": "acc54ef422542123",
-  "d": "2026-11-16"
+  "h": "d5928202b99bcc09",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/fransa": {
-  "h": "e19068376900a568",
-  "d": "2026-11-16"
+  "h": "0d99c60aede94fca",
+  "d": "2026-12-07"
  },
  "/yurtdisi-lise-egitimi/italya": {
-  "h": "3b50c9d611480fb1",
-  "d": "2026-12-02"
+  "h": "c4efa2c4135dcab8",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/ingiltere": {
-  "h": "27c33079a5e0f6bc",
-  "d": "2026-11-29"
+  "h": "ce7e69cac7a79289",
+  "d": "2026-12-08"
  },
  "/lisans-programlari/amerika": {
-  "h": "d617c599d993d676",
-  "d": "2026-11-29"
+  "h": "ce51db8284a750d8",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/kanada": {
-  "h": "07de0f83ce8c9ab5",
-  "d": "2026-11-29"
+  "h": "286130783501ff46",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/avustralya": {
-  "h": "322e5ad62be4b052",
-  "d": "2026-11-29"
+  "h": "6a3a6dc6be0e6690",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/malta": {
-  "h": "bfce0160541ae9fa",
-  "d": "2026-11-29"
+  "h": "a7dd94bd5b19ff57",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/almanya": {
-  "h": "e99a68180dadfa7b",
-  "d": "2026-11-29"
+  "h": "9dfc8452aad69c92",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/ispanya": {
-  "h": "8080c1805971942a",
-  "d": "2026-11-29"
+  "h": "335e32924c714b2a",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/fransa": {
-  "h": "70e2ba7d41bb5f4f",
-  "d": "2026-11-29"
+  "h": "a8b59bac3b149c00",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/italya": {
-  "h": "4db974acb1d3c9d2",
-  "d": "2026-12-02"
+  "h": "f77b5e8f74306c59",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/dubai": {
-  "h": "77aac7aa537113e3",
-  "d": "2026-11-29"
+  "h": "eb96a629c6a40f8c",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/arjantin": {
-  "h": "f49142436ad71a1a",
-  "d": "2026-11-29"
+  "h": "d1171ed4465cd193",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/japonya": {
-  "h": "674a7bbfecb63c2f",
-  "d": "2026-11-29"
+  "h": "8cafa6efbe481376",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/kore": {
-  "h": "cd92a0d59a5dc597",
-  "d": "2026-11-29"
+  "h": "99620fd177c25c74",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/isvicre": {
-  "h": "4980edeea98eca5e",
-  "d": "2026-11-29"
+  "h": "37f52a149a7d43a7",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/macaristan": {
-  "h": "7aef7311bb085163",
-  "d": "2026-11-29"
+  "h": "7fecbdbe4e7c78d7",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/polonya": {
-  "h": "b27b6102bb716490",
-  "d": "2026-11-29"
+  "h": "02355a847eb0249b",
+  "d": "2026-12-07"
  },
  "/lisans-programlari/cekya": {
-  "h": "0e6d602046bed893",
-  "d": "2026-11-29"
+  "h": "13ecd71726799b6c",
+  "d": "2026-12-07"
  },
  "/yurtdisi-yuksek-lisans/ingiltere": {
-  "h": "2b40b0c0cbf7132c",
-  "d": "2026-11-17"
+  "h": "c3f5286af455839c",
+  "d": "2026-12-08"
  },
  "/yurtdisi-yuksek-lisans/amerika": {
   "h": "21b0f8090e29ae50",
@@ -332,76 +332,76 @@
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/londra-dil-okullari": {
-  "h": "48911d59d6ccbaa1",
-  "d": "2026-11-16"
+  "h": "46419cb79a6bd704",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/brighton-dil-okullari": {
-  "h": "71fa68cf2ddd5c5d",
-  "d": "2026-11-16"
+  "h": "568147f809d8312c",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/oxford-dil-okullari": {
-  "h": "697d90a718556203",
-  "d": "2026-11-16"
+  "h": "5882825bc44babfa",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/cambridge-dil-okullari": {
-  "h": "d16f95980017276e",
-  "d": "2026-11-16"
+  "h": "a382c432db97cfdb",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/manchester-dil-okullari": {
-  "h": "988c51750b956463",
-  "d": "2026-11-16"
+  "h": "ddade81f793ad988",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/bournemouth-dil-okullari": {
-  "h": "d3f5d71ab8be8955",
-  "d": "2026-11-16"
+  "h": "ef587670f49aeb2f",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/liverpool-dil-okullari": {
-  "h": "1b07513b225d5cf5",
-  "d": "2026-11-16"
+  "h": "615a88aecea5466d",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/bristol-dil-okullari": {
-  "h": "7ffc859b934ebaf7",
-  "d": "2026-11-16"
+  "h": "73078a061a39c318",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/bath-dil-okullari": {
-  "h": "5832007dc6d1fd44",
-  "d": "2026-11-16"
+  "h": "c0a0c0d5c18ce8a1",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/edinburgh-dil-okullari": {
-  "h": "17681ac8d79afc00",
-  "d": "2026-11-16"
+  "h": "f4ad5ce8e340cb2e",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/eastbourne-dil-okullari": {
-  "h": "68512f639cac80ce",
-  "d": "2026-11-16"
+  "h": "30aa71a302cc8ad8",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/york-dil-okullari": {
-  "h": "e8d32b889f7b0c26",
-  "d": "2026-11-16"
+  "h": "91d5f5a5a16ec53a",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/birmingham-dil-okullari": {
-  "h": "20451bf6c7efaa87",
-  "d": "2026-11-16"
+  "h": "8fd6e179d7020c89",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ingiltere/leeds-dil-okullari": {
-  "h": "4a60e323fa230176",
-  "d": "2026-11-16"
+  "h": "bf968c7915146351",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/amerika/new-york-dil-okullari": {
   "h": "3aeb8e735f82bb0c",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/amerika/boston-dil-okullari": {
-  "h": "5f63f8e0a45ab087",
-  "d": "2026-11-16"
+  "h": "d9d2060a9e156b66",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/amerika/los-angeles-dil-okullari": {
   "h": "6ab9a7e602d0df7d",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/amerika/san-francisco-dil-okullari": {
-  "h": "e2f19b50ce800b8b",
-  "d": "2026-11-16"
+  "h": "b985cb0642ef8612",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/amerika/san-diego-dil-okullari": {
   "h": "68369ff435133417",
@@ -412,264 +412,264 @@
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/amerika/chicago-dil-okullari": {
-  "h": "0cf2c3a74623e72a",
-  "d": "2026-11-16"
+  "h": "80730bd74f980d29",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/amerika/washington-dc-dil-okullari": {
   "h": "2fddfac3c98360e3",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/kanada/toronto-dil-okullari": {
-  "h": "ecf6f659fc4d3cb7",
-  "d": "2026-11-16"
+  "h": "b96700dc023d23da",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kanada/vancouver-dil-okullari": {
-  "h": "3f88557fddb048a0",
-  "d": "2026-11-16"
+  "h": "cba5b300b10dc960",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kanada/montreal-dil-okullari": {
-  "h": "5b578c50d8c67767",
-  "d": "2026-11-16"
+  "h": "822ecba7b45aafff",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kanada/calgary-dil-okullari": {
-  "h": "0a10dd8cb1fc0a61",
-  "d": "2026-11-16"
+  "h": "ed41f6b1760717da",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kanada/ottawa-dil-okullari": {
-  "h": "3878363f049111d3",
-  "d": "2026-11-16"
+  "h": "feced59f2c16e290",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avustralya/sidney-dil-okullari": {
-  "h": "64ab943e50f77359",
-  "d": "2026-11-16"
+  "h": "4b8a44e3d61f9221",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avustralya/melbourne-dil-okullari": {
-  "h": "6fb82dcfae2619c1",
-  "d": "2026-11-16"
+  "h": "1c51cdff19e842bb",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avustralya/brisbane-dil-okullari": {
-  "h": "66d580024645dc7b",
-  "d": "2026-11-16"
+  "h": "9714832604f8bf2f",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avustralya/gold-coast-dil-okullari": {
-  "h": "834dc6a5a95b6f63",
-  "d": "2026-11-16"
+  "h": "568c50be537e5cea",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avustralya/perth-dil-okullari": {
-  "h": "4310830d4ebd6e18",
-  "d": "2026-11-16"
+  "h": "6455fb030016f37f",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/irlanda/dublin-dil-okullari": {
-  "h": "b099f0fe8d1b045c",
-  "d": "2026-11-16"
+  "h": "39dff98286046a5b",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/irlanda/cork-dil-okullari": {
-  "h": "152d0a7fc0b4c66f",
-  "d": "2026-11-16"
+  "h": "304c6fa523af0a00",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/irlanda/galway-dil-okullari": {
-  "h": "6900493d5764788c",
-  "d": "2026-11-16"
+  "h": "89be1d88b0cbdf0d",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/irlanda/limerick-dil-okullari": {
-  "h": "b9e18e936884aa99",
-  "d": "2026-11-16"
+  "h": "75cc9258482e8ef7",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/malta/st-julians-dil-okullari": {
-  "h": "74e9d683768bf272",
-  "d": "2026-11-16"
+  "h": "1b5982cea8fbe761",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/malta/sliema-dil-okullari": {
-  "h": "2358edeac9286acf",
-  "d": "2026-11-16"
+  "h": "89939f3259bc48ce",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/malta/gozo-dil-okullari": {
-  "h": "af6f99b7103047ae",
-  "d": "2026-11-16"
+  "h": "1e0d93ee0decb784",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/yeni-zelanda/auckland-dil-okullari": {
-  "h": "6492ccf01007686a",
-  "d": "2026-10-24"
+  "h": "acff1e50d2fbfcd4",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/yeni-zelanda/wellington-dil-okullari": {
-  "h": "0be3c9d701279dc4",
-  "d": "2026-11-16"
+  "h": "06088f13ad087444",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/dubai/dubai-dil-okullari": {
-  "h": "3847e85fd45978b6",
-  "d": "2026-11-16"
+  "h": "7aaf2b29979b87f7",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/almanya/berlin-dil-okullari": {
-  "h": "91adb8bdc9836c3c",
-  "d": "2026-11-16"
+  "h": "2664eff8aea70cc6",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/almanya/munih-dil-okullari": {
   "h": "e661754273d2b460",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/almanya/hamburg-dil-okullari": {
-  "h": "a55c58986c923ba7",
-  "d": "2026-11-16"
+  "h": "a8009038ba0b7e43",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/almanya/frankfurt-dil-okullari": {
   "h": "e43caf63b5ee95af",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/almanya/koln-dil-okullari": {
-  "h": "d3b7d831255f4fe6",
-  "d": "2026-11-16"
+  "h": "f537109fa0c54a0a",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/almanya/heidelberg-dil-okullari": {
-  "h": "3e6685726451d07a",
-  "d": "2026-11-16"
+  "h": "d950621a314581a3",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/avusturya/viyana-dil-okullari": {
-  "h": "5b5828e68ee8868b",
-  "d": "2026-11-16"
+  "h": "b1581325a85bc09d",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/isvicre/zurih-dil-okullari": {
   "h": "1669cee14a301f95",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/isvicre/lozan-dil-okullari": {
-  "h": "923565ce26123044",
-  "d": "2026-11-16"
+  "h": "b602b972601796ec",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/isvicre/cenevre-dil-okullari": {
   "h": "26c24c53f44f957f",
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/ispanya/madrid-dil-okullari": {
-  "h": "7155684c4484e5b3",
-  "d": "2026-11-16"
+  "h": "db67f83050eff002",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ispanya/barselona-dil-okullari": {
-  "h": "58eb8f67a5aeac7b",
-  "d": "2026-11-16"
+  "h": "ba2a738312288a10",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ispanya/valensiya-dil-okullari": {
-  "h": "732fe42a71816127",
-  "d": "2026-11-16"
+  "h": "3928d30e7e25b56f",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ispanya/malaga-dil-okullari": {
-  "h": "0f13dbb6154852fe",
-  "d": "2026-11-16"
+  "h": "073ff2e205ccaff6",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/ispanya/salamanca-dil-okullari": {
-  "h": "da194ec202ce4a26",
-  "d": "2026-11-16"
+  "h": "b8bf96dc1ed10e6e",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/fransa/paris-dil-okullari": {
-  "h": "a4bbf3a98b335ba3",
-  "d": "2026-11-16"
+  "h": "2808bead37b0e0c3",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/fransa/nice-dil-okullari": {
-  "h": "bb03d84ab02e1f7b",
-  "d": "2026-11-16"
+  "h": "aa28afc48a71bbf6",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/fransa/lyon-dil-okullari": {
-  "h": "784f548f8ad2564f",
-  "d": "2026-11-16"
+  "h": "52aad560c4ecfc15",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/fransa/montpellier-dil-okullari": {
-  "h": "10262c530e5ee097",
-  "d": "2026-11-16"
+  "h": "1f93405bd4d6966d",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/italya/roma-dil-okullari": {
-  "h": "6b264030b9d76eea",
-  "d": "2026-11-16"
+  "h": "0d302268413061c7",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/italya/floransa-dil-okullari": {
-  "h": "e6ccf81bb3a49575",
-  "d": "2026-11-16"
+  "h": "0fb861d4ed5c80dc",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/italya/milano-dil-okullari": {
-  "h": "e2a44209855ea79c",
-  "d": "2026-11-16"
+  "h": "178b38b90979bfa7",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/japonya/tokyo-dil-okullari": {
-  "h": "1e65d72fb8fe639d",
-  "d": "2026-11-16"
+  "h": "4b48b9b084650c7b",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/japonya/osaka-dil-okullari": {
-  "h": "5599b06cda04b0cd",
-  "d": "2026-11-16"
+  "h": "3ec435ec5a4b8ad6",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/japonya/kyoto-dil-okullari": {
-  "h": "cae2e9c64dbf503d",
-  "d": "2026-11-16"
+  "h": "4f32b61c9c158284",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/japonya/fukuoka-dil-okullari": {
-  "h": "f1969c7c9643f340",
-  "d": "2026-10-24"
+  "h": "78352a863e95bc7e",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kore/seul-dil-okullari": {
-  "h": "eba28b70de16a4ce",
-  "d": "2026-11-16"
+  "h": "2708b7acdade89c0",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/kore/busan-dil-okullari": {
-  "h": "5002dffdba7cf997",
-  "d": "2026-11-16"
+  "h": "5e36fb96edaa0d5b",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/rusya/moskova-dil-okullari": {
-  "h": "24e2a037f9fb8f1a",
-  "d": "2026-11-16"
+  "h": "41f81f988d93c2bb",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/rusya/st-petersburg-dil-okullari": {
-  "h": "1d54971e06c39c52",
-  "d": "2026-11-16"
+  "h": "b40a84c304031f20",
+  "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/arjantin/buenos-aires-dil-okullari": {
-  "h": "8f6ed8560e629d63",
-  "d": "2026-11-16"
+  "h": "a73ae520e680b96c",
+  "d": "2026-12-08"
  },
  "/fiyatlar": {
   "h": "343ab82e9dda519f",
   "d": "2026-11-12"
  },
  "/fiyatlar/macaristan-universite-fiyatlari": {
-  "h": "bbdd4dac2c31713f",
-  "d": "2026-11-29"
+  "h": "99bdd9c5cd9e18a4",
+  "d": "2026-12-08"
  },
  "/fiyatlar/polonya-universite-fiyatlari": {
-  "h": "7c4b5793faa0a7fe",
-  "d": "2026-11-16"
+  "h": "e4a3d0ba1f5ac805",
+  "d": "2026-12-08"
  },
  "/fiyatlar/cekya-universite-fiyatlari": {
-  "h": "fff6287893f56ab2",
-  "d": "2026-11-16"
+  "h": "cd83da8255a95193",
+  "d": "2026-12-08"
  },
  "/fiyatlar/ingiltere-universite-fiyatlari": {
-  "h": "4ec5137c1599f68d",
-  "d": "2026-11-16"
+  "h": "f8139926e22a629d",
+  "d": "2026-12-08"
  },
  "/fiyatlar/irlanda-universite-fiyatlari": {
-  "h": "1b72f619548557d2",
-  "d": "2026-11-16"
+  "h": "5e4440e20f48e8b7",
+  "d": "2026-12-08"
  },
  "/fiyatlar/almanya-universite-fiyatlari": {
-  "h": "10f03d0f5706bf3a",
-  "d": "2026-11-14"
+  "h": "27c88cac83ba8f02",
+  "d": "2026-12-08"
  },
  "/fiyatlar/avusturya-universite-fiyatlari": {
-  "h": "989c902bd8f505e5",
-  "d": "2026-11-16"
+  "h": "45a05317ddc69274",
+  "d": "2026-12-08"
  },
  "/fiyatlar/italya-universite-fiyatlari": {
-  "h": "a5fa3ccfca06a5fe",
-  "d": "2026-12-02"
+  "h": "9c54e5dc2d330439",
+  "d": "2026-12-08"
  },
  "/fiyatlar/amerika-universite-fiyatlari": {
-  "h": "7d65d0bf63f44b62",
-  "d": "2026-11-16"
+  "h": "0dcb31c33f8cc960",
+  "d": "2026-12-08"
  },
  "/fiyatlar/kanada-universite-fiyatlari": {
-  "h": "60216a894d18dbae",
-  "d": "2026-11-14"
+  "h": "c39fbc9c0431c2f4",
+  "d": "2026-12-08"
  },
  "/fiyatlar/avustralya-universite-fiyatlari": {
-  "h": "29457f435d3718e4",
-  "d": "2026-11-16"
+  "h": "02a1c6a091389f4d",
+  "d": "2026-12-08"
  },
  "/fiyatlar/kore-universite-fiyatlari": {
   "h": "96627892fcbf5ec3",
@@ -684,24 +684,24 @@
   "d": "2026-11-16"
  },
  "/fiyatlar/fransa-universite-fiyatlari": {
-  "h": "294e01f37cbc6535",
-  "d": "2026-11-16"
+  "h": "12854548bfb34f7b",
+  "d": "2026-12-08"
  },
  "/fiyatlar/macaristan-tip-fakultesi-ucretleri": {
-  "h": "3e3c3e13d349a380",
-  "d": "2026-11-16"
+  "h": "9c538a8c4112d373",
+  "d": "2026-12-08"
  },
  "/fiyatlar/polonya-tip-fakultesi-ucretleri": {
-  "h": "0cf78f484b29285f",
-  "d": "2026-11-16"
+  "h": "ed36bffb051e2204",
+  "d": "2026-12-08"
  },
  "/fiyatlar/cekya-tip-fakultesi-ucretleri": {
-  "h": "d3a5a7569e0b5d9e",
-  "d": "2026-11-16"
+  "h": "28801be17955e485",
+  "d": "2026-12-08"
  },
  "/fiyatlar/italya-tip-fakultesi-ucretleri": {
-  "h": "1478129eb187bf47",
-  "d": "2026-12-02"
+  "h": "1c1ea7518f876c25",
+  "d": "2026-12-08"
  },
  "/universiteler": {
   "h": "db77e92219a9cdbe",
@@ -748,376 +748,376 @@
   "d": "2026-11-16"
  },
  "/universiteler/ingiltere/university-college-london": {
-  "h": "85f8b8292afadcec",
-  "d": "2026-12-02"
+  "h": "3d3b5352e0b6eff1",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/imperial-college-london": {
-  "h": "f3ce1c3f65c51e87",
-  "d": "2026-12-02"
+  "h": "b390aa080b862397",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/kings-college-london": {
-  "h": "d4dbfaa36467782b",
-  "d": "2026-12-02"
+  "h": "052de6a0d3c96072",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/london-school-of-economics": {
-  "h": "b7e3c36cdb916e54",
-  "d": "2026-12-02"
+  "h": "138da110184b6eb9",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/queen-mary-university-of-london": {
-  "h": "ea36e41ec79d874d",
-  "d": "2026-12-02"
+  "h": "2e76fa1d62b9dbf9",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/city-st-georges-university-of-london": {
   "h": "61ea8b12c5f7767c",
   "d": "2026-12-02"
  },
  "/universiteler/ingiltere/royal-holloway-university-of-london": {
-  "h": "870bd6b7c60bbc3e",
-  "d": "2026-12-02"
+  "h": "a1ebe7747051ceb4",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/brunel-university-london": {
   "h": "54aff30cd1bc3c86",
   "d": "2026-12-02"
  },
  "/universiteler/ingiltere/kingston-university": {
-  "h": "6a1a082b400cbe2c",
-  "d": "2026-12-02"
+  "h": "006a2322028a13aa",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-greenwich": {
   "h": "8d96b9bd49fdbcc7",
   "d": "2026-12-02"
  },
  "/universiteler/ingiltere/university-of-westminster": {
-  "h": "fcef0f551934f55a",
-  "d": "2026-12-02"
+  "h": "8e4576d9833a45e4",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/middlesex-university": {
-  "h": "d7c58c6ad5f45dbe",
-  "d": "2026-12-02"
+  "h": "041ff4ba52ca2f17",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/goldsmiths-university-of-london": {
-  "h": "dc7377dd055cc7e6",
-  "d": "2026-12-02"
+  "h": "f371e4c40f5050ac",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-manchester": {
-  "h": "2f1a8c2e4162fad6",
-  "d": "2026-12-02"
+  "h": "126b7694fad0e536",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/manchester-metropolitan-university": {
-  "h": "49d41d178f97b877",
-  "d": "2026-12-02"
+  "h": "e2a423327d1fee34",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-liverpool": {
-  "h": "6109302a80d0210b",
-  "d": "2026-12-02"
+  "h": "e2daf5ccbcd5a948",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-leeds": {
-  "h": "7afcb6253a3338b4",
-  "d": "2026-12-02"
+  "h": "22c9300a3ef30260",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-sheffield": {
-  "h": "64ddf992345d1ae0",
-  "d": "2026-12-02"
+  "h": "befe90f8d1bee8d9",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-birmingham": {
-  "h": "1ddf0e7524ec6851",
-  "d": "2026-12-02"
+  "h": "4cfb32502ecab885",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-nottingham": {
-  "h": "26f35dad3bbe662f",
-  "d": "2026-12-02"
+  "h": "8b2e034e2234ebfe",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/newcastle-university": {
-  "h": "066d1f67fc292238",
-  "d": "2026-12-02"
+  "h": "5fe653f3676cb2ba",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/durham-university": {
-  "h": "f69db12af81265d5",
-  "d": "2026-12-02"
+  "h": "dc6bb0ecd7f8eee5",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-bristol": {
-  "h": "b91ce772c05b3b7e",
-  "d": "2026-12-02"
+  "h": "9d2ae23ccaa73e97",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-warwick": {
-  "h": "533bc7e6fba730eb",
-  "d": "2026-12-02"
+  "h": "f2c6d65a02c2c1c6",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/coventry-university": {
-  "h": "7ded89e09702a30e",
-  "d": "2026-12-02"
+  "h": "51faff1ec5d49841",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-edinburgh": {
-  "h": "be161f6a8dbd7722",
-  "d": "2026-12-02"
+  "h": "68b1192bb9a9f406",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-glasgow": {
-  "h": "7d700720f418f412",
-  "d": "2026-12-02"
+  "h": "71fd6c937e27a6d0",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-sussex": {
-  "h": "24768d8f5eb0e5ed",
-  "d": "2026-12-02"
+  "h": "5c54b697f53d0e17",
+  "d": "2026-12-08"
  },
  "/universiteler/ingiltere/university-of-kent": {
-  "h": "3020dcaf755974bc",
-  "d": "2026-12-02"
+  "h": "fa3599e4d6b2cb1b",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/munih-teknik-universitesi": {
-  "h": "71ec09d4c2427b61",
-  "d": "2026-11-16"
+  "h": "435fefad49e57f1e",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/ludwig-maximilian-universitesi": {
-  "h": "f8c8bf7436571bdf",
-  "d": "2026-11-16"
+  "h": "e180f3d76fc66fb3",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/heidelberg-universitesi": {
-  "h": "183877b59826f31b",
-  "d": "2026-11-16"
+  "h": "100d1568161f40ad",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/berlin-humboldt-universitesi": {
-  "h": "61647fa9a039eb73",
-  "d": "2026-11-16"
+  "h": "11d0ed4efab6c574",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/berlin-ozgur-universitesi": {
-  "h": "3a4ec3d3f5279624",
-  "d": "2026-11-16"
+  "h": "e9413c8e2ebf8ff1",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/berlin-teknik-universitesi": {
-  "h": "f4a8a8dec0ccecbc",
-  "d": "2026-11-16"
+  "h": "c6b7c581b94a0640",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/rwth-aachen": {
-  "h": "4b366e09a79cfc69",
-  "d": "2026-11-16"
+  "h": "9fc51b8c5facf512",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/karlsruhe-teknoloji-enstitusu": {
-  "h": "30880a1c1db69e4c",
-  "d": "2026-11-16"
+  "h": "1d2bc17938156db4",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/hamburg-universitesi": {
-  "h": "7c5ea3a2269c0ce2",
-  "d": "2026-11-16"
+  "h": "b7c0388d41ce26f4",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/koln-universitesi": {
-  "h": "4f500a9919a4bd2b",
-  "d": "2026-10-24"
+  "h": "7447c3f1c1b8d8cd",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/goethe-frankfurt-universitesi": {
-  "h": "3a3d84e13d7e32d6",
-  "d": "2026-11-16"
+  "h": "c99334c3947a5c1b",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/stuttgart-universitesi": {
-  "h": "f44e1b6b30e4a3fe",
-  "d": "2026-11-16"
+  "h": "547e99f70a6ae23d",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/dresden-teknik-universitesi": {
-  "h": "9d5ec8c8280fda88",
-  "d": "2026-11-16"
+  "h": "4f49f3d540c8492d",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/bonn-universitesi": {
-  "h": "0c4f8dfe6a896370",
-  "d": "2026-11-16"
+  "h": "9d572ce99a34aea1",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/freiburg-universitesi": {
-  "h": "78dd7c57af24b92f",
-  "d": "2026-11-16"
+  "h": "4496698bd5575b4f",
+  "d": "2026-12-08"
  },
  "/universiteler/almanya/mannheim-universitesi": {
-  "h": "020428dfcfc6b3d2",
-  "d": "2026-11-16"
+  "h": "21183b05fcc125a1",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/milano-politeknik-universitesi": {
-  "h": "9af66a4006a95755",
-  "d": "2026-12-02"
+  "h": "cf9860d1ed30cf25",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bologna-universitesi": {
-  "h": "0b2733dcf9b03314",
-  "d": "2026-12-02"
+  "h": "745b5b81578b7b82",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/roma-sapienza-universitesi": {
-  "h": "33475fa660bf5b0b",
-  "d": "2026-12-02"
+  "h": "df5ea71d5eb6febe",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/padova-universitesi": {
-  "h": "332cf6ecad5cd3eb",
-  "d": "2026-12-02"
+  "h": "8ad03f7a99ca5824",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/torino-politeknik-universitesi": {
-  "h": "09087ed571199a87",
-  "d": "2026-12-02"
+  "h": "5074371aaf77c7ba",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/milano-universitesi": {
-  "h": "2422d2b99a368645",
-  "d": "2026-12-02"
+  "h": "c604fea6a314ed8e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/pisa-universitesi": {
-  "h": "a7363cb9ae762446",
-  "d": "2026-12-02"
+  "h": "be710d7d312d890d",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/trento-universitesi": {
-  "h": "0d045e9abc8c53a9",
-  "d": "2026-12-02"
+  "h": "07dfdbe3a3817167",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bocconi-universitesi": {
-  "h": "be997bc02f54bc3a",
-  "d": "2026-12-02"
+  "h": "1b698648fe0207b7",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/ca-foscari-universitesi": {
-  "h": "979dae2b689fe4bc",
-  "d": "2026-12-02"
+  "h": "c836d9df8bc1cbde",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/roma-tor-vergata-universitesi": {
-  "h": "3110213cadc4c142",
-  "d": "2026-12-02"
+  "h": "886a65b573f265d0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/pavia-universitesi": {
-  "h": "e16c87281c4e7e63",
-  "d": "2026-12-02"
+  "h": "b5a85afd471b349e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/humanitas-universitesi": {
-  "h": "8b2d22aad4952e12",
-  "d": "2026-12-02"
+  "h": "124f78727a5297a0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/cattolica-universitesi": {
-  "h": "21e5f4b8187d0eff",
-  "d": "2026-12-02"
+  "h": "a4b389a365c83ad4",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/unicamillus-universitesi": {
-  "h": "c279e1a56ec12465",
-  "d": "2026-12-02"
+  "h": "86c2db3818809b8d",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/vita-salute-san-raffaele-universitesi": {
-  "h": "c9d52152495f2549",
-  "d": "2026-12-02"
+  "h": "4c724b65d1de7934",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/campus-bio-medico-universitesi": {
-  "h": "471915d2d140ce2d",
-  "d": "2026-12-02"
+  "h": "9228e6dd4b3977f9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/napoli-federico-ii-universitesi": {
-  "h": "0ae9ba0a03bfbc95",
-  "d": "2026-12-02"
+  "h": "586f43754221c446",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/parma-universitesi": {
-  "h": "0e1b1db91aad1ec3",
-  "d": "2026-12-02"
+  "h": "8a4e9c2131a72717",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/messina-universitesi": {
-  "h": "83993ce8c87853ea",
-  "d": "2026-12-02"
+  "h": "45841a21bded9ea7",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bari-aldo-moro-universitesi": {
-  "h": "9a10ae3fea96cd93",
-  "d": "2026-12-02"
+  "h": "6da72a7bbd548dc0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/torino-universitesi": {
-  "h": "fb5acc1c64e9c27c",
-  "d": "2026-12-02"
+  "h": "f3a4c39a99b709a0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/milano-bicocca-universitesi": {
-  "h": "9f151f78f0647e0f",
-  "d": "2026-12-02"
+  "h": "c784a1ab4bc13b53",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/roma-tre-universitesi": {
-  "h": "ac5d88d34b000fba",
-  "d": "2026-12-02"
+  "h": "d37c949bd37d9fe9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/floransa-universitesi": {
-  "h": "7431a908136605ce",
-  "d": "2026-12-02"
+  "h": "bc1c3b34839f55ad",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/siena-universitesi": {
-  "h": "d87aae857c238e12",
-  "d": "2026-12-02"
+  "h": "d1f954537f10184c",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/genova-universitesi": {
-  "h": "36a65bcfc9e3a281",
-  "d": "2026-12-02"
+  "h": "d50c8c713eee8a34",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/modena-ve-reggio-emilia-universitesi": {
-  "h": "89b7a9717c241871",
-  "d": "2026-12-02"
+  "h": "cfb6e3f909e69107",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/ferrara-universitesi": {
-  "h": "0ecc48685f2e55fe",
-  "d": "2026-12-02"
+  "h": "f4c5d4aa9298344e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/verona-universitesi": {
-  "h": "07445d0d12c8c08e",
-  "d": "2026-12-02"
+  "h": "a13418b991e0c9c0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/trieste-universitesi": {
-  "h": "85b9818488b71e27",
-  "d": "2026-12-02"
+  "h": "cd2eac2e4cde9173",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/perugia-universitesi": {
-  "h": "950b973e116314d4",
-  "d": "2026-12-02"
+  "h": "8443210ed4e2f746",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/luiss-guido-carli-universitesi": {
-  "h": "02551abe18c39f43",
-  "d": "2026-12-02"
+  "h": "89fc9a62818f9edf",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/iulm-universitesi": {
-  "h": "c548bbbfde6edfdb",
-  "d": "2026-12-02"
+  "h": "953ddb72e96e68df",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/lumsa-universitesi": {
-  "h": "2cb59902c7915372",
-  "d": "2026-12-02"
+  "h": "bde066b4e5068a9b",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/liuc-carlo-cattaneo-universitesi": {
-  "h": "be4795da69d8f99e",
-  "d": "2026-12-02"
+  "h": "e867a0965c676bfe",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/john-cabot-universitesi": {
-  "h": "e64c19449ac5e571",
-  "d": "2026-12-02"
+  "h": "01527a7445d4ea48",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/rome-business-school": {
-  "h": "97d471f7da46e4dd",
-  "d": "2026-12-02"
+  "h": "110a1c36d70f6aaf",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/link-campus-universitesi": {
-  "h": "19913258bbd85913",
-  "d": "2026-12-02"
+  "h": "6564cf5b334fa0e2",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/roma-avrupa-universitesi": {
-  "h": "5a61b0abc948e3f9",
-  "d": "2026-12-02"
+  "h": "d61b64469be8b833",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/guglielmo-marconi-universitesi": {
-  "h": "2b85e310811dbd08",
-  "d": "2026-12-02"
+  "h": "504228970dee46a3",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/johns-hopkins-sais-bologna": {
-  "h": "88cf7c65316151c4",
-  "d": "2026-12-02"
+  "h": "a4a58b423b7c44d9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/enna-kore-universitesi": {
-  "h": "5130e9e0f36a7b68",
-  "d": "2026-12-02"
+  "h": "5f5bd9877b82bb1d",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/naba-universitesi": {
-  "h": "647b41d0575a40c7",
-  "d": "2026-12-02"
+  "h": "7e4156c68c5dcdbb",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/domus-academy": {
   "h": "28a0ef65f3299ab2",
   "d": "2026-12-02"
  },
  "/universiteler/italya/istituto-marangoni": {
-  "h": "49bb267ecabec94e",
-  "d": "2026-12-02"
+  "h": "c185c8cec0d26ec8",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/ied-istituto-europeo-di-design": {
-  "h": "cb536c38077ea47b",
-  "d": "2026-12-02"
+  "h": "0d7669ea1d2edc9e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/accademia-italiana-floransa": {
-  "h": "c01b7ab8394dd7bc",
-  "d": "2026-12-02"
+  "h": "2f4a97540314aff7",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/fidi-florence-institute-of-design": {
   "h": "57d413839f6460b9",
@@ -1128,84 +1128,84 @@
   "d": "2026-12-02"
  },
  "/universiteler/italya/rufa-roma-guzel-sanatlar-universitesi": {
-  "h": "feb39eb057d20599",
-  "d": "2026-12-02"
+  "h": "b6a5c9a522f4b369",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/brera-guzel-sanatlar-akademisi": {
   "h": "8e30b39e78bc0593",
   "d": "2026-12-02"
  },
  "/universiteler/italya/milano-giuseppe-verdi-konservatuvari": {
-  "h": "c6804894355ec6f6",
-  "d": "2026-12-02"
+  "h": "933ec199d1d9f4d7",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/venedik-iuav-universitesi": {
-  "h": "369c51b1e1a97f94",
-  "d": "2026-12-02"
+  "h": "27cf777161d9b294",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/napoli-l-orientale-universitesi": {
-  "h": "10db6496d6c0db3b",
-  "d": "2026-12-02"
+  "h": "0b298d661ade35f3",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/napoli-parthenope-universitesi": {
-  "h": "1575158820a366e4",
-  "d": "2026-12-02"
+  "h": "4c2023b86caa2115",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/luigi-vanvitelli-universitesi": {
-  "h": "8756e1e290284cd3",
-  "d": "2026-12-02"
+  "h": "e240c206af3ef9e1",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/salerno-universitesi": {
-  "h": "335c2b889e4e7c20",
-  "d": "2026-12-02"
+  "h": "9cb95b2df0e0e0a2",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/sannio-universitesi": {
-  "h": "2a4ef13b4f1373f6",
-  "d": "2026-12-02"
+  "h": "8422846b5f584dac",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/cassino-universitesi": {
-  "h": "4049a87c4d30bb9e",
-  "d": "2026-12-02"
+  "h": "0c23e9ca976d48b7",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/molise-universitesi": {
-  "h": "3a948aeb6ec52d74",
-  "d": "2026-12-02"
+  "h": "2aaf4511c1cfe626",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/basilicata-universitesi": {
-  "h": "fa321b49b82a9e63",
-  "d": "2026-12-02"
+  "h": "f5914e6a8f61ffc5",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/foggia-universitesi": {
-  "h": "7f1e3c7ec45cb955",
-  "d": "2026-12-02"
+  "h": "28ad16c8294df936",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bari-politeknik-universitesi": {
-  "h": "f7dc60edc529f4a3",
-  "d": "2026-12-02"
+  "h": "52c583bc2f26acaf",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/salento-universitesi": {
-  "h": "656294d8bcd2b55e",
-  "d": "2026-12-02"
+  "h": "399f7e80e3a7dcf5",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/katanya-universitesi": {
-  "h": "0c81c9a2b450690f",
-  "d": "2026-12-02"
+  "h": "e2d20f7c5f3302ac",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/palermo-universitesi": {
-  "h": "0ec802c2acff5eed",
-  "d": "2026-12-02"
+  "h": "7d16b7d0e344d5f9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/cagliari-universitesi": {
-  "h": "6dbf4f9a209cf512",
-  "d": "2026-12-02"
+  "h": "24a3a0ee36b87df9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/sassari-universitesi": {
   "h": "89a3e3383b8b45bf",
   "d": "2026-12-02"
  },
  "/universiteler/italya/calabria-universitesi": {
-  "h": "8e6e63e54dcc29f2",
-  "d": "2026-12-02"
+  "h": "aa75a61feb51bdd6",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/catanzaro-magna-graecia-universitesi": {
   "h": "94e0c269623df178",
@@ -1216,132 +1216,132 @@
   "d": "2026-12-02"
  },
  "/universiteler/italya/chieti-pescara-universitesi": {
-  "h": "c93172057a0d9297",
-  "d": "2026-12-02"
+  "h": "7c5c896d2b1e7fb9",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/l-aquila-universitesi": {
   "h": "8c33b8ae14ef6452",
   "d": "2026-12-02"
  },
  "/universiteler/italya/teramo-universitesi": {
-  "h": "f3eaffe97e573f5b",
-  "d": "2026-12-02"
+  "h": "48b8813048778fd6",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/marche-politeknik-universitesi": {
-  "h": "23c1f1b7996994a5",
-  "d": "2026-12-02"
+  "h": "1c4f8e33c64760b4",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/brescia-universitesi": {
-  "h": "fa7a47f2b779768c",
-  "d": "2026-12-02"
+  "h": "82399d0f65bc59ce",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bergamo-universitesi": {
-  "h": "89fa79c070c71e8b",
-  "d": "2026-12-02"
+  "h": "da0e648da5ee3f8e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/insubria-universitesi": {
-  "h": "e5327a0f51da7bd5",
-  "d": "2026-12-02"
+  "h": "44689f365a14b9f0",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/dogu-piemonte-universitesi": {
-  "h": "33bf1d2d1840a310",
-  "d": "2026-12-02"
+  "h": "ec58bec5707b2b9f",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/aosta-vadisi-universitesi": {
-  "h": "c820388a6145602f",
-  "d": "2026-12-02"
+  "h": "0dc3e6c2c02cc469",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/udine-universitesi": {
-  "h": "1805c8feb7842508",
-  "d": "2026-12-02"
+  "h": "9915ee0e149ef352",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/bolzano-serbest-universitesi": {
-  "h": "729a43ccf86d6d61",
-  "d": "2026-12-02"
+  "h": "8b0c63b900ad2024",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/macerata-universitesi": {
-  "h": "4571b1581c9588b2",
-  "d": "2026-12-02"
+  "h": "545ac62527f46469",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/camerino-universitesi": {
-  "h": "8e1bbacd11cebbdf",
-  "d": "2026-12-02"
+  "h": "bb511454fe2bae23",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/urbino-carlo-bo-universitesi": {
-  "h": "aebb9e28b9c59a24",
-  "d": "2026-12-02"
+  "h": "4293da8e1e767349",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/tuscia-universitesi": {
-  "h": "3874ad37c9d3eac7",
-  "d": "2026-12-02"
+  "h": "5246199b6641bb79",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/scuola-normale-superiore-pisa": {
-  "h": "9c6b3f85e7357d3b",
-  "d": "2026-12-02"
+  "h": "cd9187e47d71622e",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/imt-lucca-ileri-arastirmalar-okulu": {
-  "h": "2f115f6b6b1f7a55",
-  "d": "2026-12-02"
+  "h": "e0046d144a29083b",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/iuss-pavia-universitesi": {
-  "h": "114480695495e72b",
-  "d": "2026-12-02"
+  "h": "9a805de3f85cd79b",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/sissa-trieste": {
-  "h": "130c21daaf73534b",
-  "d": "2026-12-02"
+  "h": "8749a74f3e9d2287",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/avrupa-universitesi-enstitusu-eui": {
-  "h": "82b6c3f5f9c9b321",
-  "d": "2026-12-02"
+  "h": "7ab5889960b77943",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/venice-international-university": {
-  "h": "698f6cb8b5e35631",
-  "d": "2026-12-02"
+  "h": "944403cfa872586a",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/siena-ve-perugia-yabancilar-universitesi": {
-  "h": "3130ac5d8fc278b0",
-  "d": "2026-12-02"
+  "h": "d09e1011ceeee690",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/papalik-gregoryen-universitesi": {
-  "h": "f8cc3d1b8deec90e",
-  "d": "2026-12-02"
+  "h": "3b07c8bb80d84d89",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/papalik-lateranense-universitesi": {
-  "h": "92a9d7eb3e245cbf",
-  "d": "2026-12-02"
+  "h": "a89eeed913bd5f03",
+  "d": "2026-12-08"
  },
  "/universiteler/italya/papalik-santa-croce-universitesi": {
-  "h": "e705965bbd505506",
-  "d": "2026-12-02"
+  "h": "99e8792e866d3159",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/semmelweis-universitesi": {
-  "h": "63e8df3c35f610ad",
-  "d": "2026-11-16"
+  "h": "bfad0850e814856e",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/elte-universitesi": {
-  "h": "99fe7770487c1269",
-  "d": "2026-11-16"
+  "h": "c82e8ae283c52c95",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/debrecen-universitesi": {
-  "h": "6ea432dd08d54417",
-  "d": "2026-11-16"
+  "h": "bf7bcc55d090b5a4",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/pecs-universitesi": {
-  "h": "075ac14e9745bae7",
-  "d": "2026-11-16"
+  "h": "a1872c58a9edff69",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/szeged-universitesi": {
-  "h": "e4232a8506b75a6c",
-  "d": "2026-11-16"
+  "h": "2bed0983a8785c84",
+  "d": "2026-12-08"
  },
  "/universiteler/macaristan/budapeste-teknik-universitesi": {
-  "h": "99740b0e7eac5bf4",
-  "d": "2026-11-16"
+  "h": "c470b83bc22a89cb",
+  "d": "2026-12-08"
  },
  "/universiteler/polonya/jagiellonian-universitesi": {
-  "h": "ee2e04c18cfe94ba",
-  "d": "2026-11-16"
+  "h": "e2cc95b9b96c96f5",
+  "d": "2026-12-08"
  },
  "/universiteler/polonya/varsova-teknik-universitesi": {
   "h": "750f862df6f77ec9",
@@ -1352,16 +1352,16 @@
   "d": "2026-11-16"
  },
  "/universiteler/polonya/wroclaw-universitesi": {
-  "h": "52c0fbcedbca2f47",
-  "d": "2026-11-16"
+  "h": "becb3dcd642d33f2",
+  "d": "2026-12-08"
  },
  "/universiteler/polonya/wroclaw-tip-universitesi": {
   "h": "1227fc210c894e0b",
   "d": "2026-11-16"
  },
  "/universiteler/polonya/polonya-japon-bilgi-teknolojileri-akademisi": {
-  "h": "6c20853027f4afbe",
-  "d": "2026-11-16"
+  "h": "6c1c625170839361",
+  "d": "2026-12-08"
  },
  "/universiteler/polonya/poznan-guzel-sanatlar-universitesi": {
   "h": "b7ac645cce93e6eb",
@@ -1380,148 +1380,148 @@
   "d": "2026-11-16"
  },
  "/universiteler/avusturya/viyana-universitesi": {
-  "h": "bb82146a38575f24",
-  "d": "2026-11-16"
+  "h": "d7e115f6142e2518",
+  "d": "2026-12-08"
  },
  "/universiteler/avusturya/viyana-teknik-universitesi": {
   "h": "e3eef6e5e2b56fce",
   "d": "2026-11-16"
  },
  "/universiteler/avusturya/viyana-ekonomi-ve-isletme-universitesi": {
-  "h": "b9f0b13fd083648e",
-  "d": "2026-11-16"
+  "h": "34510388ba726b03",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/university-of-toronto": {
-  "h": "b3b8ac9762f48eea",
-  "d": "2026-11-16"
+  "h": "e6a7e3f333af1509",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/university-of-british-columbia": {
-  "h": "47b899073c21b099",
-  "d": "2026-11-16"
+  "h": "b0956298f8bd4c26",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/mcgill-university": {
-  "h": "14bedb4d79fa623a",
-  "d": "2026-11-16"
+  "h": "6e153ffba6bb7494",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/university-of-waterloo": {
-  "h": "6c4c78bbd2bf4cf5",
-  "d": "2026-11-16"
+  "h": "ed042d259c38d435",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/mcmaster-university": {
-  "h": "a9a443a0413ab853",
-  "d": "2026-11-16"
+  "h": "200b770b5fb3089c",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/university-of-alberta": {
-  "h": "57d0ad019a01f6f7",
-  "d": "2026-11-16"
+  "h": "a3d8e1355a797088",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/university-of-ottawa": {
-  "h": "f77b7af0b248c41b",
-  "d": "2026-11-16"
+  "h": "27e3a8fb2aa53833",
+  "d": "2026-12-08"
  },
  "/universiteler/kanada/concordia-university": {
-  "h": "be8723f0eb5fc08e",
-  "d": "2026-10-24"
+  "h": "e5109ed6beb9f190",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/new-york-university": {
-  "h": "df89057f01578942",
-  "d": "2026-11-16"
+  "h": "a1233abc3ebbbce9",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/boston-university": {
-  "h": "a4f85393ca5c0c3f",
-  "d": "2026-11-16"
+  "h": "05090576fcb0f51e",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/northeastern-university": {
-  "h": "418bd5298b4a7ecf",
-  "d": "2026-11-16"
+  "h": "c4394e32b9f57a86",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/arizona-state-university": {
-  "h": "8d1891660bbbd442",
-  "d": "2026-10-24"
+  "h": "ea28481051e0602b",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/penn-state-university": {
-  "h": "8a637360a9af3123",
-  "d": "2026-11-16"
+  "h": "2f949a3f6c22f0b2",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/ucla": {
-  "h": "934211a3dfc2676d",
-  "d": "2026-11-16"
+  "h": "386bfbd74fc21711",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/purdue-university": {
-  "h": "570fcd5184b71d0a",
-  "d": "2026-11-16"
+  "h": "f0c40ec09b77ae15",
+  "d": "2026-12-08"
  },
  "/universiteler/amerika/university-of-illinois-urbana-champaign": {
-  "h": "af1dceabc7cd01ef",
-  "d": "2026-11-16"
+  "h": "efb698e81384eb99",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/seoul-national-university": {
-  "h": "151db4ad1f7d3005",
-  "d": "2026-11-16"
+  "h": "80362b2762bcc633",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/yonsei-university": {
-  "h": "1ac0c02f7a70a373",
-  "d": "2026-10-24"
+  "h": "93bf231ebb3bd656",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/korea-university": {
-  "h": "b2f977fa4e3fbde7",
-  "d": "2026-11-16"
+  "h": "e2b84c864701f535",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/kaist": {
-  "h": "f3b723b6510d1e6c",
-  "d": "2026-11-16"
+  "h": "7d1c7b19f6f7c05f",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/sungkyunkwan-university": {
-  "h": "c396a8be46a078de",
-  "d": "2026-11-16"
+  "h": "12fa610f87f1bb2a",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/hanyang-university": {
-  "h": "83b9d09705faabe0",
-  "d": "2026-11-16"
+  "h": "d2ca26c88c5f508b",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/kyung-hee-university": {
-  "h": "93aaee5e57e664b9",
-  "d": "2026-11-16"
+  "h": "dede01f7de331ae6",
+  "d": "2026-12-08"
  },
  "/universiteler/kore/pusan-national-university": {
-  "h": "ef554f322a2714c5",
-  "d": "2026-10-24"
+  "h": "f166c6975aee735b",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/university-of-tokyo": {
-  "h": "ebeedba19a614d10",
-  "d": "2026-11-16"
+  "h": "c80a776f1c8058fe",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/kyoto-university": {
-  "h": "1fd7c39289b95195",
-  "d": "2026-10-24"
+  "h": "d7e14c434beb4d81",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/waseda-university": {
-  "h": "51622e20f8a90487",
-  "d": "2026-11-16"
+  "h": "ba59db94f249e78d",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/keio-university": {
-  "h": "a983ed2c2d72bec9",
-  "d": "2026-11-16"
+  "h": "cf53054dd32f9c3e",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/osaka-university": {
-  "h": "c93223ca8291e000",
-  "d": "2026-11-16"
+  "h": "0a893a8d8ad7cf61",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/tohoku-university": {
-  "h": "c10e392b11268bf5",
-  "d": "2026-10-24"
+  "h": "4969534e7451f64c",
+  "d": "2026-12-08"
  },
  "/universiteler/japonya/ritsumeikan-asia-pacific-university": {
-  "h": "ab54487157da5aec",
-  "d": "2026-11-16"
+  "h": "15b717a35a27c6d6",
+  "d": "2026-12-08"
  },
  "/ulkeler": {
   "h": "ed2900c81503451f",
   "d": "2026-10-22"
  },
  "/ulkeler/ingiltere": {
-  "h": "9338da5ac0a74e02",
-  "d": "2026-11-29"
+  "h": "42f05ee95d152489",
+  "d": "2026-12-07"
  },
  "/ulkeler/amerika": {
   "h": "dfc10e0ace070cfd",
@@ -1752,8 +1752,8 @@
   "d": "2026-10-24"
  },
  "/italyada-egitim": {
-  "h": "64922bb76b9123fe",
-  "d": "2026-12-02"
+  "h": "c5c3bca64bcc9ead",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler": {
   "h": "652cf3b7ce8bf91d",
@@ -1804,8 +1804,8 @@
   "d": "2026-12-02"
  },
  "/italyada-egitim/bolumler/isletme-ve-ekonomi": {
-  "h": "e4e4c46564375b38",
-  "d": "2026-12-02"
+  "h": "f8b9936717e46a16",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler/uluslararasi-iliskiler": {
   "h": "b01ad0f41406c90f",
@@ -1820,28 +1820,28 @@
   "d": "2026-12-02"
  },
  "/italyada-egitim/bolumler/mimarlik": {
-  "h": "f3ce365425664cd3",
-  "d": "2026-12-02"
+  "h": "f8ab09e3b6281798",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler/ic-mimarlik": {
-  "h": "6cceb82882bea812",
-  "d": "2026-12-02"
+  "h": "a90f08adfd79d6bd",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler/moda-ve-tasarim": {
-  "h": "4141cae0ea5fb26a",
-  "d": "2026-12-02"
+  "h": "1a780dff97aae48a",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler/guzel-sanatlar": {
-  "h": "ada6cad8166343eb",
-  "d": "2026-12-02"
+  "h": "c3cc9384bcbd7bbd",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/bolumler/muzik": {
   "h": "b5a26aa0141439a2",
   "d": "2026-12-02"
  },
  "/italyada-egitim/bolumler/gastronomi": {
-  "h": "15444dc3ac0ed9bf",
-  "d": "2026-12-02"
+  "h": "d9832a4c538af72a",
+  "d": "2026-12-08"
  },
  "/italyada-egitim/hizmetler/universite-kayit": {
   "h": "dc79ced82005724b",
@@ -2060,251 +2060,267 @@
   "d": "2026-11-16"
  },
  "/blog": {
-  "h": "079079a8c405d8ac",
-  "d": "2026-11-29"
+  "h": "7b041d3def9a3afa",
+  "d": "2026-12-07"
  },
  "/blog/kategori/yaz-okulu": {
-  "h": "549db03624ad5235",
-  "d": "2026-11-29"
+  "h": "be997db27901ccd5",
+  "d": "2026-12-07"
  },
  "/blog/kategori/dil-okulu": {
-  "h": "a3d709e04405dbdb",
-  "d": "2026-11-03"
+  "h": "d92b92fff1e970ab",
+  "d": "2026-12-07"
  },
  "/blog/kategori/universite": {
-  "h": "61a713e483f6c525",
-  "d": "2026-11-29"
+  "h": "c691acb13ff5c6d7",
+  "d": "2026-12-07"
  },
  "/blog/kategori/yuksek-lisans": {
-  "h": "814f3ce0dd68f0ee",
-  "d": "2026-11-17"
+  "h": "6588f0b38d1701aa",
+  "d": "2026-12-07"
+ },
+ "/blog/kategori/lise": {
+  "h": "02fc8acfdbab427f",
+  "d": "2026-12-07"
  },
  "/blog/kategori/work-and-study": {
-  "h": "351d80603d86be51",
-  "d": "2026-11-03"
+  "h": "7b14157573eda3fb",
+  "d": "2026-12-07"
  },
  "/blog/kategori/vize-ve-basvuru": {
-  "h": "5f9043f3add18cc6",
-  "d": "2026-10-28"
+  "h": "495d930649de6d18",
+  "d": "2026-12-07"
  },
  "/blog/kategori/yasam": {
-  "h": "ff5cdc82a69bce74",
-  "d": "2026-10-28"
+  "h": "fc5b5fde8136581b",
+  "d": "2026-12-07"
  },
  "/blog/kategori/genel": {
-  "h": "990ae81843deebaf",
-  "d": "2026-11-03"
+  "h": "3f201710d44b6be8",
+  "d": "2026-12-07"
+ },
+ "/blog/ingiltere-vize-reddi": {
+  "h": "2adade6990ff9e3a",
+  "d": "2026-12-07"
+ },
+ "/blog/ingilterede-a-level-okumak": {
+  "h": "a135e425259ffffe",
+  "d": "2026-12-07"
+ },
+ "/blog/ingilterede-ielts-kursu": {
+  "h": "b010e113a242f14f",
+  "d": "2026-12-07"
  },
  "/blog/ingiltere-yaz-okulu-kac-hafta": {
-  "h": "35b78f59b5c2b657",
+  "h": "77e13cdd9658ed09",
   "d": "2026-11-29"
  },
  "/blog/ingilterede-hukuk-okumak": {
-  "h": "8ae7d5a0014c02fe",
+  "h": "c561965e82458984",
   "d": "2026-11-29"
  },
  "/blog/stipendium-hungaricum-bursu": {
-  "h": "9fb97120073fd682",
+  "h": "0ef90e8e5bac6c4e",
   "d": "2026-11-29"
  },
  "/blog/international-year-one-nedir": {
-  "h": "aa4a91fd088a43d4",
+  "h": "7d823a3453775c20",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-isletme-okumak": {
-  "h": "3b77ce6507b088ac",
+  "h": "6d302a2104b0ca13",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-muhendislik-okumak": {
-  "h": "3b6e4d3107f14592",
+  "h": "514854d8d46b99da",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-bilgisayar-bilimi-okumak": {
-  "h": "ca41b7937597e7dc",
+  "h": "ef30ab55c1f1f9a0",
   "d": "2026-11-25"
  },
  "/blog/ingiltere-spor-yaz-okulu": {
-  "h": "333584c01563a95d",
+  "h": "c5b6b2f1e740c7e1",
   "d": "2026-11-25"
  },
  "/blog/ingilterede-psikoloji-okumak": {
-  "h": "fde5697b6bf78af7",
+  "h": "eaa9770ed9be5f3d",
   "d": "2026-11-25"
  },
  "/blog/ingiltere-universite-yaz-okullari": {
-  "h": "e4c74d7c06395be0",
+  "h": "c8df5f6a7708c6f7",
   "d": "2026-11-25"
  },
  "/blog/ingilterede-alan-disi-yuksek-lisans": {
-  "h": "5aa27fe7a1d23966",
+  "h": "1050716db1f1032e",
   "d": "2026-11-18"
  },
  "/blog/ingilterede-bolum-secimi": {
-  "h": "906fefa88a475db6",
+  "h": "28e6096814409399",
   "d": "2026-11-18"
  },
  "/blog/liseliler-icin-ingiltere-yaz-okulu": {
-  "h": "7decb4ecb3b2c58a",
+  "h": "d2fa66523ea5e113",
   "d": "2026-11-18"
  },
  "/blog/ingilterede-universite-veli-rehberi": {
-  "h": "5eae34d8089ae340",
+  "h": "77570494a27db4e4",
   "d": "2026-11-13"
  },
  "/blog/galler-ve-kuzey-irlandada-universite": {
-  "h": "d510935bba696459",
+  "h": "f388b64b2ccb85de",
   "d": "2026-11-13"
  },
  "/blog/ingilterede-universite-yurtlari": {
-  "h": "92aaf7590e02f154",
+  "h": "09b46fe7a16de0de",
   "d": "2026-11-13"
  },
  "/blog/ingiltere-universite-basvuru-sartlari": {
-  "h": "32f5165afcef5094",
+  "h": "84f8e8e299f77ac7",
   "d": "2026-11-10"
  },
  "/blog/ingiltere-universite-basvurusu": {
-  "h": "58ce60f2b779f36f",
+  "h": "8b6e6f54103964a6",
   "d": "2026-11-10"
  },
  "/blog/iskocyada-universite-okumak": {
-  "h": "403458505ce060ac",
+  "h": "08903604a4c3071b",
   "d": "2026-11-10"
  },
  "/blog/brighton-yaz-okulu": {
-  "h": "abd67bfa087fe3a9",
+  "h": "0d2481b4c251ca26",
   "d": "2026-11-03"
  },
  "/blog/cocuklar-icin-ingiltere-yaz-okulu": {
-  "h": "0d225e37a4fcad61",
+  "h": "9cf42725b3fc0150",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-6-ay-dil-okulu": {
-  "h": "7736d151269c1402",
+  "h": "d6720eabe2b655d7",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-burslu-universite": {
-  "h": "8839b418af844b7d",
+  "h": "e0aec3c8091fe61b",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-tip-okumak": {
-  "h": "f65e74f222075528",
+  "h": "7662ca8f4bba0c53",
   "d": "2026-11-03"
  },
  "/blog/ingilterenin-en-iyi-universiteleri": {
-  "h": "d00d52295f961e55",
+  "h": "4cd38ea99a16f0ae",
   "d": "2026-11-03"
  },
  "/blog/ingiltere-yaz-okulu-konaklama": {
-  "h": "ef482768af8cae41",
+  "h": "915b81d1483cd828",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-foundation-programi": {
-  "h": "6ac86e88b66c3145",
+  "h": "6e812efbcf16be45",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-vizesi-izmir": {
-  "h": "f27fb0a600068e0d",
+  "h": "3bbfde90b01305b9",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-secerken-sorulacak-sorular": {
-  "h": "be5ce9d5e8b144b3",
+  "h": "4c43da32eed02675",
   "d": "2026-10-28"
  },
  "/blog/ingilterede-dil-okulu-okurken-calisma": {
-  "h": "02ee2acac60b5c21",
+  "h": "f9b281664987ca6d",
   "d": "2026-10-28"
  },
  "/blog/ingilterede-yurt-disi-egitim-rehberi": {
-  "h": "6716972f3decd410",
+  "h": "23e070986a723646",
   "d": "2026-11-03"
  },
  "/blog/ingiltere-yaz-okulu-rehberi": {
-  "h": "4ea9d79f84fe7072",
+  "h": "82a7239c25a3ff89",
   "d": "2026-10-02"
  },
  "/blog/ingilterede-dil-okulu-sehir-secimi": {
-  "h": "163db57978664eed",
+  "h": "f1f49afdaaacd0d0",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-fiyatlari": {
-  "h": "c33ccd143808a68b",
+  "h": "7b9dfe7259a05819",
   "d": "2026-10-28"
  },
  "/blog/londra-yaz-okullari": {
-  "h": "f8eb4bcf201c99bc",
+  "h": "564db13ee5f156e6",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-ogrenci-vizesi-rehberi": {
-  "h": "1629c72e08d2acbd",
+  "h": "2967821e4a25e68d",
   "d": "2026-10-28"
  },
  "/blog/oxford-cambridge-yaz-okulu": {
-  "h": "71df90843949d6f8",
+  "h": "35190013c3d2245f",
   "d": "2026-10-28"
  },
  "/blog/ingilterede-universite-okumak": {
-  "h": "29b366a52d9e8892",
+  "h": "c931c4bd9eccf3c7",
   "d": "2026-11-10"
  },
  "/blog/ingilterede-yuksek-lisans": {
-  "h": "a9d147fb366184d6",
+  "h": "4a9c6fdca40d9b90",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-vize": {
-  "h": "c902ef2225a84d13",
+  "h": "9d8d52413f84dfdf",
   "d": "2026-10-28"
  },
  "/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis": {
-  "h": "a0db304741659030",
+  "h": "1c62abc2d0491d41",
   "d": "2026-11-10"
  },
  "/blog/ingiltere-yaz-okulu-kayit-takvimi": {
-  "h": "2ade58b8a9666d15",
+  "h": "0c9457ae58a72d3d",
   "d": "2026-10-28"
  },
  "/blog/yaz-okulu-ingiltere-mi-malta-mi-irlanda-mi": {
-  "h": "08d9b0962dfb9e9b",
+  "h": "c63c81db0693212d",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-valiz-listesi": {
-  "h": "8c944e9ea8e5117e",
+  "h": "5179dcf603e5ad83",
   "d": "2026-10-28"
  },
  "/blog/ingilterede-ogrenci-yasam-maliyeti": {
-  "h": "ec81c818cb2ca2c1",
+  "h": "64ff06da063c1bb3",
   "d": "2026-10-28"
  },
  "/blog/italyada-burslu-universite": {
-  "h": "17c24c5a212bb60f",
+  "h": "a52d77d2ae83cf78",
   "d": "2026-11-03"
  },
  "/blog/yetiskinler-icin-ingiltere-yaz-dil-programlari": {
-  "h": "f87526a141ed0e00",
+  "h": "0810178dfda70dab",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-mezuniyet-sonrasi-calisma": {
-  "h": "8916597dbffd1036",
+  "h": "382ed68804d1abf7",
   "d": "2026-10-28"
  },
  "/blog/ielts-kac-puan-gerekir": {
-  "h": "16ce85bdb29db60f",
+  "h": "11bdd3e10d49c87b",
   "d": "2026-10-28"
  },
  "/blog/yurtdisi-egitim-danismanligi-nasil-secilir": {
-  "h": "9aec9e486dfd8642",
+  "h": "79190df3dfb34d92",
   "d": "2026-11-03"
  },
  "/blog/ingilizce-ogrenme-suresi-kac-ay": {
-  "h": "cb7cc4c738dbfb6e",
+  "h": "3e0f683f866e84ec",
   "d": "2026-10-28"
  },
  "/blog/almanyada-yazilim-yuksek-lisansi-mediadesign": {
-  "h": "cd6b34cbf991f11a",
+  "h": "0592f1a6cf2aae11",
   "d": "2026-11-03"
  },
  "/blog/work-and-study-yas-siniri-var-mi": {
-  "h": "0d5a30909dac774d",
+  "h": "e1df27f76ad56b69",
   "d": "2026-11-03"
  },
  "/bilgi-bankasi": {
@@ -2472,8 +2488,8 @@
   "d": "2026-10-24"
  },
  "/bilgi-bankasi/vize-reddi-sonrasi": {
-  "h": "688c5073ae6d41c5",
-  "d": "2026-10-24"
+  "h": "ed25d7052a88b397",
+  "d": "2026-12-07"
  },
  "/bilgi-bankasi/yok-denkligi": {
   "h": "a74f55f7652bbdb8",
@@ -2736,8 +2752,8 @@
   "d": "2026-10-22"
  },
  "/izmir-yurt-disi-egitim": {
-  "h": "13dfa23bd9c490e2",
-  "d": "2026-11-16"
+  "h": "b077a4bff887b94c",
+  "d": "2026-12-08"
  },
  "/aydin-yurt-disi-egitim": {
   "h": "39c9c0e5e3eab408",
@@ -2752,8 +2768,8 @@
   "d": "2026-12-06"
  },
  "/site-haritasi": {
-  "h": "434e8b178f84bfaf",
-  "d": "2026-12-02"
+  "h": "66e13ca02b3f7f63",
+  "d": "2026-12-07"
  },
  "/kvkk": {
   "h": "0b337f4a448fcefa",

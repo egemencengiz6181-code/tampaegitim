@@ -1,0 +1,51 @@
+{
+  "slug": "ingilterede-a-level-okumak",
+  "title": "İngiltere’de A-Level Okumak: Kaçıncı Sınıfta Gidilir, Ne Kadar Tutar?",
+  "metaTitle": "İngiltere’de A-Level Okumak: Şartlar ve Ücretler",
+  "description": "İngiltere’de A-Level okumak isteyenler için: kaçıncı sınıfta gidilir, foundation’dan farkı, ders seçimi, yatılı okul ücretleri, vize, vasi ve MEB denkliği.",
+  "category": "Lise",
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "image": "/img/blog/elizabeth-college-havadan.jpg",
+  "imageAlt": "Guernsey Adası’ndaki Elizabeth College okul binasının havadan görünümü",
+  "focusKeyword": "ingiltere'de a-level okumak",
+  "keywords": [
+    "ingiltere'de a-level okumak",
+    "a-level nedir",
+    "ingiltere'de lise okumak",
+    "ingiltere yatılı okul ücretleri",
+    "a-level mı foundation mı",
+    "a-level meb denklik"
+  ],
+  "countries": [
+    "ingiltere"
+  ],
+  "programs": [
+    "lise"
+  ],
+  "faqs": [
+    {
+      "q": "A-Level kaç yıl sürer?",
+      "a": "A-Level iki yıl sürer (Year 12 ve Year 13) ve genellikle 16-18 yaş arasında okunur. Öğrenci üç, bazen dört ders seçer."
+    },
+    {
+      "q": "İngiltere’ye lise için kaçıncı sınıfta gidilir?",
+      "a": "A-Level için en uygun zaman 10. sınıfın sonudur, çünkü bütün öğrenciler programa aynı anda başlar. 11. sınıftan sonra giden öğrenci genellikle Year 12’den başladığı için liseyi bir yıl geç bitirir."
+    },
+    {
+      "q": "Türk öğrenciler İngiltere’de devlet lisesinde okuyabilir mi?",
+      "a": "Child Student vizesi yalnızca bağımsız (özel) okullarda eğitim için verilir. Bu nedenle vizeyle giden öğrenciler özel yatılı okulları ve kolejleri değerlendirir."
+    },
+    {
+      "q": "İngiltere’de yatılı lise ücreti ne kadar?",
+      "a": "ISC’nin 2026 sayımına göre ortalama yatılı ücret dönem başına KDV hariç 14.980 £’dur. Üç dönem ve %20 KDV ile yıllık tutar yaklaşık 54.000 £ olur. Okuldan okula büyük fark vardır."
+    },
+    {
+      "q": "A-Level Türkiye’de lise diploması yerine geçer mi?",
+      "a": "MEB, GCSE ve A-Level derslerinin sayısına ve düzeyine bakarak denklik verir. Aranan ders bileşimini kayıttan önce il millî eğitim müdürlüğünün denklik biriminden teyit etmek gerekir."
+    }
+  ],
+  "draft": false,
+  "readMin": 5,
+  "words": 994
+}

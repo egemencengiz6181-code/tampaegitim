@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import { programs } from './data/programs'
 import { services } from './data/services'
 import { redirects } from './data/redirects'
+import { posts, loadPost } from './data/blog'
 import { languageCityRouting, universityRouting, universitySlugRouting, priceUniversityFiles, glossaryRouting, localSlugs, priceRouting, italyRouting } from './data/routing'
 import { italyLoaders } from './data/italy/load'
 import { priceLoaders } from './data/prices/load'
@@ -113,6 +114,16 @@ const priceRoutes: RouteObject[] = Object.entries(priceRouting).map(([slug, { co
   },
 }))
 
+// Blog yazıları: her yazı yalnızca kendi metnini yükler
+const blogRoutes: RouteObject[] = posts.map((p) => ({
+  path: `blog/${p.slug}`,
+  lazy: async () => {
+    const [m, data] = await Promise.all([resMod(), loadPost(p.slug)])
+    const C = m.BlogPost
+    return { element: <C slug={p.slug} {...data} /> }
+  },
+}))
+
 // 301 ile taşınan adresler (src/data/redirects.ts): istemci tarafında da yeni adrese yönlenir
 const legacyRedirects: RouteObject[] = Object.entries(redirects).map(([from, to]) => ({ path: from.slice(1), element: <Navigate to={to} replace /> }))
 
@@ -180,7 +191,7 @@ export const routes: RouteObject[] = [
       { path: 'kaynaklar/:slug', ...page(resMod, 'DocumentPage') },
       { path: 'blog', ...page(resMod, 'Blog') },
       { path: 'blog/kategori/:cat', ...page(resMod, 'Blog') },
-      { path: 'blog/:slug', ...page(resMod, 'BlogPost') },
+      ...blogRoutes,
       { path: 'site-haritasi', ...page(resMod, 'Sitemap') },
       { path: 'sss', ...page(resMod, 'FaqPage') },
       { path: '*', ...page(notFoundMod, 'default') },

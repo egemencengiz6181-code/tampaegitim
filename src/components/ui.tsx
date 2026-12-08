@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { Icon } from './Icon'
+import { plain, Rich } from './Rich'
 import { site } from '../data/site'
 import type { Faq } from '../data/programs'
 import { titleNode } from '../lib/text'
@@ -174,7 +175,7 @@ export function FaqList({ items, schema = true }: { items: Faq[]; schema?: boole
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    mainEntity: items.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
   }
   return (
     <div className="faq">
@@ -184,7 +185,7 @@ export function FaqList({ items, schema = true }: { items: Faq[]; schema?: boole
             <span>{f.q}</span>
             <span className="faq__icon" aria-hidden="true"><Icon name="plus" size={18} /></span>
           </summary>
-          <div className="faq__a"><p>{f.a}</p></div>
+          <div className="faq__a"><p><Rich text={f.a} /></p></div>
         </details>
       ))}
       {schema && <script type="application/ld+json">{JSON.stringify(ld)}</script>}
@@ -206,7 +207,7 @@ export function CheckList({ items, cols = 1 }: { items: string[]; cols?: 1 | 2 }
   return (
     <ul className={`checks ${cols === 2 ? 'checks--2' : ''}`}>
       {items.map((t) => (
-        <li key={t}><Icon name="check" size={18} /> <span>{t}</span></li>
+        <li key={t}><Icon name="check" size={18} /> <span><Rich text={t} /></span></li>
       ))}
     </ul>
   )

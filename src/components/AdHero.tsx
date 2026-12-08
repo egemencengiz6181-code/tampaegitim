@@ -73,7 +73,7 @@ export function AdHero({ ad, crumbs, source, country }: { ad: AdLanding; crumbs:
             <p>Çözüm ortaklarımızdan bazıları</p>
             <ul className="unilogos">
               {logos.map((u) => (
-                <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" height="44" /></li>
+                <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" width={u.w} height={u.h} /></li>
               ))}
             </ul>
           </div>

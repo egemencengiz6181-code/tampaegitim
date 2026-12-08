@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { Seo, Btn, SectionHead, CheckList, FaqList } from '../components/ui'
 import { Icon } from '../components/Icon'
@@ -6,13 +6,9 @@ import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import { guides, guideBySlug, guideGroups, type Guide } from '../data/guides'
 import { documents, documentBySlug } from '../data/documents'
-import { posts, postBySlug, formatDate, postCategories, categorySlug, type Post } from '../data/blog'
+import { posts, postBySlug, formatDate, postCategories, categorySlug, type Faq, type Post } from '../data/blog'
 import { parseMarkdown, plainText, wordCount } from '../lib/markdown'
 import { Markdown } from '../components/Markdown'
-
-// Yazı metinleri yalnızca bu (lazy) sayfa paketinde yüklenir.
-const bodies = import.meta.glob<string>('../../content/blog/*.md', { eager: true, query: '?raw', import: 'default' })
-const bodyOf = (slug: string) => bodies[`../../content/blog/${slug}.md`] ?? ''
 import { plain, Rich } from '../components/Rich'
 import { ORG_ID, abs, personLd, authorPath } from '../seo/schema'
 import { publishedAuthor } from '../data/authors'
@@ -318,11 +314,30 @@ function PostFeature({ p }: { p: Post }) {
   )
 }
 
-export function BlogPost() {
-  const { slug = '' } = useParams()
+/**
+ * Yazının girişinde gösterilen iki site sayfası: programın ülke sayfası ve konuya uygun fiyat/ülke sayfası.
+ * Panelden eklenen yeni yazılar da program ve ülke seçimine göre bu bağlantıları otomatik alır.
+ */
+function keyPages(p: Post): { to: string; label: string }[] {
+  const k = p.programs?.[0]
+  const c = p.countries?.map((s) => countryBySlug[s]).find((x) => x && (!k || x.programs.includes(k)))
+  const pr = k && programByKey[k]
+  const price = c && k === 'lisans' ? priceList.find((x) => x.slug === `${c.slug}-universite-fiyatlari`) : undefined
+  const out = [
+    pr && c && { to: `/${pr.slug}/${c.slug}`, label: pr.countryTitle(c) },
+    price && { to: pricePath(price), label: `${c!.name} üniversite fiyatları` },
+    k === 'dil' && c?.slug === 'ingiltere' && { to: '/ingiltere-dil-okullari-fiyat-listesi', label: 'İngiltere dil okulları fiyat listesi' },
+    c && { to: `/ulkeler/${c.slug}`, label: `${c.name} eğitim rehberi` },
+    pr && { to: `/${pr.slug}`, label: pr.name },
+    { to: '/yurtdisi-egitim', label: 'Yurt dışı eğitim programları' },
+    { to: '/hizmetler', label: 'Danışmanlık hizmetlerimiz' },
+  ]
+  return out.filter((x) => !!x).slice(0, 2)
+}
+
+export function BlogPost({ slug, body, faqs }: { slug: string; body: string; faqs: Faq[] }) {
   const p = postBySlug[slug]
-  if (!p) return <NotFound />
-  const blocks = parseMarkdown(bodyOf(slug))
+  const blocks = parseMarkdown(body)
   const toc = blocks.flatMap((b) => (b.type === 'h2' ? [b] : []))
   const words = wordCount(plainText(blocks))
   const related = posts
@@ -362,6 +377,7 @@ export function BlogPost() {
       <div className="container detail">
         <article className="detail__main article">
           <p className="lead-strong">{p.excerpt}</p>
+          <p className="keypages">İlgili sayfalar: {keyPages(p).map((x, i) => <Fragment key={x.to}>{i > 0 && ' · '}<Link to={x.to}>{x.label}</Link></Fragment>)}</p>
           {toc.length > 2 && (
             <nav className="toc" aria-label="İçindekiler">
               <p className="toc__h">İçindekiler</p>
@@ -371,10 +387,10 @@ export function BlogPost() {
           <div className="article__body">
             <Markdown blocks={blocks} />
           </div>
-          {p.faqs.length > 0 && (
+          {faqs.length > 0 && (
             <section className="article__faq" aria-labelledby="sss">
               <h2 id="sss">Sık Sorulan Sorular</h2>
-              <FaqList items={p.faqs} />
+              <FaqList items={faqs} />
             </section>
           )}
           {relPrograms.length > 0 && (

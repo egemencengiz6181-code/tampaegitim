@@ -156,7 +156,7 @@ export const localPages: LocalPage[] = [
     faqs: [
       {
         q: 'İzmir’de yurt dışı eğitim danışmanlığı ücretli mi?',
-        a: 'Tampa’da danışmanlık hizmetimiz ücretsizdir. Öğrenci yalnızca okulun eğitim ve konaklama ücretlerini, sınav ve vize gibi resmi kurumların ücretlerini öder. Ön görüşme için Karşıyaka ofisimize gelebilir ya da online randevu alabilirsiniz.',
+        a: 'Tampa’da danışmanlık hizmetimiz ücretsizdir. Öğrenci yalnızca okulun eğitim ve konaklama ücretlerini, sınav ve vize gibi resmi kurumların ücretlerini öder. Ön görüşme için Karşıyaka ofisimize gelebilir ya da online randevu alabilirsiniz. Görüşmeye hazırlanmak için: [yurt dışı eğitim danışmanlığı nasıl seçilir?](/blog/yurtdisi-egitim-danismanligi-nasil-secilir)',
       },
       {
         q: 'İngiltere vizesi için İzmir’de nereye başvurulur?',

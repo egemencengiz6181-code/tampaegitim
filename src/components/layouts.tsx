@@ -9,6 +9,7 @@ import { site } from '../data/site'
 import { organizationLd, websiteLd, officesLd } from '../seo/schema'
 import { titleCase, titleNode } from '../lib/text'
 import { heroFor } from '../data/heroImages'
+import { heroImg } from '../lib/img'
 
 export function SiteLayout() {
   return (
@@ -78,7 +79,7 @@ export function PageHero({ title, lead, crumbs, image: imageProp, kicker, childr
     <section className={`phero phero--${tone}${className ? ` ${className}` : ''}`}>
       {image && tone === 'photo' && (
         <div className="phero__bg" aria-hidden="true">
-          <img src={image} alt="" fetchPriority="high" decoding="async" />
+          <img {...heroImg(image)} alt="" fetchPriority="high" decoding="async" width="1400" height="933" />
         </div>
       )}
       <div className="container phero__in">

@@ -88,7 +88,7 @@ Programı bitiren lisans ve yüksek lisans mezunları Student vizesi bitmeden İ
 - 18 yaş altı başvuranlarda ebeveyn onayı
 - Tercümeli belgeler: [apostil ve yeminli tercüme](/bilgi-bankasi/apostil-ve-yeminli-tercume)
 
-Biyometri randevusu İzmir’deki vize başvuru merkezinden alınabilir. Olası bir ret durumu için: [vize reddi sonrası](/bilgi-bankasi/vize-reddi-sonrasi).
+Biyometri randevusu İzmir’deki vize başvuru merkezinden alınabilir. Olası bir ret durumu için: [İngiltere vize reddi](/blog/ingiltere-vize-reddi).
 
 ## Vize dosyanızı birlikte hazırlayalım
 

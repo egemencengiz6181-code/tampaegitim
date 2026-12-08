@@ -124,7 +124,7 @@ export function LogoMarquee() {
       <ul className="marquee__track">
         {list.map((u, i) => (
           <li key={i} aria-hidden={i >= universities.length ? true : undefined}>
-            <img src={`/img/logos/${u.file}`} alt={i < universities.length ? u.name : ''} loading="lazy" decoding="async" height="56" />
+            <img src={`/img/logos/${u.file}`} alt={i < universities.length ? u.name : ''} loading="lazy" decoding="async" width={u.w} height={u.h} />
           </li>
         ))}
       </ul>
@@ -169,7 +169,7 @@ export function StudentWall({ dark, limit }: { dark?: boolean; limit?: number })
       {items.map((p) => (
         <li key={p.image}>
           <figure className="stwall__item">
-            <img src={p.image} alt={p.alt} loading="lazy" width="480" height="600" />
+            <img {...cardImg(p.image, '(max-width: 600px) 46vw, 300px')} alt={p.alt} loading="lazy" width="480" height="600" />
             <figcaption>
               <RouteCode to={p.code} light />
               <strong>{p.note}</strong>

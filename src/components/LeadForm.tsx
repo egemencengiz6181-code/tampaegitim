@@ -150,9 +150,9 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
       {note && <p className="lead__note">{note}</p>}
       {/* Honeypot (bot tuzağı): ekran dışı, odaklanamaz, ekran okuyucu ve otomatik doldurma görmez.
           Doluysa sunucu başarı döner ama kaydetmez (api/lead.js). */}
-      <div className="lead__hp" aria-hidden="true" inert>
+      <div className="lead__hp" inert>
         <label htmlFor={f('website')}>Web siteniz</label>
-        <input id={f('website')} name="website" type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+        <input id={f('website')} name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       {ads && <input type="hidden" name="program" value={defaultProgram} />}
       {ads && <input type="hidden" name="country" value={defaultCountry} />}

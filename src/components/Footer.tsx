@@ -47,6 +47,10 @@ export function Footer() {
               <li><Link to="/yurtdisi-dil-okullari/malta">Malta dil okulları</Link></li>
               <li><Link to="/yurtdisi-yuksek-lisans/almanya">Almanya’da yüksek lisans</Link></li>
               <li><Link to="/work-and-study/irlanda">Work and Study İrlanda</Link></li>
+              <li><Link to="/fiyatlar">Üniversite fiyatları</Link></li>
+              <li><Link to="/almanyadaki-ozel-universiteler">Almanya’daki özel üniversiteler</Link></li>
+              <li><Link to="/cekya-universiteleri">Çekya üniversiteleri</Link></li>
+              <li><Link to="/valensiya-politeknik-universitesi">Valensiya Politeknik Üniversitesi</Link></li>
             </ul>
           </div>
           <div>
@@ -119,7 +123,7 @@ export function MobileBar() {
 
 export function WhatsAppFloat() {
   return (
-    <a href={site.whatsapp} className="wa-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile yazın">
+    <a href={site.whatsapp} className="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Bize yazın: WhatsApp">
       <Icon name="chat" size={26} />
       <span>Bize yazın</span>
     </a>

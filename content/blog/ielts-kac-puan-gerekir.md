@@ -66,7 +66,7 @@ Hazırlık süresini tahmin etmek için: [İngilizce öğrenme süresi kaç ay?]
 
 - **Pre-sessional İngilizce:** Üniversitelerin lisans veya yüksek lisans başlamadan önce sunduğu, birkaç haftalık ve ücretli akademik İngilizce kurslarıdır. Başarıyla bitirene çoğunlukla IELTS’e yeniden girmeden geçiş verilir.
 - **Foundation veya pre-master:** Dil desteği programın içindedir: [İngiltere’de foundation programı](/blog/ingilterede-foundation-programi), [pre-master programları](/bilgi-bankasi/pre-master-programlari).
-- **Yurt dışında IELTS hazırlık:** İngiltere’de sınav hazırlık modüllü bir [dil okulu programı](/yurtdisi-dil-okullari/ingiltere), dil seviyesini ortamın içinde hızla yükseltir.
+- **Yurt dışında IELTS hazırlık:** İngiltere’de sınav hazırlık modüllü bir [dil okulu programı](/yurtdisi-dil-okullari/ingiltere), dil seviyesini ortamın içinde hızla yükseltir. Süre ve takvim: [İngiltere’de IELTS kursu](/blog/ingilterede-ielts-kursu).
 
 ## Hedef skorunuzu birlikte belirleyelim
 

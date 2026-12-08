@@ -9,7 +9,7 @@ import { AdHero } from '../components/AdHero'
 import { adLandings } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
 import { programs, programByKey, countriesFor, type Program } from '../data/programs'
-import { countries, countryBySlug, type Country, type ProgramKey } from '../data/countries'
+import { countries, countryBySlug, featuredCountries, type Country, type ProgramKey } from '../data/countries'
 import { languageFromPrices, languageFromByCountry, languageFromLabel } from '../data/packages'
 import { cities, type City } from '../data/cities'
 import { ukProgramBlocks, ukUpdated, type InfoCard, type ProgramBlocks } from '../data/uk'
@@ -23,7 +23,7 @@ import { languageCitiesFor, languageCityPath } from '../data/languageCities/list
 import { universitiesFor, universityPath } from '../data/universities/list'
 import { priceList, pricePath } from '../data/prices/list'
 import NotFound from './NotFound'
-import { cardImg } from '../lib/img'
+import { cardImg, thumbImg } from '../lib/img'
 import { titleCase } from '../lib/text'
 
 /** Program × ülke sayfalarında öne çıkan ek bağlantılar (online programlar, fiyat listesi, konaklama). */
@@ -144,9 +144,13 @@ export function ProgramsOverview() {
 }
 
 /* ---------- Program hub ---------- */
+/** Fotoğraflı kart sayısı; kalan ülkeler aynı bölümde kısa bağlantı olarak listelenir (sayfa ağırlığı). */
+const HUB_CARDS = 8
+const featuredRank = (slug: string) => (featuredCountries.indexOf(slug) + 1 || 99)
+
 export function ProgramHub({ programKey }: { programKey: ProgramKey }) {
   const p = programByKey[programKey]
-  const list = countriesFor(p.key)
+  const list = [...countriesFor(p.key)].sort((a, b) => featuredRank(a.slug) - featuredRank(b.slug))
   const showPackages = p.key === 'dil'
   return (
     <>
@@ -180,10 +184,20 @@ export function ProgramHub({ programKey }: { programKey: ProgramKey }) {
         <div className="container">
           <SectionHead id="c-h" title={`Ülkeye göre ${p.short.toLowerCase()} seçenekleri`} intro="Ülke kartına tıklayarak şehirleri, vize koşullarını, yaşam maliyetini ve sık sorulan soruları inceleyin." />
           <div className="passgrid">
-            {list.map((c, i) => (
-              <BoardingPass key={c.slug} country={c} to={`/${p.slug}/${c.slug}`} title={p.countryTitle(c)} programs={false} priority={i < 3} />
+            {list.slice(0, HUB_CARDS).map((c) => (
+              <BoardingPass key={c.slug} country={c} to={`/${p.slug}/${c.slug}`} title={p.countryTitle(c)} programs={false} />
             ))}
           </div>
+          {list.length > HUB_CARDS && (
+            <>
+              <h3 className="h3 passgrid__more">Diğer Ülkeler</h3>
+              <div className="minipkgs">
+                {list.slice(HUB_CARDS).map((c) => (
+                  <Link key={c.slug} to={`/${p.slug}/${c.slug}`} className="minipkg"><span className="code">{c.code}</span><strong>{p.countryTitle(c)}</strong><span>{c.language.split(',')[0]} · {c.flightHours}</span></Link>
+                ))}
+              </div>
+            </>
+          )}
         </div>
       </section>
 
@@ -205,6 +219,7 @@ export function ProgramHub({ programKey }: { programKey: ProgramKey }) {
           <div className="container">
             <SectionHead title={`${p.name} blog yazıları`} action={{ label: 'Tüm yazılar', to: '/blog' }} />
             <PostList items={postsForProgram(p.key).slice(0, 6)} grid />
+            <MorePosts items={postsForProgram(p.key).slice(6).filter((x) => !x.countries)} />
           </div>
         </section>
       )}
@@ -345,7 +360,8 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
   const d = deep[`${p.key}:${c.slug}`]
   const faqs = dedupeFaqs([...(d?.faqs ?? []), ...countryFaqs(p, c)])
   const blocks = programBlocks(programKey, c)
-  const relPosts = postsForCountry(c.slug).filter((x) => x.programs?.includes(p.key)).concat(postsForProgram(p.key).filter((x) => !x.countries?.includes(c.slug))).slice(0, 3)
+  const ownPosts = postsForCountry(c.slug).filter((x) => x.programs?.includes(p.key))
+  const relPosts = ownPosts.concat(postsForProgram(p.key).filter((x) => !x.countries?.includes(c.slug))).slice(0, 3)
   const siblings = countriesFor(p.key).filter((x) => x.slug !== c.slug)
   const otherPrograms = c.programs.filter((k) => k !== programKey).map((k) => programByKey[k])
   const path = `/${p.slug}/${c.slug}`
@@ -515,6 +531,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
             <section className="dsec">
               <h2>Blogdan: {title}</h2>
               <PostList items={relPosts} />
+              <MorePosts items={ownPosts.slice(3)} />
             </section>
           )}
 
@@ -849,12 +866,18 @@ function DeepBlock({ sec, id }: { sec: DeepSection; id?: string }) {
       {sec.logos && (
         <ul className="unilogos">
           {universities.filter((u) => sec.logos!.includes(u.name)).map((u) => (
-            <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" height="48" /></li>
+            <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" width={u.w} height={u.h} /></li>
           ))}
         </ul>
       )}
     </section>
   )
+}
+
+/** Kartlara sığmayan ilgili yazılar: her yazı en az bir program sayfasından bağlantı alır. */
+function MorePosts({ items }: { items: Post[] }) {
+  if (!items.length) return null
+  return <ul className="moreposts">{items.map((x) => <li key={x.slug}><Link to={`/blog/${x.slug}`}>{x.title}</Link></li>)}</ul>
 }
 
 function PostList({ items, grid }: { items: Post[]; grid?: boolean }) {
@@ -863,7 +886,7 @@ function PostList({ items, grid }: { items: Post[]; grid?: boolean }) {
       {items.map((x) => (
         <li key={x.slug}>
           <Link to={`/blog/${x.slug}`}>
-            <img src={x.image.replace('.jpg', '-800.jpg')} alt="" loading="lazy" width="160" height="100" />
+            <img src={thumbImg(x.image)} alt="" loading="lazy" width="160" height="100" />
             <span>
               <small>{x.category} · {formatDate(x.date)}</small>
               <strong>{x.title}</strong>

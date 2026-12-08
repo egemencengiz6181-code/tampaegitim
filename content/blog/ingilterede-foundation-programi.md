@@ -12,7 +12,7 @@ Programı belirlenen notla bitiren öğrenci, aynı üniversitede veya anlaşmal
 - **[University of Liverpool](/universiteler/ingiltere/university-of-liverpool):** Onaylı okullardan yaklaşık %75 ortalama ile doğrudan kabul mümkün; bu şartı karşılamayanların University of Liverpool International College’da veya eşdeğer bir foundation programını tamamlaması gerekiyor.
 - **[Queen Mary University of London](/universiteler/ingiltere/queen-mary-university-of-london):** Türk diplomasını genellikle iki AP sınavıyla birlikte değerlendiriyor; bazı bölümlerde onaylı okul listesi ve yüksek ortalama arıyor.
 
-Kısacası, Türk lise diplomasıyla doğrudan lisans kabulü mümkün ama sınırlıdır: çoğunlukla onaylı okul, yüksek ortalama ve bazen AP ya da A-Level gibi ek sınav gerekir. IB Diploma veya A-Level sahipleri ise genellikle foundation’a ihtiyaç duymadan UCAS ile başvurur: [IB, A-Level ve AP](/bilgi-bankasi/ib-a-level-ap).
+Kısacası, Türk lise diplomasıyla doğrudan lisans kabulü mümkün ama sınırlıdır: çoğunlukla onaylı okul, yüksek ortalama ve bazen AP ya da A-Level gibi ek sınav gerekir. IB Diploma veya A-Level sahipleri ise genellikle foundation’a ihtiyaç duymadan UCAS ile başvurur: [IB, A-Level ve AP](/bilgi-bankasi/ib-a-level-ap), [İngiltere’de A-Level okumak](/blog/ingilterede-a-level-okumak).
 
 ## Foundation türleri: üniversite içi, pathway ve integrated
 

@@ -7,6 +7,7 @@ import { posts } from '../data/blog'
 import { ukRepresentationPath } from '../data/uk'
 import { adLandingPaths } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
+import { thumbImg } from '../lib/img'
 
 type MenuKey = 'programs' | 'countries' | 'packages' | 'services' | 'resources' | 'corporate'
 
@@ -22,6 +23,10 @@ const topItems: { key: MenuKey; label: string; to: string }[] = [
 export function Header() {
   const [open, setOpen] = useState<MenuKey | null>(null)
   const [drawer, setDrawer] = useState(false)
+  // Mobil menü ilk açılışta DOM'a eklenir; kapalıyken sayfada gizli odaklanabilir öğe ve fazladan düğüm kalmaz
+  const [drawerReady, setDrawerReady] = useState(false)
+  // Menü görselleri yalnızca menüyle ilk etkileşimde yüklenir
+  const [menuUsed, setMenuUsed] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [activeProgram, setActiveProgram] = useState(0)
   const loc = useLocation()
@@ -96,7 +101,7 @@ export function Header() {
             <img src="/img/brand/logo-wordmark.png" alt="Tampa Yurtdışı Eğitim" width="98" height="52" />
           </Link>
 
-          <nav className="mainnav" ref={navRef} aria-label="Ana menü" onMouseLeave={leave}>
+          <nav className="mainnav" ref={navRef} aria-label="Ana menü" onMouseEnter={() => setMenuUsed(true)} onFocus={() => setMenuUsed(true)} onMouseLeave={leave}>
             <ul className="mainnav__list">
               {topItems.map((it) => (
                 <li key={it.key} onMouseEnter={() => enter(it.key)}>
@@ -164,7 +169,7 @@ export function Header() {
                   )}
                 </div>
                 <Link to="/her-sey-dahil-paketler" className="mega__promo">
-                  <img src="/img/misc/london-package-800.jpg" alt="" loading="lazy" width="320" height="220" />
+                  {menuUsed && <img src="/img/misc/london-package-800.jpg" alt="" width="320" height="220" />}
                   <span className="mega__promo-tx">
                     <strong>Her Şey Dahil Paketler</strong>
                     <span>Tek fiyat yurtdışı deneyimi: Londra, Dubai, Malta</span>
@@ -241,7 +246,7 @@ export function Header() {
                     {posts.slice(0, 3).map((p) => (
                       <li key={p.slug}>
                         <Link to={`/blog/${p.slug}`}>
-                          <img src={p.image.replace('.jpg', '-800.jpg')} alt="" loading="lazy" width="96" height="64" />
+                          {menuUsed && <img src={thumbImg(p.image)} alt="" width="96" height="64" />}
                           <span>{p.title}</span>
                         </Link>
                       </li>
@@ -267,26 +272,36 @@ export function Header() {
               <span><small>Bizi arayın</small>{site.phone}</span>
             </a>
             <HeaderCta />
-            <button type="button" className="burger" aria-label="Menüyü aç" aria-expanded={drawer} onClick={() => setDrawer(true)}>
+            <button type="button" className="burger" aria-label="Menüyü aç" aria-expanded={drawer} onClick={() => { setDrawerReady(true); setDrawer(true) }}>
               <Icon name="menu" size={24} />
             </button>
           </div>
         </div>
       </header>
 
-      <MobileDrawer open={drawer} onClose={() => setDrawer(false)} />
+      {drawerReady && <MobileDrawer open={drawer} onClose={() => setDrawer(false)} />}
     </>
   )
 }
 
-function MobileDrawer({ open, onClose }: { open: boolean; onClose: () => void }) {
+function MobileDrawer({ open: wanted, onClose }: { open: boolean; onClose: () => void }) {
+  // İlk açılışta kayma geçişi çalışsın diye panel önce kapalı boyanır, sonraki karede açılır
+  const [open, setOpen] = useState(false)
+  const closeRef = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    const id = window.setTimeout(() => setOpen(wanted), 20)
+    return () => window.clearTimeout(id)
+  }, [wanted])
+  useEffect(() => {
+    if (open) closeRef.current?.focus({ preventScroll: true })
+  }, [open])
   return (
     <div className={`drawer ${open ? 'is-open' : ''}`} aria-hidden={!open} inert={!open}>
       <div className="drawer__backdrop" onClick={onClose} />
       <div className="drawer__panel" role="dialog" aria-modal="true" aria-label="Menü">
         <div className="drawer__head">
           <img src="/img/brand/logo-wordmark.png" alt="Tampa Yurtdışı Eğitim" width="91" height="48" />
-          <button type="button" onClick={onClose} aria-label="Menüyü kapat" className="drawer__close"><Icon name="close" size={24} /></button>
+          <button ref={closeRef} type="button" onClick={onClose} aria-label="Menüyü kapat" className="drawer__close"><Icon name="close" size={24} /></button>
         </div>
         <nav className="drawer__nav" aria-label="Mobil menü">
           <details>

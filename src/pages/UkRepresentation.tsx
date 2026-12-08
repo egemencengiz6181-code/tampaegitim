@@ -80,7 +80,7 @@ export function UkRepresentationPage() {
           <SectionHead title="Çözüm Ortaklarımızdan Bazıları" intro="Birlikte çalıştığımız İngiltere üniversitelerinden bazıları." />
           <ul className="unilogos">
             {universities.filter((u) => partners.includes(u.name)).map((u) => (
-              <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" height="48" /></li>
+              <li key={u.name}><img src={`/img/logos/${u.file}`} alt={u.name} loading="lazy" decoding="async" width={u.w} height={u.h} /></li>
             ))}
           </ul>
           <p className="note"><Icon name="bolt" size={16} /> Bölüm ve şehir seçeneklerini <Link to="/universiteler/ingiltere">İngiltere üniversiteleri</Link>, ücretleri <Link to="/fiyatlar/ingiltere-universite-fiyatlari">İngiltere üniversite fiyatları</Link> sayfalarımızda inceleyebilirsiniz.</p>

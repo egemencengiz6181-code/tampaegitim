@@ -5,7 +5,7 @@ import { Icon } from '../components/Icon'
 import { DepartureBoard, BoardingPass, RouteSteps, LogoMarquee, ReviewRail, ReadMore, StudentWall } from '../components/signature'
 import { LeadForm } from '../components/LeadForm'
 import { programs, countriesFor } from '../data/programs'
-import { countryBySlug } from '../data/countries'
+import { countryBySlug, featuredCountries } from '../data/countries'
 import { packages, formatPrice } from '../data/packages'
 import { site, stats, values, offices } from '../data/site'
 import { services } from '../data/services'
@@ -13,8 +13,6 @@ import { posts, formatDate } from '../data/blog'
 import { generalFaqs } from '../data/landings'
 import { cardImg } from '../lib/img'
 import { ukRepresentationPath } from '../data/uk'
-
-const featured = ['ingiltere', 'almanya', 'malta', 'amerika', 'irlanda', 'kanada', 'polonya', 'italya', 'dubai', 'ispanya']
 
 const journey = [
   { title: 'Tanışalım', text: 'Ücretsiz ön görüşmede hedefini, bütçeni ve takvimini konuşuruz. Online ya da ofisimizde.' },
@@ -122,7 +120,7 @@ export default function Home() {
         </div>
         <div className="hscroll">
           <div className="hscroll__track container">
-            {featured.map((s, i) => (
+            {featuredCountries.map((s, i) => (
               <BoardingPass key={s} country={countryBySlug[s]} to={`/ulkeler/${s}`} priority={i < 2} />
             ))}
           </div>
@@ -347,7 +345,7 @@ function ProgramFinder() {
           <p className="finder__ch">{list.length} ülkede</p>
           <ul className="chips">
             {list.map((c) => (
-              <li key={c.slug}><Link to={`/${p.slug}/${c.slug}`}>{c.name}</Link></li>
+              <li key={c.slug}><Link to={`/${p.slug}/${c.slug}`} aria-label={p.countryTitle(c)}>{c.name}</Link></li>
             ))}
           </ul>
           <Btn to={`/${p.slug}`} variant="teal" icon="arrow">{p.name} sayfasına git</Btn>

@@ -586,7 +586,7 @@ export const guides: Guide[] = [
     sections: [
       { h: 'Ret yazısını inceleyin', p: ['Konsolosluklar ret kararında genellikle gerekçe belirtir. Finansal yetersizlik, eğitim planının tutarsızlığı veya eksik belge en sık karşılaşılan nedenlerdir.'] },
       { h: 'Yeni başvuru', list: ['Ret gerekçesini doğrudan karşılayan ek belgeler hazırlayın', 'Eğitim planınızı ve motivasyonunuzu daha net açıklayın', 'Finansal belgelerin kaynağını ve sürekliliğini gösterin', 'Gerekirse itiraz (appeal) seçeneğini değerlendirin'] },
-      { h: 'Bizim rolümüz', p: ['Vize kararı konsolosluğun takdirindedir. Biz ret gerekçesini analiz eder, yeni başvurunuzu bu gerekçeleri karşılayacak şekilde yeniden yapılandırırız.'] },
+      { h: 'Bizim rolümüz', p: ['Vize kararı konsolosluğun takdirindedir. Biz ret gerekçesini analiz eder, yeni başvurunuzu bu gerekçeleri karşılayacak şekilde yeniden yapılandırırız.', 'İngiltere’ye özel ret maddeleri ve itiraz süreleri: [İngiltere vize reddi](/blog/ingiltere-vize-reddi).'] },
     ],
   },
   {

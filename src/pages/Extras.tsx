@@ -3,6 +3,7 @@ import { ORG_ID } from '../seo/schema'
 import { Link, useParams } from 'react-router-dom'
 import { Seo, Btn, SectionHead, FaqList, CheckList, RouteCode } from '../components/ui'
 import { Icon } from '../components/Icon'
+import { cardImg } from '../lib/img'
 import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import NotFound from './NotFound'
@@ -54,7 +55,7 @@ export function OnlineHub() {
         <div className="container onlinecards">
           {onlinePrograms.map((p) => (
             <Link key={p.slug} to={`/online-egitim/${p.slug}`} className="onlinecard">
-              <div className="onlinecard__img"><img src={p.image.replace('.jpg', '-800.jpg')} alt="" loading="lazy" width="640" height="420" /></div>
+              <div className="onlinecard__img"><img {...cardImg(p.image)} alt="" loading="lazy" width="640" height="420" /></div>
               <div className="onlinecard__body">
                 <RouteCode to={p.code} />
                 <h2>{p.name}</h2>
@@ -232,7 +233,7 @@ export function AccommodationPage() {
             {list.map((r) => (
               <Link key={r.slug} to={`/ogrenci-konaklama/${r.slug}`} className="rescard">
                 <div className="rescard__img">
-                  {r.images[0] && <img src={r.images[0]} alt={`${r.name} öğrenci yurdu`} loading="lazy" width="480" height="320" />}
+                  {r.images[0] && <img {...cardImg(r.images[0], '(max-width: 600px) 92vw, 380px')} alt={`${r.name} öğrenci yurdu`} loading="lazy" width="480" height="320" />}
                   <span className="rescard__city">{cityNames[r.city]}</span>
                 </div>
                 <div className="rescard__body">
@@ -329,7 +330,7 @@ export function ResidencePage() {
           {r.images.length > 1 && (
             <section className="dsec">
               <div className="resgallery">
-                {r.images.map((src, i) => <img key={src} src={src} alt={`${r.name} fotoğraf ${i + 1}`} loading="lazy" width="480" height="320" />)}
+                {r.images.map((src, i) => <img key={src} {...cardImg(src, '(max-width: 600px) 46vw, 380px')} alt={`${r.name} fotoğraf ${i + 1}`} loading="lazy" width="480" height="320" />)}
               </div>
             </section>
           )}
@@ -429,7 +430,7 @@ export function SchoolPricesHub() {
             const from = fromPrice(c)
             return (
               <Link key={c.slug} to={`/ingiltere-dil-okullari-fiyat-listesi/${c.slug}`} className="citycard">
-                <img src={c.image.includes('/konaklama/') ? c.image : c.image.replace(/\.jpg$/, '-800.jpg')} alt="" loading="lazy" width="480" height="320" />
+                <img {...cardImg(c.image)} alt="" loading="lazy" width="480" height="320" />
                 <span className="citycard__tx">
                   <span className="citycard__code">{c.code}</span>
                   <strong>{c.name}</strong>

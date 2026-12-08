@@ -35,21 +35,21 @@ export const reviews: Review[] = [
 ]
 
 export const universities = [
-  { name: 'Queen Mary University of London', file: 'QMUL-logo-scaled-1-2048x546-1.jpg' },
-  { name: 'Manchester Metropolitan University', file: 'Manchester-Met_stacked_black.jpg' },
-  { name: 'University of Liverpool', file: 'LiverpoolPNG-copy.png' },
-  { name: 'Jagiellonian University', file: 'jagiellonian_logo_website.png' },
-  { name: 'Warsaw University of Technology', file: 'Warsaw_University_of_Technology.png' },
-  { name: 'Silesian University of Technology', file: 'politechnika_sl_logo_poziom_en_rgb-2048x596-1.png' },
-  { name: 'University of Wrocław', file: 'logo_uwr.jpg' },
-  { name: 'Wroclaw Medical University', file: 'logo_umw_uklad_symetryczny_wersja_ang_dwuwierszowa_wersja_cmyk.jpg' },
-  { name: 'Polish-Japanese Academy of Information Technology', file: 'polish-japanese-academy-of-information-technology.jpg' },
-  { name: 'University of Fine Arts in Poznań', file: 'University_of_Fine_Arts_in_Poznan.png' },
-  { name: 'EC English Language Centres', file: 'ec.png' },
-  { name: 'Kozminski University', file: 'KU.jpg' },
-  { name: 'Collegium Civitas', file: 'logo_pion_magia_studiowania_en.png' },
-  { name: 'Poznan University of Technology', file: 'images-1.png' },
-  { name: 'Think Poland', file: 'images.png' },
+  { name: 'Queen Mary University of London', file: 'QMUL-logo-scaled-1-2048x546-1.jpg', w: 400, h: 106 },
+  { name: 'Manchester Metropolitan University', file: 'Manchester-Met_stacked_black.jpg', w: 351, h: 400 },
+  { name: 'University of Liverpool', file: 'LiverpoolPNG-copy.png', w: 400, h: 102 },
+  { name: 'Jagiellonian University', file: 'jagiellonian_logo_website.png', w: 400, h: 195 },
+  { name: 'Warsaw University of Technology', file: 'Warsaw_University_of_Technology.png', w: 400, h: 400 },
+  { name: 'Silesian University of Technology', file: 'politechnika_sl_logo_poziom_en_rgb-2048x596-1.png', w: 400, h: 116 },
+  { name: 'University of Wrocław', file: 'logo_uwr.jpg', w: 400, h: 127 },
+  { name: 'Wroclaw Medical University', file: 'logo_umw_uklad_symetryczny_wersja_ang_dwuwierszowa_wersja_cmyk.jpg', w: 400, h: 210 },
+  { name: 'Polish-Japanese Academy of Information Technology', file: 'polish-japanese-academy-of-information-technology.jpg', w: 400, h: 400 },
+  { name: 'University of Fine Arts in Poznań', file: 'University_of_Fine_Arts_in_Poznan.png', w: 400, h: 400 },
+  { name: 'EC English Language Centres', file: 'ec.png', w: 400, h: 400 },
+  { name: 'Kozminski University', file: 'KU.jpg', w: 400, h: 210 },
+  { name: 'Collegium Civitas', file: 'logo_pion_magia_studiowania_en.png', w: 400, h: 202 },
+  { name: 'Poznan University of Technology', file: 'images-1.png', w: 400, h: 400 },
+  { name: 'Think Poland', file: 'images.png', w: 400, h: 400 },
 ]
 
 // "Gidenler Anlatıyor" köşesi: Tampa'nın paylaştığı gerçek öğrenci fotoğrafları. Yeni fotoğraflar public/img/students/ altına eklenip buraya yazılır.

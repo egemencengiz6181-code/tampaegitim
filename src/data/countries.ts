@@ -710,3 +710,6 @@ export const countries: Country[] = [
 ]
 
 export const countryBySlug = Object.fromEntries(countries.map((c) => [c.slug, c])) as Record<string, Country>
+
+/** En çok tercih edilen ülkeler: ana sayfa rotaları ve program sayfalarındaki kart sırası. */
+export const featuredCountries = ['ingiltere', 'almanya', 'malta', 'amerika', 'irlanda', 'kanada', 'polonya', 'italya', 'dubai', 'ispanya']

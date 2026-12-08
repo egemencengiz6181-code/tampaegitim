@@ -1,5 +1,5 @@
 import type { Block } from '../lib/markdown'
-import { Rich } from './Rich'
+import { plain, Rich } from './Rich'
 
 /**
  * Blog gövdesini render eder. Başlıklar içindekiler tablosu için id alır.
@@ -31,7 +31,7 @@ export function Markdown({ blocks, resolveSrc = (s) => s }: { blocks: Block[]; r
             )
           case 'table':
             return (
-              <div key={i} className="tablewrap">
+              <div key={i} className="tablewrap" tabIndex={0} role="region" aria-label={`Tablo: ${plain(b.head.join(', '))}`}>
                 <table className="ctable article__table">
                   <thead><tr>{b.head.map((h, j) => <th key={j} scope="col"><Rich text={h} /></th>)}</tr></thead>
                   <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><Rich text={c} /></td>)}</tr>)}</tbody>
