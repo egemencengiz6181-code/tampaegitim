@@ -96,6 +96,8 @@ Türk lise diplomasıyla doğrudan birinci sınıfa kabul alamayan öğrenciler 
 
 Ayrıntılar: [İngiltere’de foundation programı](/blog/ingilterede-foundation-programi).
 
+Türkiye’de üniversiteye devam ediyor ve ikinci sınıftan başlamak istiyorsanız kurallar farklıdır: [İngiltere’ye yatay geçiş](/blog/ingiltereye-yatay-gecis)
+
 ## Başvuruda en sık yapılan hatalar
 
 - **Ocak tarihini yılbaşı tatiline bırakmak:** Referans öğretmenine en geç kasımda ulaşın; okullar tatilde yavaşlar.

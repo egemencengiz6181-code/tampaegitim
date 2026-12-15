@@ -11,6 +11,12 @@ Her adres için:
 
 "Kota aşıldı" uyarısı çıkarsa ertesi gün devam edin. Aynı adresi tekrar göndermek sırayı hızlandırmaz.
 
+## Yeni yazılar (15 Aralık 2026): önce bunlar
+
+- [ ] https://www.tampaegitim.com.tr/blog/ingiltereye-yatay-gecis
+- [ ] https://www.tampaegitim.com.tr/blog/italyada-sinavsiz-universite
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-mimarlik-okumak
+
 ## 1. gün
 
 - [ ] https://www.tampaegitim.com.tr/blog/ingilterede-ielts-kursu

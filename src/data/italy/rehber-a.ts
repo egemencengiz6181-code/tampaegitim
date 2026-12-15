@@ -78,7 +78,7 @@ Telematik üniversiteler İtalya’da hızla büyüdü. Ancak derslerin çevrim 
 
 ## Serbest ve sınırlı kontenjanlı bölümler
 
-İtalyan üniversitelerinde bölümler kabul biçimine göre ikiye ayrılır. **Accesso libero** (serbest giriş) bölümlerde kontenjan sınırı yoktur; öğrenci çoğu zaman yalnızca bir yeterlilik testine girer. Bu testte düşük puan alırsa kaydı yapılır ama ilk yıl içinde tamamlaması gereken ek yükümlülükler (OFA) verilir.
+İtalyan üniversitelerinde bölümler kabul biçimine göre ikiye ayrılır. **Accesso libero** (serbest giriş) bölümlerde kontenjan sınırı yoktur; öğrenci çoğu zaman yalnızca bir yeterlilik testine girer. Bu testte düşük puan alırsa kaydı yapılır ama ilk yıl içinde tamamlaması gereken ek yükümlülükler (OFA) verilir. Örnek bölümler: [İtalya’da sınavsız üniversite](/blog/italyada-sinavsiz-universite).
 
 **Accesso programmato** (sınırlı kontenjan) bölümlerde ise yerler sınırlıdır ve sıralama bir giriş sınavına göre yapılır. Tıp, diş hekimliği, veterinerlik, mimarlık ve sağlık meslekleri ulusal düzeyde sınırlı kontenjanlıdır. Bunların yanında birçok üniversite mühendislik, ekonomi veya psikoloji gibi popüler bölümlerde kendi kontenjanını uygular.
 

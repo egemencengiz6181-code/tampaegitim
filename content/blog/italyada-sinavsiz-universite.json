@@ -1,0 +1,51 @@
+{
+  "slug": "italyada-sinavsiz-universite",
+  "title": "İtalya’da Sınavsız Üniversite: Serbest Girişli Bölümler ve Şartlar",
+  "metaTitle": "İtalya’da Sınavsız Üniversite: Bölümler ve Şartlar",
+  "description": "İtalya’da sınavsız üniversite mümkün mü? Serbest girişli İngilizce bölümler, YKS ve dil şartı, OFA, sınav isteyen alanlar ve 2027/28 başvuru tarihleri.",
+  "category": "Üniversite",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "image": "/img/blog/siena-palazzo-pubblico-avlusu.jpg",
+  "imageAlt": "Siena’da Palazzo Pubblico avlusundan gökyüzüne ve Torre del Mangia kulesine bakış",
+  "focusKeyword": "italya'da sınavsız üniversite",
+  "keywords": [
+    "italya'da sınavsız üniversite",
+    "italya sınavsız bölümler",
+    "accesso libero nedir",
+    "italya üniversite yks şartı",
+    "italya'da ingilizce sınavsız üniversite",
+    "ofa nedir"
+  ],
+  "countries": [
+    "italya"
+  ],
+  "programs": [
+    "lisans"
+  ],
+  "faqs": [
+    {
+      "q": "İtalya’da sınavsız üniversite okunur mu?",
+      "a": "Evet, serbest girişli (accesso libero) bölümlerde eleme sınavı yoktur. Seviye testi yapılabilir, ama düşük puan kaydı engellemez, yalnızca ek ders yükümlülüğü (OFA) getirir."
+    },
+    {
+      "q": "İtalya’da okumak için YKS’ye girmek şart mı?",
+      "a": "Türk lise diplomasıyla lisansa başvuranlardan başvuru yılında TYT ve AYT’ye girdiklerini gösteren ÖSYM belgesi istenir. 2026 belgelerinde asgari puan yer almıyor."
+    },
+    {
+      "q": "İtalya’da sınavsız tıp okunur mu?",
+      "a": "Hayır. İngilizce tıp için IMAT gerekir. İtalyanca tıpta giriş sınavı yoktur, ancak elemeli bir ilk dönem ve dönem sonunda ulusal sınavlar vardır."
+    },
+    {
+      "q": "İtalya’da sınavsız İngilizce bölüm var mı?",
+      "a": "Var, ama sayısı az. Teramo’da Biotechnology ve Business Management, Padova’da Earth and Climate Dynamics serbest girişli örneklerdir."
+    },
+    {
+      "q": "OFA nedir?",
+      "a": "OFA, giriş testinde eksik çıkan öğrenciye verilen ek eğitim yükümlülüğüdür. Öğrenci kaydolur ve genellikle birinci sınıfta telafi dersi ya da sınavla bu eksiği kapatır."
+    }
+  ],
+  "draft": false,
+  "readMin": 4,
+  "words": 855
+}

@@ -24,7 +24,7 @@ Bunun pratik bir sebebi var. UCAS’ta en fazla beş tercih yapabilirsiniz ve be
 | Tıp, diş hekimliği | Kimya ve biyoloji | UCAT sınavı ve mülakat da vardır. |
 | Psikoloji | Çoğunlukla zorunlu ders yok | Fen veya matematik dersi avantaj sağlar. |
 | Hukuk | Belirli ders şartı yok | Bazı üniversiteler LNAT sınavı ister. |
-| Mimarlık | Portfolyo | Bazı okullar matematik veya sanat dersi de ister. |
+| [Mimarlık](/blog/ingilterede-mimarlik-okumak) | Portfolyo | Bazı okullar matematik veya sanat dersi de ister. |
 
 Türk lise diplomasıyla doğrudan birinci sınıfa kabul sınırlıdır. Öğrencilerin çoğu önce bir yıllık foundation programına girer. Foundation programları da alana göre ayrılır: işletme, mühendislik, fen bilimleri, sanat ve tasarım gibi. Yani bölüm kararı aslında foundation başvurusunda verilir. Ayrıntılar için [İngiltere foundation programı](/blog/ingilterede-foundation-programi) ve tıp hedefleyenler için [İngiltere’de tıp okumak](/blog/ingilterede-tip-okumak) yazılarımıza bakabilirsiniz.
 
