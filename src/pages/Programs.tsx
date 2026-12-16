@@ -56,10 +56,30 @@ const crossLinks: Record<string, { text: string; to: string; label: string }[]> 
   ],
   'dil:italya': [{ text: 'İtalyanca belgeyle üniversiteye geçmek isteyenler için:', to: '/italyada-egitim/sinavlar/cils-celi', label: 'CILS, CELI ve İtalyanca Dil Belgeleri' }],
   'yuksek-lisans:almanya': [{ text: 'İngilizce yüksek lisans ve MBA programları için:', to: '/almanyadaki-ozel-universiteler', label: 'Almanya’daki Özel Üniversiteler' }],
+  'dil:malta': [{ text: 'Okulların eğitim ve konaklama ücretlerini karşılaştırın:', to: '/malta-dil-okullari-fiyat-listesi', label: 'Malta Dil Okulları Fiyat Listesi' }],
+  'dil:irlanda': [{ text: '25 haftalık programlar dahil okul ücretlerini karşılaştırın:', to: '/irlanda-dil-okullari-fiyat-listesi', label: 'İrlanda Dil Okulları Fiyat Listesi' }],
   'dil:ingiltere': [
     { text: 'Okulları ve fiyatları şehir şehir karşılaştırın:', to: '/ingiltere-dil-okullari-fiyat-listesi', label: 'İngiltere Dil Okulları Fiyat Listesi' },
     { text: 'Konaklamanızı da birlikte planlayalım:', to: '/ogrenci-konaklama', label: 'Londra Öğrenci Yurtları' },
   ],
+}
+
+/** "Fiyatı Neler Belirler?" kutusunun altındaki fiyat sayfası bağlantıları */
+const priceLinks: Partial<Record<ProgramKey, { to: string; label: string }[]>> = {
+  dil: [
+    { to: '/ingiltere-dil-okullari-fiyat-listesi', label: 'İngiltere dil okulları fiyatları' },
+    { to: '/malta-dil-okullari-fiyat-listesi', label: 'Malta dil okulları fiyatları' },
+    { to: '/irlanda-dil-okullari-fiyat-listesi', label: 'İrlanda dil okulları fiyatları' },
+  ],
+  yaz: [{ to: '/blog/ingiltere-yaz-okulu-fiyatlari', label: 'İngiltere yaz okulu fiyatları 2027' }],
+  lisans: [{ to: '/fiyatlar', label: 'Ülkelere göre üniversite fiyatları' }],
+  'yuksek-lisans': [{ to: '/fiyatlar', label: 'Ülkelere göre üniversite fiyatları' }],
+  'work-study': [{ to: '/irlanda-dil-okullari-fiyat-listesi', label: 'İrlanda’da 25 haftalık program fiyatları' }],
+}
+function PriceLinks({ k }: { k: ProgramKey }) {
+  const l = priceLinks[k]
+  if (!l) return <p className="muted small">Ücretler okula ve döneme göre değişir; size uygun okulların fiyatlarını ücretsiz ön görüşmede karşılaştırıyoruz.</p>
+  return <ul className="chips">{l.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}</ul>
 }
 
 /** /yurtdisi-dil-okullari karşılaştırma tablosu (vize ve çalışma özetleri countries.ts metinleriyle uyumlu). */
@@ -241,7 +261,7 @@ export function ProgramHub({ programKey }: { programKey: ProgramKey }) {
           <div className="panel panel--line">
             <h2 className="panel__h">Fiyatı Neler Belirler?</h2>
             <CheckList items={p.costFactors} />
-            <p className="muted small">Güncel okul fiyatları ve kampanyalar için ücretsiz ön görüşmede yazılı teklif hazırlıyoruz.</p>
+            <PriceLinks k={p.key} />
           </div>
         </div>
       </section>
@@ -759,7 +779,7 @@ export function CountryPage() {
                 ))}
               </ul>
             ) : (
-              <p className="muted">Bu ülke için hazırladığımız rehberler yakında burada. Genel rehberler için <Link to="/bilgi-bankasi">bilgi bankamıza</Link> göz atın.</p>
+              <p className="muted">Vize, bütçe ve okul seçimi için <Link to="/bilgi-bankasi">bilgi bankamızdaki</Link> rehberlerden yararlanabilirsiniz.</p>
             )}
             <h3 className="h3 related-h">Aynı bölgedeki diğer ülkeler</h3>
             <ul className="chips">

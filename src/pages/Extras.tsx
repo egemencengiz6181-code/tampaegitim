@@ -22,14 +22,7 @@ import {
   accommodationSyncedAt,
   type Residence,
 } from '../data/accommodation'
-import { ukPriceCities, priceCityBySlug, priceWeeks, priceListYear, fromPrice } from '../data/schoolPrices'
 import { formatPrice } from '../data/packages'
-import { languageCityList, languageCityPath } from '../data/languageCities/list'
-
-const cityGuide = (slug: string) => {
-  const ci = languageCityList.find((x) => x.country === 'ingiltere' && x.slug === `${slug}-dil-okullari`)
-  return ci ? languageCityPath(ci) : undefined
-}
 
 /* =========================================================
    Online eğitim
@@ -241,7 +234,7 @@ export function AccommodationPage() {
                   <p className="rescard__addr"><Icon name="pin" size={14} /> {r.address}</p>
                   <p>{residenceSummary(r)}</p>
                   <p className="rescard__price">
-                    {r.priceFrom ? (<><small>haftalık</small><strong>{money(r, r.priceFrom)}</strong><small>’dan</small></>) : <strong className="rescard__ask">Fiyat için sorun</strong>}
+                    {r.priceFrom ? (<><small>haftalık</small><strong>{money(r, r.priceFrom)}</strong><small>’dan</small></>) : <strong className="rescard__ask">Fiyat teklifi alın</strong>}
                   </p>
                 </div>
               </Link>
@@ -314,7 +307,7 @@ export function ResidencePage() {
           <div className="factcard">
             <p className="factcard__h">{cityNames[r.city]} öğrenci yurdu</p>
             <dl>
-              <div><dt>Haftalık</dt><dd>{r.priceFrom ? `${money(r, r.priceFrom)}’dan` : 'Fiyat için sorun'}</dd></div>
+              <div><dt>Haftalık</dt><dd>{r.priceFrom ? `${money(r, r.priceFrom)}’dan` : 'Fiyat teklifi alın'}</dd></div>
               <div><dt>Adres</dt><dd>{r.address}</dd></div>
               <div><dt>Oda tipi</dt><dd>{r.rooms.length || '—'}</dd></div>
               <div><dt>Faturalar</dt><dd>Dahil</dd></div>
@@ -392,7 +385,7 @@ export function ResidencePage() {
                 <Link key={o.slug} to={`/ogrenci-konaklama/${o.slug}`} className="minipkg">
                   <span className="code">{cityNames[o.city].slice(0, 3).toUpperCase()}</span>
                   <strong>{o.name}</strong>
-                  <span>{o.priceFrom ? `Haftalık ${money(o, o.priceFrom)}’dan` : 'Fiyat için sorun'}</span>
+                  <span>{o.priceFrom ? `Haftalık ${money(o, o.priceFrom)}’dan` : 'Fiyat teklifi alın'}</span>
                   <Icon name="arrow" size={16} />
                 </Link>
               ))}
@@ -400,149 +393,6 @@ export function ResidencePage() {
           </div>
         </section>
       )}
-    </>
-  )
-}
-
-/* =========================================================
-   Şehirlere göre İngiltere dil okulları fiyat listesi
-   ========================================================= */
-export function SchoolPricesHub() {
-  return (
-    <>
-      <Seo
-        title={`İngiltere Dil Okulları ${priceListYear} Fiyat Listesi: Şehirlere Göre`}
-        description={`İngiltere dil okulları fiyat listesi ${priceListYear}: Londra, Brighton, Oxford, Cambridge, Manchester ve Bournemouth’ta eğitim ve konaklama ücretleri, şehir şehir.`}
-        path="/ingiltere-dil-okullari-fiyat-listesi"
-      />
-      <PageHero
-        tone="mist"
-        crumbs={[{ label: 'Dil okulları', to: '/yurtdisi-dil-okullari' }, { label: 'İngiltere', to: '/yurtdisi-dil-okullari/ingiltere' }, { label: 'Fiyat listesi' }]}
-        kicker={<RouteCode to="LHR" />}
-        title={`Şehirlere Göre İngiltere Dil Okulları ${priceListYear} Fiyat Listesi`}
-        lead="İlgilendiğiniz şehri seçin; çalıştığımız dil okullarının eğitim, konaklama ve kayıt ücretlerini tek tabloda karşılaştırın. Danışmanlık hizmetimiz ücretsizdir."
-      >
-        <Btn href="#form" size="lg" icon="arrow">Kişiye özel teklif al</Btn>
-      </PageHero>
-      <section className="section">
-        <div className="container citycards">
-          {ukPriceCities.map((c) => {
-            const from = fromPrice(c)
-            return (
-              <Link key={c.slug} to={`/ingiltere-dil-okullari-fiyat-listesi/${c.slug}`} className="citycard">
-                <img {...cardImg(c.image)} alt="" loading="lazy" width="480" height="320" />
-                <span className="citycard__tx">
-                  <span className="citycard__code">{c.code}</span>
-                  <strong>{c.name}</strong>
-                  <small>{c.schools.length ? `${c.schools.length} okul${from ? ` · 4 hafta £${formatPrice(from)}’dan` : ''}` : 'Fiyat listesi isteyin'}</small>
-                </span>
-              </Link>
-            )
-          })}
-        </div>
-      </section>
-      <section className="section section--mist" id="form">
-        <div className="container twocol">
-          <div>
-            <h2 className="h2">Fiyatları Neler Belirler?</h2>
-            <CheckList items={['Haftalık ders saati (15, 20, 25 veya 30 ders)', 'Program süresi: uzun programlarda haftalık ücret düşer', 'Konaklama tipi: aile yanı veya öğrenci yurdu', 'Sezon: yaz aylarında bazı okullarda ek ücret uygulanır', 'Okulun güncel promosyonları ve erken kayıt indirimleri']} />
-            <p className="muted small">Fiyatlar okulların güncel listelerine göre yıl içinde değişebilir. Güncel ücret için bizimle iletişime geçin.</p>
-          </div>
-          <LeadForm source="fiyat-listesi" defaultProgram="Dil okulu" defaultCountry="İngiltere" title="Güncel fiyat listesini isteyin" />
-        </div>
-      </section>
-    </>
-  )
-}
-
-export function SchoolPricesCity() {
-  const { city = '' } = useParams()
-  const c = priceCityBySlug[city]
-  if (!c) return <NotFound />
-  const hasData = c.schools.length > 0
-  return (
-    <>
-      <Seo
-        title={`${c.name} Dil Okulları ${priceListYear} Fiyat Listesi`}
-        description={`${c.name} dil okulları ${priceListYear} fiyatları: haftalık ders saatine ve süreye göre eğitim ücretleri, aile yanı ve yurt konaklama fiyatları.`}
-        path={`/ingiltere-dil-okullari-fiyat-listesi/${c.slug}`}
-        noindex={!hasData}
-      />
-      <PageHero
-        image={c.image}
-        crumbs={[{ label: 'İngiltere fiyat listesi', to: '/ingiltere-dil-okullari-fiyat-listesi' }, { label: c.name }]}
-        kicker={<RouteCode to={c.code} light />}
-        title={`${c.name} Dil Okulları ${priceListYear} Fiyat Listesi`}
-        lead={c.intro}
-      >
-        <Btn href="#form" size="lg" icon="arrow">Kişiye özel teklif al</Btn>
-      </PageHero>
-      <section className="section">
-        <div className="container">
-          {hasData ? (
-            <>
-              <div className="tablewrap">
-                <table className="ptable ptable--prices">
-                  <thead>
-                    <tr>
-                      <th scope="col" rowSpan={2}>Okul</th>
-                      <th scope="col" rowSpan={2}>Haftalık ders</th>
-                      <th scope="colgroup" colSpan={priceWeeks.length}>Süre / eğitim ücreti (£)</th>
-                      <th scope="colgroup" colSpan={2}>Haftalık konaklama (£)</th>
-                      <th scope="colgroup" colSpan={2}>Diğer ücretler (£)</th>
-                    </tr>
-                    <tr>
-                      {priceWeeks.map((w) => <th key={w} scope="col">{w} hf</th>)}
-                      <th scope="col">Aile yanı</th>
-                      <th scope="col">Yurt</th>
-                      <th scope="col">Kayıt</th>
-                      <th scope="col">Kon. rez.</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {c.schools.map((s) => (
-                      <tr key={`${s.school}-${s.hours}`}>
-                        <th scope="row">{s.school}{s.promo && <span className="tag tag--coral">Promosyon</span>}{s.note && <small>{s.note}</small>}</th>
-                        <td>{s.hours}</td>
-                        {priceWeeks.map((w) => <td key={w}>{s.prices[w] ? formatPrice(s.prices[w] as number) : '—'}</td>)}
-                        <td>{s.homestay ?? '—'}</td>
-                        <td>{s.residence ?? '—'}</td>
-                        <td>{s.registration ?? '—'}</td>
-                        <td>{s.accommodationFee ?? '—'}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <ul className="notes">
-                <li>Danışmanlık hizmetlerimiz ücretsizdir.</li>
-                <li>Aile yanı konaklama fiyatları tek kişilik oda, kahvaltı ve akşam yemeği dahil seçenek içindir.</li>
-                <li>Bazı okullarda eğitim ve konaklama ücretleri sezona göre değişir; promosyonlu fiyatlar yıl içinde güncellenebilir.</li>
-              </ul>
-            </>
-          ) : (
-            <div className="panel panel--line">
-              <h2 className="panel__h">{c.name} fiyat listesi hazırlanıyor</h2>
-              <p className="muted">{c.name}’daki çalıştığımız dil okullarının {priceListYear} eğitim ve konaklama fiyatlarını formu doldurmanızın ardından size hemen iletelim.</p>
-            </div>
-          )}
-          {cityGuide(c.slug) && <p className="note"><Icon name="bolt" size={16} /> Semtler, konaklama ve yaşam maliyeti için: <Link to={cityGuide(c.slug)!}>{c.name} dil okulları rehberi</Link></p>}
-          <p className="note"><Icon name="bolt" size={16} /> Öğrenci yurdu mu arıyorsunuz? <Link to="/ogrenci-konaklama">Londra, Brighton ve Leeds’teki öğrenci yurtlarının haftalık fiyatlarına</Link> göz atın.</p>
-        </div>
-      </section>
-      <section className="section section--mist" id="form">
-        <div className="container twocol">
-          <div>
-            <h2 className="h2">Diğer Şehirler</h2>
-            <ul className="chips">
-              {ukPriceCities.filter((x) => x.slug !== c.slug).map((x) => (
-                <li key={x.slug}><Link to={`/ingiltere-dil-okullari-fiyat-listesi/${x.slug}`}>{x.name}</Link></li>
-              ))}
-            </ul>
-          </div>
-          <LeadForm source={`fiyat-listesi:${c.slug}`} defaultProgram="Dil okulu" defaultCountry="İngiltere" title={`${c.name} fiyat listesini isteyin`} />
-        </div>
-      </section>
     </>
   )
 }

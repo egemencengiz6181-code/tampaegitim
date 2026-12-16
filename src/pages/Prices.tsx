@@ -303,7 +303,7 @@ export function PricesHub() {
           <div>
             <h2 className="h2">Bütçenizi Birlikte Çıkaralım</h2>
             <CheckList items={['Bölümünüze göre gerçek eğitim ücreti', 'Seçtiğiniz şehirde konaklama ve yaşam gideri', 'Vize, sigorta, depozito ve başvuru masrafları', 'Burs ve indirim olanakları', 'Yıl yıl ödeme takvimi']} />
-            <p className="note"><Icon name="bolt" size={16} /> Dil okulu fiyatları için: <Link to="/ingiltere-dil-okullari-fiyat-listesi">İngiltere dil okulları fiyat listesi</Link></p>
+            <p className="note"><Icon name="bolt" size={16} /> Dil okulu fiyatları için: <Link to="/ingiltere-dil-okullari-fiyat-listesi">İngiltere</Link>, <Link to="/malta-dil-okullari-fiyat-listesi">Malta</Link> ve <Link to="/irlanda-dil-okullari-fiyat-listesi">İrlanda dil okulları fiyat listeleri</Link></p>
           </div>
           <LeadForm source="fiyatlar" defaultProgram="Üniversite" title="Kişiye özel bütçe isteyin" />
         </div>

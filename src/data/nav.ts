@@ -10,7 +10,9 @@ export type NavLink = { label: string; to: string; note?: string }
 /** Programın altında gösterilen ilgili sayfalar (fiyat listeleri, ülke özel sayfaları). */
 const programLinks: Partial<Record<string, NavLink[]>> = {
   dil: [
-    { label: 'İngiltere dil okulları fiyat listesi', to: '/ingiltere-dil-okullari-fiyat-listesi', note: 'Şehirlere göre' },
+    { label: 'İngiltere dil okulları fiyat listesi', to: '/ingiltere-dil-okullari-fiyat-listesi', note: '6 şehir, 23 okul' },
+    { label: 'Malta dil okulları fiyat listesi', to: '/malta-dil-okullari-fiyat-listesi', note: 'Genel ve yoğun İngilizce' },
+    { label: 'İrlanda dil okulları fiyat listesi', to: '/irlanda-dil-okullari-fiyat-listesi', note: 'Dublin, Bray ve Cork' },
   ],
   lisans: [
     { label: 'Üniversite fiyatları', to: '/fiyatlar', note: '15 ülkede eğitim ve yaşam maliyeti' },

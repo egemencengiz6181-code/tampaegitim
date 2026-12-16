@@ -11,6 +11,18 @@ Her adres için:
 
 "Kota aşıldı" uyarısı çıkarsa ertesi gün devam edin. Aynı adresi tekrar göndermek sırayı hızlandırmaz.
 
+## Fiyat listeleri (16 Aralık 2026): önce bunlar
+
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/londra
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/brighton
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/oxford
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/cambridge
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/manchester
+- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/bournemouth
+- [ ] https://www.tampaegitim.com.tr/malta-dil-okullari-fiyat-listesi
+- [ ] https://www.tampaegitim.com.tr/irlanda-dil-okullari-fiyat-listesi
+
 ## Yeni yazılar (15 Aralık 2026): önce bunlar
 
 - [ ] https://www.tampaegitim.com.tr/blog/ingiltereye-yatay-gecis

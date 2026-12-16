@@ -45,7 +45,7 @@ export const metaOverrides: Record<string, string> = {
   '/ogrenci-konaklama/kings-cross-residence': 'King’s Cross Residence, King’s Cross St Pancras’a 5 dakika (Zone 1); UCL, SOAS ve King’s College London’a yakın, faturalar dahil, haftalık £595’dan.',
   '/ogrenci-konaklama/mcmillan-residence': 'McMillan Residence, Greenwich istasyonuna 10 dakika yürüme mesafesinde; University of Greenwich ve Goldsmiths’e yakın stüdyolar haftalık £280’dan.',
   '/ogrenci-konaklama/old-street-residence': 'Old Street Residence, Old Street istasyonuna 5 dakika (Zone 1); City University, UCL ve LSE’ye yakın, sinema odalı stüdyolar haftalık £551’dan.',
-  '/ogrenci-konaklama/point-campus-dublin': 'Point Campus Dublin, şehrin teknoloji merkezine yakın modern öğrenci yurdu; faturalar dahil, hızlı internet ve 7/24 resepsiyon. Güncel fiyat için sorun.',
+  '/ogrenci-konaklama/point-campus-dublin': 'Point Campus Dublin, şehrin teknoloji merkezine yakın modern öğrenci yurdu; faturalar dahil, hızlı internet ve 7/24 resepsiyon. Ücretsiz teklif alın.',
   '/ogrenci-konaklama/shoreditch-residence': 'Shoreditch Residence, Old Street istasyonuna 5 dakika; City University, UCL ve LSE’ye yakın, spor salonu, sinema ve çalışma alanlı, haftalık £515’dan.',
   '/ogrenci-konaklama/spitalfields-residence': 'Spitalfields Residence, Liverpool Street istasyonu yakınında şehir manzaralı çatı kafeli lüks öğrenci yurdu; faturalar dahil stüdyolar haftalık £575’dan.',
   '/ogrenci-konaklama/sterling-court-wembley': 'Sterling Court (Wembley), faturaların dahil olduğu uygun fiyatlı Londra öğrenci yurdu; hızlı internet, 7/24 yerinde ekip ve haftalık £253’dan en-suite.',

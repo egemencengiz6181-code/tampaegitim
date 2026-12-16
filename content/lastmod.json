@@ -1,39 +1,39 @@
 {
  "/": {
-  "h": "e5a76b2b3c0d4717",
-  "d": "2026-12-15"
+  "h": "5e4538790912cda0",
+  "d": "2026-12-16"
  },
  "/yurtdisi-egitim": {
   "h": "16896be794554a34",
   "d": "2026-10-22"
  },
  "/yurtdisi-dil-okullari": {
-  "h": "80181b27335d872b",
-  "d": "2026-12-08"
+  "h": "948e83618b2d3378",
+  "d": "2026-12-16"
  },
  "/yurtdisi-yaz-okullari": {
-  "h": "dfdcbbccb6f76ad0",
-  "d": "2026-12-08"
+  "h": "b181eabb46a7e973",
+  "d": "2026-12-16"
  },
  "/yurtdisi-lise-egitimi": {
-  "h": "78caa8df0e37763e",
-  "d": "2026-12-08"
+  "h": "964722528129f0c3",
+  "d": "2026-12-16"
  },
  "/lisans-programlari": {
-  "h": "c74a2b0bf7465715",
-  "d": "2026-12-15"
+  "h": "0b5cdcd37b9b22d0",
+  "d": "2026-12-16"
  },
  "/yurtdisi-yuksek-lisans": {
-  "h": "59daefe6b9250d6d",
-  "d": "2026-12-08"
+  "h": "c97f0bfe4a941085",
+  "d": "2026-12-16"
  },
  "/work-and-study": {
-  "h": "938f108ab499ceaf",
-  "d": "2026-12-08"
+  "h": "cba97d9cb23c9ec9",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere": {
-  "h": "1db900c240742077",
-  "d": "2026-12-08"
+  "h": "9054e5fd5306b180",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/amerika": {
   "h": "e3fc10a623a172a8",
@@ -48,12 +48,12 @@
   "d": "2026-12-07"
  },
  "/yurtdisi-dil-okullari/irlanda": {
-  "h": "22f73529aed5bc80",
-  "d": "2026-12-07"
+  "h": "401a3b8b3e003037",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/malta": {
-  "h": "c6992df6d68b7084",
-  "d": "2026-12-07"
+  "h": "05a96f7b4ab7878a",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/almanya": {
   "h": "acc37d20150fba4d",
@@ -108,8 +108,8 @@
   "d": "2026-12-07"
  },
  "/yurtdisi-yaz-okullari/ingiltere": {
-  "h": "047d71785b289e4a",
-  "d": "2026-12-08"
+  "h": "efb57ded323662ac",
+  "d": "2026-12-16"
  },
  "/yurtdisi-yaz-okullari/amerika": {
   "h": "ebdf388aa7bc06c7",
@@ -332,28 +332,28 @@
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/londra-dil-okullari": {
-  "h": "46419cb79a6bd704",
-  "d": "2026-12-08"
+  "h": "93b3a658b03435e3",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/brighton-dil-okullari": {
-  "h": "568147f809d8312c",
-  "d": "2026-12-08"
+  "h": "31d25872fe0ab69d",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/oxford-dil-okullari": {
-  "h": "5882825bc44babfa",
-  "d": "2026-12-08"
+  "h": "25e02cfb6e1c30e8",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/cambridge-dil-okullari": {
-  "h": "a382c432db97cfdb",
-  "d": "2026-12-08"
+  "h": "f3830728d784b9b1",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/manchester-dil-okullari": {
-  "h": "ddade81f793ad988",
-  "d": "2026-12-08"
+  "h": "184b1daa52fb0ece",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/bournemouth-dil-okullari": {
-  "h": "ef587670f49aeb2f",
-  "d": "2026-12-08"
+  "h": "4f4252744dda9996",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/liverpool-dil-okullari": {
   "h": "615a88aecea5466d",
@@ -460,32 +460,32 @@
   "d": "2026-12-08"
  },
  "/yurtdisi-dil-okullari/irlanda/dublin-dil-okullari": {
-  "h": "39dff98286046a5b",
-  "d": "2026-12-08"
+  "h": "541a379d8e188b89",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/irlanda/cork-dil-okullari": {
-  "h": "304c6fa523af0a00",
-  "d": "2026-12-08"
+  "h": "6e7471aef8ff778e",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/irlanda/galway-dil-okullari": {
-  "h": "89be1d88b0cbdf0d",
-  "d": "2026-12-08"
+  "h": "6b6bcae732b47944",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/irlanda/limerick-dil-okullari": {
-  "h": "75cc9258482e8ef7",
-  "d": "2026-12-08"
+  "h": "18b73f1c2950b6db",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/malta/st-julians-dil-okullari": {
-  "h": "1b5982cea8fbe761",
-  "d": "2026-12-08"
+  "h": "c4fee07351f0cca9",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/malta/sliema-dil-okullari": {
-  "h": "89939f3259bc48ce",
-  "d": "2026-12-08"
+  "h": "7cafe74102b73066",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/malta/gozo-dil-okullari": {
-  "h": "1e0d93ee0decb784",
-  "d": "2026-12-08"
+  "h": "7d826259cec12600",
+  "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/yeni-zelanda/auckland-dil-okullari": {
   "h": "acff1e50d2fbfcd4",
@@ -624,8 +624,8 @@
   "d": "2026-12-08"
  },
  "/fiyatlar": {
-  "h": "343ab82e9dda519f",
-  "d": "2026-11-12"
+  "h": "af8dadd871962e56",
+  "d": "2026-12-16"
  },
  "/fiyatlar/macaristan-universite-fiyatlari": {
   "h": "99bdd9c5cd9e18a4",
@@ -1564,24 +1564,24 @@
   "d": "2026-12-15"
  },
  "/ulkeler/rusya": {
-  "h": "2843b0b96f316549",
-  "d": "2026-10-22"
+  "h": "6eec5ee44c8b35ed",
+  "d": "2026-12-16"
  },
  "/ulkeler/yeni-zelanda": {
   "h": "aca70e708e085c19",
   "d": "2026-10-22"
  },
  "/ulkeler/dubai": {
-  "h": "712c1c462be137ef",
-  "d": "2026-11-03"
+  "h": "1a4b75f2a02a65b4",
+  "d": "2026-12-16"
  },
  "/ulkeler/guney-amerika": {
-  "h": "9f53aec89ac28a0b",
-  "d": "2026-10-22"
+  "h": "e5d393adb8cad611",
+  "d": "2026-12-16"
  },
  "/ulkeler/arjantin": {
-  "h": "2c6854beda5016d5",
-  "d": "2026-10-22"
+  "h": "dabdb12c0dfd91b3",
+  "d": "2026-12-16"
  },
  "/ulkeler/japonya": {
   "h": "4968265889d5c651",
@@ -1608,8 +1608,8 @@
   "d": "2026-10-24"
  },
  "/ulkeler/belcika": {
-  "h": "e020c2964d275c13",
-  "d": "2026-10-22"
+  "h": "4bd539e5902428b7",
+  "d": "2026-12-16"
  },
  "/her-sey-dahil-paketler": {
   "h": "cb66755d407c7475",
@@ -1640,8 +1640,8 @@
   "d": "2026-11-16"
  },
  "/ogrenci-konaklama": {
-  "h": "88b1162fe36bd73c",
-  "d": "2026-10-22"
+  "h": "26b9ca2ce6e04a09",
+  "d": "2026-12-16"
  },
  "/ogrenci-konaklama/your-tribe-southwark": {
   "h": "fa03e0500a961d74",
@@ -1692,60 +1692,92 @@
   "d": "2026-10-14"
  },
  "/ogrenci-konaklama/hammersmith-residence": {
-  "h": "bfd1e8830548dc64",
-  "d": "2026-10-14"
+  "h": "9183e1da26d7d455",
+  "d": "2026-12-16"
  },
  "/ogrenci-konaklama/brighton-residence": {
-  "h": "7618428f3e271ea4",
-  "d": "2026-10-14"
+  "h": "540ae8ce099775ab",
+  "d": "2026-12-16"
  },
  "/ogrenci-konaklama/briggate-studios": {
   "h": "0bcd45279a58c6ad",
   "d": "2026-10-14"
  },
  "/ogrenci-konaklama/point-campus-dublin": {
-  "h": "aac5801e22598ad0",
-  "d": "2026-10-14"
+  "h": "c0b4348cbdeb9b82",
+  "d": "2026-12-16"
  },
  "/ingiltere-dil-okullari-fiyat-listesi": {
-  "h": "30b6992642fe5c31",
-  "d": "2026-10-22"
+  "h": "2f06eb2bda6405d8",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/londra": {
+  "h": "fa175debccaa7e6f",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/brighton": {
+  "h": "b48ec2b5eff2daad",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/oxford": {
+  "h": "b37f621187778055",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/cambridge": {
+  "h": "819bb76db8e61e56",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/manchester": {
+  "h": "d300d014a607f396",
+  "d": "2026-12-16"
+ },
+ "/ingiltere-dil-okullari-fiyat-listesi/bournemouth": {
+  "h": "bfec09cd2ef98f14",
+  "d": "2026-12-16"
+ },
+ "/malta-dil-okullari-fiyat-listesi": {
+  "h": "af4659290a811c46",
+  "d": "2026-12-16"
+ },
+ "/irlanda-dil-okullari-fiyat-listesi": {
+  "h": "69bbf21e3d19e59f",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler": {
-  "h": "b0ff269eb83c089d",
-  "d": "2026-11-16"
+  "h": "e8e75b6666859a81",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/ue-university-of-europe-for-applied-sciences": {
-  "h": "d6ba25fba71e6d7b",
-  "d": "2026-10-14"
+  "h": "4e104eabcf023436",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/srh-berlin-university-of-applied-sciences": {
-  "h": "e5502f900a3b6493",
-  "d": "2026-10-14"
+  "h": "4dbfb625b2539f64",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/macromedia-university-of-applied-sciences": {
-  "h": "595d2fe807e97734",
-  "d": "2026-11-16"
+  "h": "7239f18ccecd5906",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/ism-international-school-of-management": {
-  "h": "2a021b2da5112466",
-  "d": "2026-10-14"
+  "h": "67b7bcced8b891a6",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/gisma-business-school": {
-  "h": "37190ac9416d1ee5",
-  "d": "2026-10-14"
+  "h": "1d6bea53b6e9ecba",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/cbs-international-business-school": {
-  "h": "d623358bffd06a6d",
-  "d": "2026-10-14"
+  "h": "c5713c4c31328d0d",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/eu-business-school-munih": {
-  "h": "76fe0b5540a3e899",
-  "d": "2026-10-14"
+  "h": "162e1f6f04357833",
+  "d": "2026-12-16"
  },
  "/almanyadaki-ozel-universiteler/berlin-international-university-of-applied-sciences": {
-  "h": "e5a77aadcb64a40a",
-  "d": "2026-11-16"
+  "h": "29ddb3a263ffba04",
+  "d": "2026-12-16"
  },
  "/cekya-universiteleri": {
   "h": "e99e1651365e0bab",
@@ -2060,12 +2092,12 @@
   "d": "2026-11-16"
  },
  "/blog": {
-  "h": "b94c4eb5ae04c656",
+  "h": "9eaf8fe21976d1ec",
   "d": "2026-12-15"
  },
  "/blog/kategori/yaz-okulu": {
-  "h": "be997db27901ccd5",
-  "d": "2026-12-07"
+  "h": "06020294f03aa3a0",
+  "d": "2026-12-16"
  },
  "/blog/kategori/dil-okulu": {
   "h": "d92b92fff1e970ab",
@@ -2256,8 +2288,8 @@
   "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-fiyatlari": {
-  "h": "7b9dfe7259a05819",
-  "d": "2026-10-28"
+  "h": "b694dfedfd1b503f",
+  "d": "2026-12-16"
  },
  "/blog/londra-yaz-okullari": {
   "h": "564db13ee5f156e6",
@@ -2780,8 +2812,8 @@
   "d": "2026-12-06"
  },
  "/site-haritasi": {
-  "h": "4df8d34a18dab8c9",
-  "d": "2026-12-15"
+  "h": "50e0f2cdcfffad17",
+  "d": "2026-12-16"
  },
  "/kvkk": {
   "h": "0b337f4a448fcefa",

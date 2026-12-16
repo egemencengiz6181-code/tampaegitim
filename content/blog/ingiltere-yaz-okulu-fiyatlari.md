@@ -1,8 +1,19 @@
-## İngiltere yaz okulu fiyatları 2027: neden tek bir fiyat yok?
+## İngiltere yaz okulu fiyatları 2027: ortalama ne kadar?
 
-İngiltere yaz okulu fiyatları 2027 yazı için de tek bir rakamla verilemiyor. Fiyat; kampüsün türüne, şehre, konaklama tipine, süreye ve programın içeriğine göre geniş bir aralıkta değişir. İki okulun broşüründeki haftalık fiyat aynı görünse bile birinde havalimanı transferi ve tam gün geziler dahildir, diğerinde ek ücretlidir.
+Okulların yayımladığı listelere göre İngiltere'de 2 haftalık yatılı yaz okulu yaklaşık 1.750 £ ile 4.350 £ arasındadır. Fiyat; kampüsün türüne, şehre, konaklama tipine, süreye ve programın içeriğine göre geniş bir aralıkta değişir. İki okulun broşüründeki haftalık fiyat aynı görünse bile birinde havalimanı transferi ve tam gün geziler dahildir, diğerinde ek ücretlidir.
 
-Bu yüzden "İngiltere yaz okulu kaç para?" sorusunun doğru cevabı, çocuğunuzun yaşına ve beklentisine göre hazırlanmış yazılı bir tekliftir. Bu yazıda fiyatı oluşturan kalemleri ve toplam bütçeyi nasıl hesaplayacağınızı anlatıyoruz. Programların genel yapısı için [İngiltere yaz okulu ve yaz kampı](/yurtdisi-yaz-okullari/ingiltere) sayfamıza bakabilirsiniz.
+Aşağıda dört okulun fiyatlarını karşılaştırıyor, ardından fiyatı oluşturan kalemleri ve toplam bütçeyi nasıl hesaplayacağınızı anlatıyoruz. Programların genel yapısı için [İngiltere yaz okulu ve yaz kampı](/yurtdisi-yaz-okullari/ingiltere) sayfamıza bakabilirsiniz.
+
+## Okullara göre 2027 yaz okulu fiyatları
+
+| Okul | Şehir | Yaş | Fiyat | Dahil olanlar |
+|---|---|---|---|---|
+| Cavendish School of English | Bournemouth | 8–17 | Haftalık 878 £ (aile yanı), 928 £ (yurt) | 20 ders, konaklama, geziler, etkinlikler |
+| Express English College | Manchester | 12–17 | 2 hafta 2.475 £, 4 hafta 4.375 £ | 20 ders, spor veya etkinlik, tam pansiyon, transfer |
+| Bell (2026 fiyatı) | Cambridge | 11–17 | 2 hafta 2.800–3.300 £ + 95 £ kayıt | Yatılı program, belirlenen havalimanlarından transfer |
+| The London School of English | Londra | 15–18 | 2 hafta 4.330 £, 4 hafta 7.700 £ | Haftada 26,5 saat ders, konaklama, öğünler, transfer, geziler, sigorta |
+
+Tutarlar okulların kendi listelerinden alınmıştır (son kontrol: 16 Aralık 2026). Listede yer almaları Tampa'nın bu okulların temsilcisi olduğu anlamına gelmez; kayıt öncesinde güncel fiyatı ve kontenjanı okulla teyit ediyoruz.
 
 ## Program fiyatını belirleyen kalemler
 

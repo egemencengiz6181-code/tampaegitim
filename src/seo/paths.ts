@@ -9,7 +9,7 @@ import { posts, postCategories, categorySlug } from '../data/blog'
 import { landings } from '../data/landings'
 import { onlinePrograms } from '../data/online'
 import { residences } from '../data/accommodation'
-import { ukPriceCities } from '../data/schoolPrices'
+import { allPriceCities } from '../data/schoolPrices'
 import { germanUnis } from '../data/germanUnis'
 import { authors } from '../data/authors'
 import { redirects } from '../data/redirects'
@@ -48,7 +48,7 @@ function allPaths(): SitePath[] {
     p('/ogrenci-konaklama', 0.8, 'weekly'),
     ...residences.map((r) => p(`/ogrenci-konaklama/${r.slug}`, 0.6, 'weekly')),
     p('/ingiltere-dil-okullari-fiyat-listesi', 0.8),
-    ...ukPriceCities.filter((c) => c.schools.length).map((c) => p(`/ingiltere-dil-okullari-fiyat-listesi/${c.slug}`, 0.7)),
+    ...allPriceCities.map((c) => p(c.path, 0.8)),
     p('/almanyadaki-ozel-universiteler', 0.8),
     ...germanUnis.map((u) => p(`/almanyadaki-ozel-universiteler/${u.slug}`, 0.7)),
     p('/cekya-universiteleri', 0.8),
@@ -81,7 +81,6 @@ function allPaths(): SitePath[] {
     ...authors.filter((a) => !a.ready).map((a) => ({ path: `/ekibimiz/${a.slug}`, priority: 0, changefreq: 'monthly' as const, index: false })),
     // Yönetim paneli kabuğu (istemcide açılır; noindex)
     { path: '/admin', priority: 0, changefreq: 'yearly', index: false },
-    ...ukPriceCities.filter((c) => !c.schools.length).map((c) => ({ path: `/ingiltere-dil-okullari-fiyat-listesi/${c.slug}`, priority: 0, changefreq: 'monthly' as const, index: false })),
   ]
 }
 

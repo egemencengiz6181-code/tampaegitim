@@ -12,7 +12,7 @@ import { cardImg } from '../lib/img'
 const BASE = '/almanyadaki-ozel-universiteler'
 
 const feeLabel = (u: GermanUni) =>
-  u.fromFee.bachelor ? `Lisans yıllık ${u.fromFee.bachelor}’dan` : u.fromFee.master ? `Yüksek lisans yıllık ${u.fromFee.master}’dan` : 'Ücret için bize ulaşın'
+  u.fromFee.bachelor ? `Lisans yıllık ${u.fromFee.bachelor}’dan` : u.fromFee.master ? `Yüksek lisans yıllık ${u.fromFee.master}’dan` : 'Ücretsiz teklif alın'
 
 /* ---------- /almanyadaki-ozel-universiteler ---------- */
 export function GermanUnisHub() {
@@ -105,8 +105,8 @@ export function GermanUnisHub() {
                   <tr key={u.slug}>
                     <th scope="row"><Link to={`${BASE}/${u.slug}`}>{u.name}</Link></th>
                     <td>{u.campuses.join(', ')}</td>
-                    <td>{u.fromFee.bachelor ? `${u.fromFee.bachelor}’dan` : 'Bize sorun'}</td>
-                    <td>{u.fromFee.master ? `${u.fromFee.master}’dan` : 'Bize sorun'}</td>
+                    <td>{u.fromFee.bachelor ? `${u.fromFee.bachelor}’dan` : '—'}</td>
+                    <td>{u.fromFee.master ? `${u.fromFee.master}’dan` : '—'}</td>
                     <td>{u.focus.slice(0, 3).join(', ')}</td>
                   </tr>
                 ))}

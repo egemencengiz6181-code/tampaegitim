@@ -36,6 +36,7 @@ const resMod = () => import('./pages/Resources')
 const landingMod = () => import('./pages/Landing')
 const notFoundMod = () => import('./pages/NotFound')
 const extrasMod = () => import('./pages/Extras')
+const schoolPricesMod = () => import('./pages/SchoolPrices')
 const adminMod = () => import('./pages/admin/Admin')
 const germanyMod = () => import('./pages/Germany')
 const czechMod = () => import('./pages/Czech')
@@ -148,8 +149,10 @@ export const routes: RouteObject[] = [
       { path: 'online-egitim/:slug', ...page(extrasMod, 'OnlineProgramPage') },
       { path: 'ogrenci-konaklama', ...page(extrasMod, 'AccommodationPage') },
       { path: 'ogrenci-konaklama/:slug', ...page(extrasMod, 'ResidencePage') },
-      { path: 'ingiltere-dil-okullari-fiyat-listesi', ...page(extrasMod, 'SchoolPricesHub') },
-      { path: 'ingiltere-dil-okullari-fiyat-listesi/:city', ...page(extrasMod, 'SchoolPricesCity') },
+      { path: 'ingiltere-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'SchoolPricesHub') },
+      { path: 'ingiltere-dil-okullari-fiyat-listesi/:city', ...page(schoolPricesMod, 'SchoolPricesCity') },
+      { path: 'malta-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'MaltaPrices') },
+      { path: 'irlanda-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'IrelandPrices') },
       { path: 'almanyadaki-ozel-universiteler', ...page(germanyMod, 'GermanUnisHub') },
       { path: 'almanyadaki-ozel-universiteler/:slug', ...page(germanyMod, 'GermanUniPage') },
       { path: 'cekya-universiteleri', ...page(czechMod, 'CzechUnisHub') },

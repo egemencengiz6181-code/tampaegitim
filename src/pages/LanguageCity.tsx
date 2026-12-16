@@ -7,7 +7,7 @@ import { LeadForm } from '../components/LeadForm'
 import { Rich } from '../components/Rich'
 import { countryBySlug } from '../data/countries'
 import { languageFromByCountry, languageFromLabel } from '../data/packages'
-import { ukPriceCities } from '../data/schoolPrices'
+import { allPriceCities } from '../data/schoolPrices'
 import { ukVisa, ukWork } from '../data/uk'
 import { languageCitiesFor, languageCityPath } from '../data/languageCities/list'
 import type { LanguageCity } from '../data/languageCities/types'
@@ -26,7 +26,7 @@ export function LanguageCityPage({ country, cities }: { country: string; cities:
   const title = `${ci.name} Dil Okulları`
   const image = ci.image ?? c.image
   const from = languageFromByCountry[c.slug]
-  const priceCity = c.slug === 'ingiltere' ? ukPriceCities.find((x) => x.slug === priceCitySlug(ci.slug) && x.schools.length) : undefined
+  const priceCity = allPriceCities.find((x) => x.country === c.slug && (c.slug !== 'ingiltere' || x.slug === priceCitySlug(ci.slug)))
   const siblings = languageCitiesFor(c.slug).filter((x) => x.slug !== ci.slug)
   const visa = c.slug === 'ingiltere' ? ukVisa.language : c.visa
   const work = c.slug === 'ingiltere' ? ukWork.visitor : c.work
@@ -70,7 +70,7 @@ export function LanguageCityPage({ country, cities }: { country: string; cities:
         }
       >
         <Btn href="#form" size="lg" icon="arrow">Ücretsiz bilgi al</Btn>
-        {priceCity && <Btn to={`/ingiltere-dil-okullari-fiyat-listesi/${priceCity.slug}`} variant="light" size="lg">{ci.name} fiyat listesi</Btn>}
+        {priceCity && <Btn to={priceCity.path} variant="light" size="lg">{priceCity.name} fiyat listesi</Btn>}
       </PageHero>
 
       <section className="container snippet" aria-labelledby="ozet-h">
@@ -112,7 +112,7 @@ export function LanguageCityPage({ country, cities }: { country: string; cities:
               {ci.courses.map((k) => <li key={k.title}><strong>{k.title}</strong><span><Rich text={k.text} /></span></li>)}
             </ul>
             {priceCity && (
-              <p className="note"><Icon name="bolt" size={16} /> Okulları ve ücretleri karşılaştırın: <Link to={`/ingiltere-dil-okullari-fiyat-listesi/${priceCity.slug}`}>{ci.name} dil okulları fiyat listesi</Link></p>
+              <p className="note"><Icon name="bolt" size={16} /> Okulları ve ücretleri karşılaştırın: <Link to={priceCity.path}>{priceCity.name} dil okulları fiyat listesi</Link></p>
             )}
           </section>
 

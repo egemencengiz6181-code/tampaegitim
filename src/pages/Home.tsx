@@ -86,7 +86,7 @@ export default function Home() {
               <li><Link to="/lisans-programlari/ingiltere"><strong>İngiltere’de üniversite</strong><span>UCAS ve Foundation</span></Link></li>
               <li><Link to="/yurtdisi-yuksek-lisans/ingiltere"><strong>İngiltere’de yüksek lisans</strong><span>12 aylık master</span></Link></li>
               <li><Link to="/yurtdisi-lise-egitimi/ingiltere"><strong>İngiltere’de lise</strong><span>Yatılı okullar, A-Level</span></Link></li>
-              <li><Link to="/ingiltere-dil-okullari-fiyat-listesi"><strong>Dil okulları fiyat listesi</strong><span>Şehirlere göre karşılaştırın</span></Link></li>
+              <li><Link to="/ingiltere-dil-okullari-fiyat-listesi"><strong>Dil okulları fiyat listesi</strong><span>6 şehirde 23 okulun 2027 ücretleri</span></Link></li>
               <li><Link to="/ogrenci-konaklama"><strong>Londra öğrenci yurtları</strong><span>Faturalar dahil, haftalık fiyatlarla</span></Link></li>
             </ul>
             <Link to="/ulkeler/ingiltere" className="textlink">İngiltere rehberinin tamamı <Icon name="arrow" size={15} /></Link>

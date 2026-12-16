@@ -327,6 +327,8 @@ function keyPages(p: Post): { to: string; label: string }[] {
     pr && c && { to: `/${pr.slug}/${c.slug}`, label: pr.countryTitle(c) },
     price && { to: pricePath(price), label: `${c!.name} üniversite fiyatları` },
     k === 'dil' && c?.slug === 'ingiltere' && { to: '/ingiltere-dil-okullari-fiyat-listesi', label: 'İngiltere dil okulları fiyat listesi' },
+    k === 'dil' && c?.slug === 'malta' && { to: '/malta-dil-okullari-fiyat-listesi', label: 'Malta dil okulları fiyat listesi' },
+    k === 'dil' && c?.slug === 'irlanda' && { to: '/irlanda-dil-okullari-fiyat-listesi', label: 'İrlanda dil okulları fiyat listesi' },
     c && { to: `/ulkeler/${c.slug}`, label: `${c.name} eğitim rehberi` },
     pr && { to: `/${pr.slug}`, label: pr.name },
     { to: '/yurtdisi-egitim', label: 'Yurt dışı eğitim programları' },

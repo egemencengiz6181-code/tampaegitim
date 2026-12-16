@@ -4,7 +4,7 @@ import type { Faq } from './programs'
 import { ukVisa, ukWork, ukSummer, ukUcas2027, ukMaintenance, ukTuitionRange, ukRepresentationPath } from './uk'
 import { site } from './site'
 import { ukApplyDeadline } from './adLanding'
-import { ukPriceCities } from './schoolPrices'
+import { ukPriceCities, ukSummerPrices, fromPrice } from './schoolPrices'
 
 export type DeepSection = {
   h: string
@@ -41,12 +41,10 @@ const ukLanguageCityFit: Record<string, string> = {
   bournemouth: 'Sakin ortam, aile yanı konaklama',
 }
 
-/** Dil okulu şehir tablosu: 4 haftalık en düşük eğitim ücreti schoolPrices.ts'den (liste boşsa bağlantı). */
+/** Dil okulu şehir tablosu: 4 haftalık en düşük eğitim ücreti schoolPrices.ts'den. */
 function ukLanguageCityRows() {
   return ukPriceCities.map((c) => {
-    const four = c.schools.map((x) => x.prices[4]).filter((n): n is number => typeof n === 'number')
-    const price = four.length ? `${Math.min(...four).toLocaleString('tr-TR')} £’dan` : `[Fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/${c.slug})`
-    return [c.name, price, ukLanguageCityFit[c.slug] ?? '']
+    return [`[${c.name}](${c.path})`, `${fromPrice(c)!.toLocaleString('tr-TR')} £’dan`, ukLanguageCityFit[c.slug] ?? '']
   })
 }
 
@@ -62,7 +60,7 @@ export const deep: Record<string, Deep> = {
         { label: 'Yaş', value: ukSummer.ages },
         { label: 'Süre', value: ukSummer.duration },
         { label: 'Dönem', value: ukSummer.season },
-        { label: 'Fiyat', value: ukSummer.priceRange || 'Kampüs ve süreye göre, yazılı teklifle' },
+        { label: 'Fiyat', value: ukSummer.priceRange },
         { label: 'Önerilen son kayıt', value: `${ukSummer.registrationDeadline} (vize için)` },
       ],
     },
@@ -123,8 +121,12 @@ export const deep: Record<string, Deep> = {
         h: 'İngiltere yaz okulu fiyatları 2027',
         p: [
           'Fiyatlar kampüs, şehir, süre ve özel ilgi programına göre değişir. Standart programlarda genellikle İngilizce dersleri, tam pansiyon kampüs konaklaması, aktivite ve akşam programları, programda belirtilen geziler, 7/24 gözetim ve seviye sertifikası fiyata dahildir. Uçak bileti, vize, sigorta ve harçlık genellikle ayrıca hesaplanır.',
-          'Güncel 2027 fiyatlarını çocuğunuzun yaşına ve tercih ettiğiniz süreye göre ücretsiz ön görüşmede yazılı olarak paylaşıyoruz. Fiyatı belirleyen kalemleri [İngiltere yaz okulu fiyatları](/blog/ingiltere-yaz-okulu-fiyatlari) yazımızda anlattık.',
+          'Aşağıdaki tablo, dört okulun yayımladığı liste fiyatlarını gösterir. Çocuğunuzun yaşına ve tarihinize uygun kampüslerin güncel fiyatını ücretsiz ön görüşmede yazılı olarak paylaşıyoruz. Fiyatı belirleyen kalemler: [İngiltere yaz okulu fiyatları](/blog/ingiltere-yaz-okulu-fiyatlari).',
         ],
+        table: {
+          head: ['Okul', 'Şehir', 'Yaş', 'Fiyat', 'Dahil olanlar'],
+          rows: ukSummerPrices.map((x) => [x.school, x.city, x.age, x.price, x.includes]),
+        },
       },
       {
         h: 'İngiltere yaz okulunda bir gün',

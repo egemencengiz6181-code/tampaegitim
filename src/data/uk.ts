@@ -18,8 +18,8 @@ export const ukSummer = {
   supervision: '7/24 gözetim',
   /** Önerilen son kayıt zamanı (vize başvurusu için mayısa yetişmek üzere) */
   registrationDeadline: 'Nisan sonu',
-  /** TODO: Tampa'dan teyit: 2027 ortalama haftalık/2 haftalık fiyat aralığı (ör. "2 hafta 2.400–3.600 £"). Boşken sayfada "yazılı teklif" metni görünür. */
-  priceRange: '' as string,
+  /** Okulların yayımladığı listelerden (bkz. schoolPrices.ts > ukSummerPrices). Tampa kendi aralığını iletirse değiştirin. */
+  priceRange: '2 hafta yaklaşık 1.750–4.350 £' as string,
   updated: ukUpdated,
 }
 
