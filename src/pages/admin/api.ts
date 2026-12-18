@@ -32,7 +32,7 @@ async function call<T>(url: string, init: RequestInit = {}): Promise<T> {
 
 export const api = {
   me: () => call<Me>('/api/admin/me'),
-  login: (password: string) => call<{ ok: true }>('/api/admin/login', { method: 'POST', body: JSON.stringify({ password }) }),
+  login: (password: string, turnstile?: string) => call<{ ok: true }>('/api/admin/login', { method: 'POST', body: JSON.stringify({ password, turnstile }) }),
   logout: () => call<{ ok: true }>('/api/admin/logout', { method: 'POST' }),
   list: () => call<{ storage: string; posts: AdminPost[] }>('/api/admin/posts'),
   get: (slug: string) => call<{ meta: PostFile; body: string; oid: string }>(`/api/admin/posts?slug=${encodeURIComponent(slug)}`),

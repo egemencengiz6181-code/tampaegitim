@@ -1,8 +1,9 @@
 // Tampa blog yönetim paneli (/admin). Yalnızca blog yazılarını listeler, düzenler, yeni yazı ekler ve siler.
 // Kayıtlar /api/admin üzerinden GitHub'a yazılır; Cloudflare Pages siteyi yeniden derler ve yazı statik, SEO uyumlu sayfa olarak yayınlanır.
-import { useCallback, useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Seo } from '../../components/ui'
+import { Turnstile, type TurnstileHandle } from '../../components/Turnstile'
 import { api, ApiError, type AdminPost, type DeployState, type Me } from './api'
 import { Editor } from './Editor'
 import { formatDate, postCategories } from '../../data/blog'
@@ -108,14 +109,17 @@ function Login({ onDone }: { onDone: () => void }) {
   const [password, setPassword] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const captcha = useRef<TurnstileHandle>(null)
   const submit = async (e: FormEvent) => {
     e.preventDefault()
+    if (captcha.current?.required() && !captcha.current.token()) return setError('Lütfen “Ben robot değilim” doğrulamasını tamamlayın.')
     setBusy(true)
     setError('')
     try {
-      await api.login(password)
+      await api.login(password, captcha.current?.token())
       onDone()
     } catch (err) {
+      captcha.current?.reset()
       setError((err as Error).message)
       setBusy(false)
     }
@@ -130,6 +134,7 @@ function Login({ onDone }: { onDone: () => void }) {
           <span>Şifre</span>
           <input type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} autoFocus required />
         </label>
+        <Turnstile ref={captcha} />
         {error && <p className="adm-alert adm-alert--bad" role="alert">{error}</p>}
         <button className="adm-btn adm-btn--primary adm-btn--block" disabled={busy || !password}>{busy ? 'Giriş yapılıyor…' : 'Giriş yap'}</button>
         <Link to="/" className="adm-link">← Siteye dön</Link>

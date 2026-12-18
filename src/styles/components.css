@@ -1186,3 +1186,14 @@
     display: none;
   }
 }
+
+/* İnsan doğrulaması (Cloudflare Turnstile): anahtar tanımlı değilse kutu boş kalır ve yer kaplamaz */
+.turnstile:not(:empty) {
+  margin-top: 1rem;
+  min-height: 65px;
+}
+@media (max-width: 768px) {
+  .lead--step1 .turnstile {
+    display: none;
+  }
+}

@@ -123,3 +123,20 @@ Apps Script hata verirse başvuruyu ayrıca e-postayla almak için [resend.com](
 
 **KVKK**
 Formlar KVKK aydınlatma metni onayı olmadan gönderilemez. Tabloya erişimi yalnızca başvurularla ilgilenen kişilerle paylaşın.
+
+## İnsan doğrulaması (Cloudflare Turnstile)
+
+Tüm başvuru formları ve /admin giriş formu "Ben robot değilim" kutusu (Cloudflare Turnstile) gösterir.
+Çoğu ziyaretçi kutuyu tıklamadan otomatik geçer; şüpheli trafikte tek tık ister. Ek koruma olarak honeypot alanı,
+2,5 saniye süre kontrolü ve IP başına sınır (10 dakikada 6 başvuru) da çalışmaya devam eder.
+
+Kurulum (bir kez):
+1. Cloudflare paneli → **Turnstile** → **Add widget**. Ad: Tampa formlar. Alan adları: `tampaegitim.com.tr`,
+   `www.tampaegitim.com.tr`. Widget Mode: **Managed**. Oluştur.
+2. Verilen iki değeri Worker'a ekleyin: **Workers & Pages → tampaegitim2 → Settings → Variables and Secrets**
+   - `TURNSTILE_SITE_KEY` = Site Key (Text)
+   - `TURNSTILE_SECRET_KEY` = Secret Key (**Secret**)
+3. Kaydedin. Yeniden derleme gerekmez; birkaç dakika içinde formlarda doğrulama kutusu görünür.
+
+İki değişken de tanımlı değilse kutu gösterilmez ve sunucu doğrulamayı atlar (formlar eskisi gibi çalışır).
+Kod: `functions/_lib/turnstile.js` (sunucu), `src/components/Turnstile.tsx` (kutu), `/api/config` (site anahtarı).

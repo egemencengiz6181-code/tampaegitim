@@ -3,6 +3,7 @@
 // Ortam değişkenleri: LEAD_WEBHOOK_URL (Apps Script web uygulaması adresi), LEAD_WEBHOOK_SECRET (ortak gizli anahtar).
 // api/lead.js'in Cloudflare Pages Functions portu.
 import { send, readJson, handle, HttpError, clientIp } from '../_lib/http.js'
+import { verifyTurnstile } from '../_lib/turnstile.js'
 // Sitenin asıl adresi (content/site.json); Pages Functions build'i JSON'u pakete dahil eder
 import siteConfig from '../../content/site.json'
 
@@ -92,7 +93,10 @@ export const onRequest = handle(async ({ request, env }) => {
   // başarılı gibi yanıt verilir ama kayıt yapılmaz.
   if (clean(body.hp, 200) || (typeof body.elapsed === 'number' && body.elapsed < 2500)) return send(200, { ok: true })
 
-  rateLimit(clientIp(request))
+  const ip = clientIp(request)
+  rateLimit(ip)
+  // İnsan doğrulaması (Cloudflare Turnstile); anahtarlar tanımlı değilse atlanır
+  await verifyTurnstile(env, body.turnstile, ip)
 
   const name = clean(body.name, 80)
   const phone = clean(body.phone, 30)

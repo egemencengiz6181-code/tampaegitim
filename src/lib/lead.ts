@@ -70,7 +70,7 @@ function attribution(): Record<string, string> {
  * başvuruyu Google E-Tablo'ya kaydeder ve e-posta bildirimi gönderir (bkz. docs/FORMLAR.md).
  * `hp` ve `elapsed` bot koruması içindir.
  */
-export async function submitLead(lead: Lead, guard: { hp: string; elapsed: number }): Promise<void> {
+export async function submitLead(lead: Lead, guard: { hp: string; elapsed: number; turnstile?: string }): Promise<void> {
   const endpoint = (import.meta.env.VITE_LEAD_ENDPOINT as string | undefined) || '/api/lead'
   const payload = { ...lead, ...guard, page: window.location.pathname, attribution: attribution() }
   // Ağ veya sunucu hatasında bir kez daha dener; geçersiz veri (4xx) için tekrar denemez

@@ -4,6 +4,7 @@ import { submitLead, programOptions, budgetOptions, budgetKindFor, studentStatus
 import { trackLead } from '../lib/analytics'
 import { countries } from '../data/countries'
 import { Icon } from './Icon'
+import { Turnstile, type TurnstileHandle } from './Turnstile'
 import { site } from '../data/site'
 
 type Props = {
@@ -37,7 +38,7 @@ type Props = {
   titleAs?: 'h2' | 'h3'
 }
 
-type Errors = Partial<Record<'name' | 'phone' | 'email' | 'kvkk' | 'budget' | 'status' | 'age', string>>
+type Errors = Partial<Record<'name' | 'phone' | 'email' | 'kvkk' | 'budget' | 'status' | 'age' | 'human', string>>
 
 const phoneOk = (v: string) => v.replace(/\D/g, '').length >= 10
 
@@ -49,6 +50,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
   const [step, setStep] = useState<1 | 2>(1)
   const formRef = useRef<HTMLFormElement>(null)
   const nextRef = useRef<HTMLButtonElement>(null)
+  const captcha = useRef<TurnstileHandle>(null)
   const advanced = useRef(false)
   const [program, setProgram] = useState(defaultProgram)
   const [country, setCountry] = useState(defaultCountry)
@@ -104,6 +106,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
     if (kind === 'education' && !v('status')) errs.status = 'Formu kimin doldurduğunu veya öğrencinin durumunu seçin.'
     if (kind === 'summer' && !v('age')) errs.age = 'Çocuğunuzun yaşını seçin.'
     if (!fd.get('kvkk')) errs.kvkk = 'Devam etmek için aydınlatma metnini onaylayın.'
+    if (captcha.current?.required() && !captcha.current.token()) errs.human = 'Lütfen “Ben robot değilim” doğrulamasını tamamlayın.'
     setErrors(errs)
     if (Object.keys(errs).length) {
       const first = e.currentTarget.querySelector<HTMLElement>('[aria-invalid="true"]')
@@ -126,7 +129,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
           childAge: v('age'),
           source,
         },
-        { hp: v('website'), elapsed: Date.now() - shownAt.current },
+        { hp: v('website'), elapsed: Date.now() - shownAt.current, turnstile: captcha.current?.token() },
       )
       sent.current = true
       // generate_lead yalnızca burada: sunucu başarılı yanıt verdi. Doğrulama/sunucu hatasında bu satıra gelinmez;
@@ -136,8 +139,13 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
         { phone: v('phone'), email: v('email') },
       )
       nav('/tesekkurler', { state: { name: v('name').split(' ')[0], program: v('program') } })
-    } catch {
-      setStatus('error')
+    } catch (err) {
+      // Doğrulama token'ı tek kullanımlıktır: yeni deneme için yenilenir
+      captcha.current?.reset()
+      if (String(err).includes('(403)')) {
+        setErrors({ human: 'Doğrulama tamamlanamadı. Lütfen kutucuğu tekrar onaylayıp gönderin.' })
+        setStatus('idle')
+      } else setStatus('error')
     }
   }
 
@@ -225,6 +233,8 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
         </span>
       </label>
       {errors.kvkk && <p className="field__err lead__kvkkerr">{errors.kvkk}</p>}
+      <Turnstile ref={captcha} theme={tone === 'dark' ? 'dark' : 'light'} />
+      {errors.human && <p className="field__err lead__kvkkerr" role="alert">{errors.human}</p>}
       {status === 'error' && <p className="field__err" role="alert">Form şu anda gönderilemedi. Lütfen tekrar deneyin ya da bize <a href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp’tan yazın</a> veya <a href={site.phoneHref}>{site.phone}</a> numarasından arayın.</p>}
       {mobileSteps && (
         <button type="button" ref={nextRef} className="btn btn--coral btn--lg lead__next" onClick={next}>

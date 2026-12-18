@@ -3,6 +3,7 @@ import { adLandingPaths } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
 import { Icon } from './Icon'
 import { ConsentLink } from './CookieBanner'
+import { InstagramFeed } from './InstagramFeed'
 import { site, offices } from '../data/site'
 import { programs } from '../data/programs'
 import { services } from '../data/services'
@@ -30,6 +31,8 @@ export function Footer() {
             <a href={site.calendly} target="_blank" rel="noopener noreferrer" className="textlink textlink--light">Online görüşme planlayın <Icon name="arrow" size={15} /></a>
           </div>
         </div>
+
+        <InstagramFeed />
 
         <div className="footer__grid">
           <div>

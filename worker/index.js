@@ -4,6 +4,8 @@
 // /admin proxy'si ve özel başlıklar burada uygulanır. 301 listesi src/data/redirects.ts ile tektir.
 import { send } from '../functions/_lib/http.js'
 import * as lead from '../functions/api/lead.js'
+import * as config from '../functions/api/config.js'
+import * as instagram from '../functions/api/instagram.js'
 import * as login from '../functions/api/admin/login.js'
 import * as logout from '../functions/api/admin/logout.js'
 import * as me from '../functions/api/admin/me.js'
@@ -13,6 +15,8 @@ import { redirects } from '../src/data/redirects.ts'
 
 const ROUTES = new Map([
   ['/api/lead', lead.onRequest],
+  ['/api/config', config.onRequest],
+  ['/api/instagram', instagram.onRequest],
   ['/api/admin/login', login.onRequest],
   ['/api/admin/logout', logout.onRequest],
   ['/api/admin/me', me.onRequest],
@@ -34,12 +38,12 @@ const HOSTS = new Set([HOST, 'tampaegitim.com.tr'])
 // yoksa tarayıcı o servisi engeller. Google satırları GA4, Google Ads ve etiket önizlemesi içindir.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://www.googleadservices.com https://*.doubleclick.net https://www.google.com https://www.gstatic.com https://static.cloudflareinsights.com",
+  "script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://www.googleadservices.com https://*.doubleclick.net https://www.google.com https://www.gstatic.com https://static.cloudflareinsights.com https://challenges.cloudflare.com",
   "style-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://tagmanager.google.com https://fonts.googleapis.com",
   "img-src 'self' data: blob: https:",
   "font-src 'self' data: https://fonts.gstatic.com",
   "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.doubleclick.net https://*.google.com https://www.google.com.tr https://www.googleadservices.com https://*.googlesyndication.com https://cloudflareinsights.com",
-  "frame-src 'self' https://*.google.com https://*.googletagmanager.com https://*.doubleclick.net",
+  "frame-src 'self' https://challenges.cloudflare.com https://*.google.com https://*.googletagmanager.com https://*.doubleclick.net",
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",
