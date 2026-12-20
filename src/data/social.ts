@@ -61,3 +61,43 @@ export const studentPhotos: StudentPhoto[] = [
   { image: '/img/students/ogrenci-3.jpg', code: 'LHR', city: 'Londra', school: 'ES London', note: 'Kurs tamamlandı', alt: 'Tampa öğrencisi Londra’daki dil kursunu tamamladıktan sonra sertifikasıyla' },
   { image: '/img/students/ogrenci-4.jpg', code: 'LHR', city: 'Londra', school: 'ES London', note: 'Okulda bir gün', alt: 'Tampa öğrencisi Londra’daki dil okulunda okul personeliyle birlikte' },
 ]
+
+// Öğrenci videoları: üniversitelerin kendi tanıtım filmlerinde rol alan Tampa öğrencileri. Videolar public/video/ altında
+// (Cloudflare tek dosya sınırı 25 MB; 720p H.264 ve +faststart ile kodlanmalı), kapak görselleri public/img/students/ altında.
+export type StudentVideo = {
+  country: string
+  programs: string[]
+  name: string
+  degree: string
+  school: string
+  city: string
+  code: string
+  src: string
+  poster: string
+  /** Saniye cinsinden süre (VideoObject için) */
+  duration: number
+  uploadDate: string
+  title: string
+  text: string
+}
+
+export const studentVideos: StudentVideo[] = [
+  {
+    country: 'macaristan',
+    programs: ['lisans'],
+    name: 'Ahmet Emre',
+    degree: 'Business and Management (BSc)',
+    school: 'Budapeşte Corvinus Üniversitesi',
+    city: 'Budapeşte',
+    code: 'BUD',
+    src: '/video/ahmet-emre-corvinus.mp4',
+    poster: '/img/students/ahmet-emre-corvinus.jpg',
+    duration: 186,
+    uploadDate: '2026-12-20',
+    title: 'Öğrencimiz Ahmet Emre, Corvinus Üniversitesi’nin tanıtım filminde',
+    text: 'Tampa ile Macaristan’a giden öğrencimiz Ahmet Emre, Budapeşte Corvinus Üniversitesi’nde Business and Management okuyor. Üniversitenin resmi kampüs tanıtım filminde rehberlerden biri oldu. Bu bölümde Buda yakasındaki yeni Gellért Kampüsü’nü, derslikleri, kütüphaneyi, spor merkezini ve öğrenci yurtlarını gezdiriyor.',
+  },
+]
+
+export const studentVideosFor = (country: string, program?: string) =>
+  studentVideos.filter((v) => v.country === country && (!program || v.programs.includes(program)))

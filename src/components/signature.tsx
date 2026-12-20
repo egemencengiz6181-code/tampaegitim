@@ -4,7 +4,9 @@ import { Icon } from './Icon'
 import { RouteCode, Stars } from './ui'
 import type { Country } from '../data/countries'
 import { programByKey } from '../data/programs'
-import { reviews, universities, studentPhotos } from '../data/social'
+import { reviews, universities, studentPhotos, type StudentVideo } from '../data/social'
+import { site } from '../data/site'
+import { track } from '../lib/analytics'
 import { cardImg } from '../lib/img'
 
 /* ---------- Split-flap departure board ---------- */
@@ -179,6 +181,50 @@ export function StudentWall({ dark, limit }: { dark?: boolean; limit?: number })
         </li>
       ))}
     </ul>
+  )
+}
+
+/* ---------- Öğrenci videosu: okul tanıtım filminde rol alan öğrencimiz ---------- */
+export function StudentVideoCard({ v }: { v: StudentVideo }) {
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.title,
+    description: v.text,
+    thumbnailUrl: `${site.url}${v.poster}`,
+    contentUrl: `${site.url}${v.src}`,
+    uploadDate: v.uploadDate,
+    duration: `PT${Math.floor(v.duration / 60)}M${v.duration % 60}S`,
+    inLanguage: 'en',
+  }
+  const mins = `${Math.floor(v.duration / 60)}:${String(v.duration % 60).padStart(2, '0')}`
+  return (
+    <figure className="stvideo">
+      <div className="stvideo__frame">
+        <video
+          controls
+          playsInline
+          preload="none"
+          poster={v.poster}
+          width="1280"
+          height="720"
+          aria-label={v.title}
+          onPlay={() => track('video_play', { video: v.src })}
+        >
+          <source src={v.src} type="video/mp4" />
+        </video>
+      </div>
+      <figcaption className="stvideo__cap">
+        <div className="stvideo__tag">
+          <RouteCode to={v.code} light />
+          <strong>{v.name}</strong>
+          <span>{v.degree} · {v.school}</span>
+        </div>
+        <p>{v.text}</p>
+        <p className="stvideo__meta"><Icon name="clock" size={15} /> {mins} · Üniversitenin resmi tanıtım filminden, İngilizce ve altyazılı</p>
+      </figcaption>
+      <script type="application/ld+json">{JSON.stringify(ld)}</script>
+    </figure>
   )
 }
 

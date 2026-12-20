@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { ORG_ID, abs } from '../seo/schema'
 import { Seo, Btn, SectionHead, FaqList, CheckList, RouteCode, Stars } from '../components/ui'
 import { Icon } from '../components/Icon'
-import { BoardingPass, RouteSteps, ReadMore } from '../components/signature'
+import { BoardingPass, RouteSteps, ReadMore, StudentVideoCard } from '../components/signature'
 import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import { AdHero } from '../components/AdHero'
@@ -14,7 +14,7 @@ import { languageFromPrices, languageFromByCountry, languageFromLabel } from '..
 import { cities, type City } from '../data/cities'
 import { ukProgramBlocks, ukUpdated, type InfoCard, type ProgramBlocks } from '../data/uk'
 import { dedupeFaqs } from '../lib/faq'
-import { reviews, universities } from '../data/social'
+import { reviews, universities, studentVideosFor } from '../data/social'
 import { guidesForProgram, guidesForCountry } from '../data/guides'
 import { deep, countryDeep, type DeepSection } from '../data/deep'
 import { postsForCountry, postsForProgram, formatDate, type Post } from '../data/blog'
@@ -390,6 +390,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
   const ad = adLandings[`${p.key}:${c.slug}`]
   const crumbs = [{ label: p.name, to: `/${p.slug}` }, { label: c.name }]
   const formSource = `program:${p.key}:${c.slug}`
+  const videos = studentVideosFor(c.slug, p.key)
 
   return (
     <>
@@ -432,6 +433,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
 
       <nav className="anchors" aria-label="Sayfa içi">
         <div className="container">
+          {videos.length > 0 && <a href="#ogrencimiz">Öğrencimiz</a>}
           <a href="#genel">Genel bakış</a>
           <a href="#neden">Neden {c.name}?</a>
           <a href="#program">Program</a>
@@ -440,6 +442,13 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
           <a href="#sss">SSS</a>
         </div>
       </nav>
+
+      {videos.length > 0 && (
+        <section id="ogrencimiz" className="container stvideo-sec">
+          <h2>{`${c.loc}ki Öğrencimiz`}</h2>
+          {videos.map((v) => <StudentVideoCard key={v.src} v={v} />)}
+        </section>
+      )}
 
       <div className="container detail">
         <article className="detail__main">
@@ -717,6 +726,15 @@ export function CountryPage() {
           </div>
         </div>
       </section>
+
+      {studentVideosFor(c.slug).length > 0 && (
+        <section className="section">
+          <div className="container">
+            <SectionHead title={`${c.loc}ki öğrencimiz`} />
+            {studentVideosFor(c.slug).map((v) => <StudentVideoCard key={v.src} v={v} />)}
+          </div>
+        </section>
+      )}
 
       {cd && (
         <section className="section">
