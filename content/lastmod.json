@@ -1,7 +1,7 @@
 {
  "/": {
-  "h": "5e4538790912cda0",
-  "d": "2026-12-16"
+  "h": "6a7ea23247f4bae5",
+  "d": "2026-12-20"
  },
  "/yurtdisi-egitim": {
   "h": "16896be794554a34",
@@ -20,8 +20,8 @@
   "d": "2026-12-16"
  },
  "/lisans-programlari": {
-  "h": "0b5cdcd37b9b22d0",
-  "d": "2026-12-16"
+  "h": "b7551c2cf8c54251",
+  "d": "2026-12-20"
  },
  "/yurtdisi-yuksek-lisans": {
   "h": "c97f0bfe4a941085",
@@ -180,72 +180,72 @@
   "d": "2026-12-07"
  },
  "/lisans-programlari/ingiltere": {
-  "h": "6cab9a249d0077ff",
-  "d": "2026-12-15"
+  "h": "7d53fdc839e7c73b",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/amerika": {
-  "h": "8ee1783d72bf9463",
-  "d": "2026-12-15"
+  "h": "c1e74260878024da",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/kanada": {
-  "h": "e073e826ca803b9e",
-  "d": "2026-12-15"
+  "h": "fcdb759840e058a0",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/avustralya": {
-  "h": "f9b7067e29c27643",
-  "d": "2026-12-15"
+  "h": "f991c142ce36020b",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/malta": {
-  "h": "a9bfebef8bf89c21",
-  "d": "2026-12-15"
+  "h": "f5a2d7c9437e7ab8",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/almanya": {
-  "h": "3a9c273aeb3e9240",
-  "d": "2026-12-15"
+  "h": "0232b3bc591a0117",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/ispanya": {
-  "h": "a77bb76f4ed35659",
-  "d": "2026-12-15"
+  "h": "be37043d118701d1",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/fransa": {
-  "h": "e4aaeb14e13bb81a",
-  "d": "2026-12-15"
+  "h": "060261175a39cfa9",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/italya": {
-  "h": "0c730811e36d970a",
-  "d": "2026-12-15"
+  "h": "0b036d9b05cadfdf",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/dubai": {
-  "h": "9b5b8dba3be897de",
-  "d": "2026-12-15"
+  "h": "774c93349c48b9ca",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/arjantin": {
-  "h": "2f10c009c25aa1f3",
-  "d": "2026-12-15"
+  "h": "c2e5530940f780be",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/japonya": {
-  "h": "ed6b0eb2360fee14",
-  "d": "2026-12-15"
+  "h": "de82d01ffbbdbbc3",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/kore": {
-  "h": "4d71eb191b8407c6",
-  "d": "2026-12-15"
+  "h": "888929dc7c3d07c8",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/isvicre": {
-  "h": "9fc201cd9bff94b3",
-  "d": "2026-12-15"
+  "h": "8b9382b3aae0f32e",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/macaristan": {
-  "h": "e424132d6b5e8f13",
+  "h": "0a164c3e08d0b5fd",
   "d": "2026-12-20"
  },
  "/lisans-programlari/polonya": {
-  "h": "23126cc0f6a7ba6b",
-  "d": "2026-12-15"
+  "h": "5956a04a0f526c2b",
+  "d": "2026-12-20"
  },
  "/lisans-programlari/cekya": {
-  "h": "b6627eb8100fb1ba",
-  "d": "2026-12-15"
+  "h": "33f46120cc5bc5fd",
+  "d": "2026-12-20"
  },
  "/yurtdisi-yuksek-lisans/ingiltere": {
   "h": "c3f5286af455839c",
@@ -1520,8 +1520,8 @@
   "d": "2026-10-22"
  },
  "/ulkeler/ingiltere": {
-  "h": "9a7d3db960189307",
-  "d": "2026-12-15"
+  "h": "e8a5f9c6d853d37f",
+  "d": "2026-12-20"
  },
  "/ulkeler/amerika": {
   "h": "dfc10e0ace070cfd",
@@ -1544,8 +1544,8 @@
   "d": "2026-11-03"
  },
  "/ulkeler/almanya": {
-  "h": "893ac9d21a909e2c",
-  "d": "2026-11-03"
+  "h": "f4423c8d1689061a",
+  "d": "2026-12-20"
  },
  "/ulkeler/avusturya": {
   "h": "89fa4956646d2711",
@@ -1560,8 +1560,8 @@
   "d": "2026-10-26"
  },
  "/ulkeler/italya": {
-  "h": "02bdbcbf2b687721",
-  "d": "2026-12-15"
+  "h": "77e0a4ba6bc9e818",
+  "d": "2026-12-20"
  },
  "/ulkeler/rusya": {
   "h": "6eec5ee44c8b35ed",
@@ -2092,8 +2092,8 @@
   "d": "2026-11-16"
  },
  "/blog": {
-  "h": "9eaf8fe21976d1ec",
-  "d": "2026-12-15"
+  "h": "22bf6b66d1d828f6",
+  "d": "2026-12-20"
  },
  "/blog/kategori/yaz-okulu": {
   "h": "06020294f03aa3a0",
@@ -2104,8 +2104,8 @@
   "d": "2026-12-07"
  },
  "/blog/kategori/universite": {
-  "h": "9c3267decabc98a6",
-  "d": "2026-12-15"
+  "h": "4b4ec7f01a8c19b7",
+  "d": "2026-12-20"
  },
  "/blog/kategori/yuksek-lisans": {
   "h": "6588f0b38d1701aa",
@@ -2131,16 +2131,28 @@
   "h": "3f201710d44b6be8",
   "d": "2026-12-07"
  },
+ "/blog/ingilterede-dis-hekimligi-okumak": {
+  "h": "850085e4d0df43c1",
+  "d": "2026-12-20"
+ },
+ "/blog/ingilterede-ekonomi-okumak": {
+  "h": "e842f10bc1cfe8a2",
+  "d": "2026-12-20"
+ },
+ "/blog/italya-mi-almanya-mi": {
+  "h": "96c90c3c77e7232e",
+  "d": "2026-12-20"
+ },
  "/blog/ingilterede-mimarlik-okumak": {
-  "h": "db90ff385ad4dbd7",
+  "h": "f37cba5abe5fd419",
   "d": "2026-12-15"
  },
  "/blog/italyada-sinavsiz-universite": {
-  "h": "bf5ebcc246b3b902",
+  "h": "f3f4c9cb3e53792e",
   "d": "2026-12-15"
  },
  "/blog/ingiltereye-yatay-gecis": {
-  "h": "1dd6c748ec33ccce",
+  "h": "9b192be91d378aa7",
   "d": "2026-12-15"
  },
  "/blog/ingiltere-vize-reddi": {
@@ -2148,7 +2160,7 @@
   "d": "2026-12-07"
  },
  "/blog/ingilterede-a-level-okumak": {
-  "h": "5b31ba75431c1116",
+  "h": "91236d0766f466f9",
   "d": "2026-12-07"
  },
  "/blog/ingilterede-ielts-kursu": {
@@ -2160,27 +2172,27 @@
   "d": "2026-11-29"
  },
  "/blog/ingilterede-hukuk-okumak": {
-  "h": "03c42094856549e9",
+  "h": "c7d550f0c424535b",
   "d": "2026-11-29"
  },
  "/blog/stipendium-hungaricum-bursu": {
-  "h": "6232350c947642f7",
+  "h": "39a908adff82ee03",
   "d": "2026-11-29"
  },
  "/blog/international-year-one-nedir": {
-  "h": "97624b5e411118bb",
+  "h": "d8fdc2083eb95cdb",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-isletme-okumak": {
-  "h": "30d99de977715202",
+  "h": "fcff68444dd28000",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-muhendislik-okumak": {
-  "h": "ed13cbb419feb48b",
+  "h": "c2a4679c2581afa8",
   "d": "2026-11-27"
  },
  "/blog/ingilterede-bilgisayar-bilimi-okumak": {
-  "h": "d411b01509a7e437",
+  "h": "527003782e36ef54",
   "d": "2026-11-25"
  },
  "/blog/ingiltere-spor-yaz-okulu": {
@@ -2188,7 +2200,7 @@
   "d": "2026-11-25"
  },
  "/blog/ingilterede-psikoloji-okumak": {
-  "h": "72fe81f6959d276b",
+  "h": "0795ef7b59323086",
   "d": "2026-11-25"
  },
  "/blog/ingiltere-universite-yaz-okullari": {
@@ -2200,7 +2212,7 @@
   "d": "2026-11-18"
  },
  "/blog/ingilterede-bolum-secimi": {
-  "h": "d4b024ddfd40a688",
+  "h": "f943198b7bcbd203",
   "d": "2026-11-18"
  },
  "/blog/liseliler-icin-ingiltere-yaz-okulu": {
@@ -2208,27 +2220,27 @@
   "d": "2026-11-18"
  },
  "/blog/ingilterede-universite-veli-rehberi": {
-  "h": "aeee6f266248f30a",
+  "h": "d667dc33f6d02ed2",
   "d": "2026-11-13"
  },
  "/blog/galler-ve-kuzey-irlandada-universite": {
-  "h": "c497a21982470665",
+  "h": "3b7f733a375a3615",
   "d": "2026-11-13"
  },
  "/blog/ingilterede-universite-yurtlari": {
-  "h": "3205660fac707fe8",
+  "h": "bd7dbb883f0f5a51",
   "d": "2026-11-13"
  },
  "/blog/ingiltere-universite-basvuru-sartlari": {
-  "h": "ae64a5f96f6f08e5",
+  "h": "1144e7ae1f1e3a7d",
   "d": "2026-11-10"
  },
  "/blog/ingiltere-universite-basvurusu": {
-  "h": "99d6b71bac392593",
+  "h": "3b3fd872da82bc2f",
   "d": "2026-11-10"
  },
  "/blog/iskocyada-universite-okumak": {
-  "h": "b1452a6536b699b4",
+  "h": "4c0d7bd989fd3bf8",
   "d": "2026-11-10"
  },
  "/blog/brighton-yaz-okulu": {
@@ -2244,15 +2256,15 @@
   "d": "2026-11-03"
  },
  "/blog/ingilterede-burslu-universite": {
-  "h": "d90df73756fbec82",
+  "h": "103e516b5dd57353",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-tip-okumak": {
-  "h": "20c51057d1667549",
+  "h": "ec7fd92e857c1fb2",
   "d": "2026-11-03"
  },
  "/blog/ingilterenin-en-iyi-universiteleri": {
-  "h": "8a7fef20e03f476a",
+  "h": "d768068177ed46dd",
   "d": "2026-11-03"
  },
  "/blog/ingiltere-yaz-okulu-konaklama": {
@@ -2260,7 +2272,7 @@
   "d": "2026-11-03"
  },
  "/blog/ingilterede-foundation-programi": {
-  "h": "a8ef10caf268f840",
+  "h": "be6b3c76b9beff01",
   "d": "2026-10-28"
  },
  "/blog/ingiltere-vizesi-izmir": {
@@ -2304,7 +2316,7 @@
   "d": "2026-10-28"
  },
  "/blog/ingilterede-universite-okumak": {
-  "h": "e2575ea258fb955d",
+  "h": "7d9fae27efbba197",
   "d": "2026-11-10"
  },
  "/blog/ingilterede-yuksek-lisans": {
@@ -2316,7 +2328,7 @@
   "d": "2026-10-28"
  },
  "/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis": {
-  "h": "e7892bcbe6340d98",
+  "h": "2040b5195afe8b36",
   "d": "2026-11-10"
  },
  "/blog/ingiltere-yaz-okulu-kayit-takvimi": {
@@ -2336,7 +2348,7 @@
   "d": "2026-10-28"
  },
  "/blog/italyada-burslu-universite": {
-  "h": "742a7633fcf19cde",
+  "h": "2314c31d564f6a0d",
   "d": "2026-11-03"
  },
  "/blog/yetiskinler-icin-ingiltere-yaz-dil-programlari": {
@@ -2352,7 +2364,7 @@
   "d": "2026-10-28"
  },
  "/blog/yurtdisi-egitim-danismanligi-nasil-secilir": {
-  "h": "ecb582773235be94",
+  "h": "ce1ea1875bc4ea52",
   "d": "2026-11-03"
  },
  "/blog/ingilizce-ogrenme-suresi-kac-ay": {
@@ -2360,7 +2372,7 @@
   "d": "2026-10-28"
  },
  "/blog/almanyada-yazilim-yuksek-lisansi-mediadesign": {
-  "h": "0592f1a6cf2aae11",
+  "h": "51b4f8b5ded3ab6a",
   "d": "2026-11-03"
  },
  "/blog/work-and-study-yas-siniri-var-mi": {
@@ -2812,8 +2824,8 @@
   "d": "2026-12-06"
  },
  "/site-haritasi": {
-  "h": "50e0f2cdcfffad17",
-  "d": "2026-12-16"
+  "h": "7fe900a327af6d05",
+  "d": "2026-12-20"
  },
  "/kvkk": {
   "h": "0b337f4a448fcefa",

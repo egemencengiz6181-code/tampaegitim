@@ -76,7 +76,7 @@ export function parseMarkdown(md: string): Block[] {
 
 /** Satır içi işaretleri temizler: meta açıklama, kelime sayımı, SEO analizi için. */
 export const stripInline = (s: string) =>
-  s.replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1')
+  s.replace(/\\\*/g, '\u2217').replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1').replace(/\u2217/g, '*')
 
 export function plainText(blocks: Block[]): string {
   return blocks

@@ -439,3 +439,10 @@ export const finderCredits: Record<string, { credit: string; href: string }> = {
   "yaz": { credit: "Cmao20 / CC BY-SA 4.0", href: "https://commons.wikimedia.org/wiki/File:Trinity_College_Masters_Lodge,_Cambridgeshire,_England_-_29-11-2019.jpg" },
   "yuksek-lisans": { credit: "Rafesmar / CC BY-SA 4.0", href: "https://commons.wikimedia.org/wiki/File:Condado_de_Dubl%C3%ADn_-_Long_Room-Trinity_College_-_20170826101026.jpg" },
 }
+
+/** Blog kapak görsellerinin kaynakları (sitede gösterilmez; lisans kaydı için) */
+export const blogCoverCredits: Record<string, { credit: string; href: string }> = {
+  "/img/blog/dis-hekimligi-klinik.jpg": { credit: "Harrison Keely / CC BY 4.0", href: "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg" },
+  "/img/blog/bank-of-england-londra.jpg": { credit: "Diliff / CC BY-SA 3.0", href: "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg" },
+  "/img/blog/heidelberg-catilar.jpg": { credit: "Roman Kraft / CC0", href: "https://commons.wikimedia.org/wiki/File:Heidelberg,_Germany_(Unsplash_Yfo3qWK2pjY).jpg" },
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "italya-mi-almanya-mi",
+  "title": "İtalya mı Almanya mı? Üniversite İçin Giriş, Dil ve Maliyet Karşılaştırması",
+  "metaTitle": "İtalya mı Almanya mı? Üniversite Karşılaştırması 2027",
+  "description": "İtalya mı Almanya mı? Türk lise diplomasıyla giriş, Studienkolleg, İngilizce bölümler, harç, DSU bursu, vize parası ve iş arama izni karşılaştırması.",
+  "category": "Üniversite",
+  "date": "2026-12-20",
+  "updated": "2026-12-20",
+  "image": "/img/blog/heidelberg-catilar.jpg",
+  "imageAlt": "Heidelberg’de kırmızı kiremitli çatılar, Kutsal Ruh Kilisesi ve Neckar nehri",
+  "focusKeyword": "italya mı almanya mı",
+  "keywords": [
+    "italya mı almanya mı",
+    "almanya mı italya mı üniversite",
+    "italya almanya üniversite karşılaştırma",
+    "avrupada ucuz üniversite",
+    "studienkolleg mi italya mı",
+    "italya almanya yaşam maliyeti"
+  ],
+  "countries": [
+    "italya",
+    "almanya"
+  ],
+  "programs": [
+    "lisans"
+  ],
+  "faqs": [
+    {
+      "q": "Üniversite için İtalya mı daha iyi Almanya mı?",
+      "a": "Almancası olmayan ve hazırlık yılı kaybetmek istemeyen lise mezunu için İtalya genellikle daha hızlı bir yol. Almanca öğrenmeye başlamış ya da Türkiye’de bir yılı başarıyla bitirmiş öğrenci için Almanya daha mantıklı olabilir."
+    },
+    {
+      "q": "Türk lise diplomasıyla Almanya’da üniversiteye doğrudan girilir mi?",
+      "a": "Çoğu durumda hayır. Lise diploması ve YKS yerleşmesi genellikle Studienkolleg yolunu açar. Türkiye’de ilgili alanda en az bir yıl başarılı üniversite eğitimi doğrudan başvuru imkânı verebilir."
+    },
+    {
+      "q": "İtalya’da üniversite için YKS şart mı?",
+      "a": "Türkiye’de liseyi bitiren lisans adaylarından, aynı yıl YKS’ye (TYT ve AYT) girdiklerini gösteren ÖSYM belgesi isteniyor. Konsolosluk notu bir puan eşiği yazmıyor, ama barajı geçmiş olmak bekleniyor."
+    },
+    {
+      "q": "İtalya ve Almanya’da vize için ne kadar para gerekir?",
+      "a": "İtalya 2026/27 ve 2027/28 için yıllık 10.179,85 € istiyor. Almanya’da bloke hesaba yatırılması gereken tutar 2026’da yıllık 11.904 € (aylık 992 €)."
+    },
+    {
+      "q": "Almanya’da üniversite gerçekten ücretsiz mi?",
+      "a": "Devlet üniversitelerinin çoğunda harç yok; öğrenciler dönem başına 70–430 € katkı payı ödüyor. Baden-Württemberg’deki üniversiteler AB dışı öğrencilerden dönem başına 1.500 € harç alıyor."
+    }
+  ],
+  "draft": false,
+  "readMin": 5,
+  "words": 1105
+}

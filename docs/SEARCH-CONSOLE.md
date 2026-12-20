@@ -11,6 +11,12 @@ Her adres için:
 
 "Kota aşıldı" uyarısı çıkarsa ertesi gün devam edin. Aynı adresi tekrar göndermek sırayı hızlandırmaz.
 
+## Yeni yazılar (20 Aralık 2026): önce bunlar
+
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-ekonomi-okumak
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-dis-hekimligi-okumak
+- [ ] https://www.tampaegitim.com.tr/blog/italya-mi-almanya-mi
+
 ## Fiyat listeleri (16 Aralık 2026): önce bunlar
 
 - [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi

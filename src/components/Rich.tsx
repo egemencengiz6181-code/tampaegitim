@@ -4,9 +4,10 @@ import { safeHref } from '../lib/markdown'
 
 /**
  * Basit zengin metin: [metin](/yol) iç link, [metin](https://...) dış link, **kalın** ve *italik*.
+ * \\* düz yıldız yazar (ör. A-Level notu A\\*A\\*A).
  * İçerik dosyalarında bağlam içi linkleme (SEO iç link yapısı) için kullanılır. HTML üretmez.
  */
-const TOKEN = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*/g
+const TOKEN = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\\(\*)/g
 
 export function Rich({ text }: { text: string }) {
   const out: ReactNode[] = []
@@ -24,6 +25,8 @@ export function Rich({ text }: { text: string }) {
       out.push(<strong key={i++}><Rich text={m[3]} /></strong>)
     } else if (m[4]) {
       out.push(<em key={i++}><Rich text={m[4]} /></em>)
+    } else if (m[5]) {
+      out.push('*')
     }
     last = m.index! + m[0].length
   }
@@ -32,4 +35,4 @@ export function Rich({ text }: { text: string }) {
 }
 
 /** Metindeki markdown işaretlerini temizler (meta açıklamaları ve yapılandırılmış veri için). */
-export const plain = (text: string): string => text.replace(TOKEN, (_, a, _b, c, d) => a ?? plain(c ?? d))
+export const plain = (text: string): string => text.replace(TOKEN, (_, a, _b, c, d, e) => e ?? a ?? plain(c ?? d))

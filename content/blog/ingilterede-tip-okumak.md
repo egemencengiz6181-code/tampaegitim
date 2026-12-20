@@ -22,7 +22,7 @@ King’s College London’ın kendi verisi bu tabloyu iyi gösterir: 2023 giriş
 
 ## UCAS tıp başvurusu: son tarih ve 2028 girişi takvimi
 
-Tıp, diş hekimliği ve veterinerlik başvuruları UCAS üzerinden yapılır ve Oxford, Cambridge ile aynı erken tarihte kapanır. 2027 girişi için bu tarih **15 Ekim 2026, 18.00 (İngiltere saati)** idi. Tıpta 5 UCAS tercihinin en fazla 4’ü tıp olabilir; beşinci tercih genellikle yakın bir bölüme verilir.
+Tıp, diş hekimliği ve veterinerlik başvuruları UCAS üzerinden yapılır ve Oxford, Cambridge ile aynı erken tarihte kapanır. 2027 girişi için bu tarih **15 Ekim 2026, 18.00 (İngiltere saati)** idi. Tıpta 5 UCAS tercihinin en fazla 4’ü tıp olabilir; beşinci tercih genellikle yakın bir bölüme verilir. Aynı takvim diş hekimliği için de geçerli; şartlar ve ücretler için [İngiltere'de diş hekimliği okumak](/blog/ingilterede-dis-hekimligi-okumak) yazısına bakabilirsiniz.
 
 2028 girişi için UCAS bu yazının yayımlandığı tarihte resmî takvimi henüz yayımlamadı. Erken son tarih yıllardır ekim ortasındadır; planlamanızı **Ekim 2027 ortası** olarak yapın ve tarihi ucas.com’da yayımlandığında teyit edin. UCAS’ın genel işleyişi için: [UCAS nedir?](/bilgi-bankasi/ucas-nedir)
 

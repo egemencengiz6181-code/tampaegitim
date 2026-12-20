@@ -6,7 +6,7 @@ Ancak “işletme” başlığı altında birbirinden çok farklı programlar bu
 
 ## İşletme lisansında neler okunur?
 
-Birinci yıl genellikle temel derslerle başlar: muhasebeye giriş, mikro ve makro ekonomi, pazarlama ilkeleri, örgütsel davranış ve iş hukuku. İkinci yılda finans, insan kaynakları, operasyon yönetimi, dijital pazarlama ve girişimcilik gibi alanlar derinleşir. Son yılda seçmeli derslerle uzmanlaşır ve bir araştırma projesi (dissertation) ya da danışmanlık projesi yürütürsünüz.
+Birinci yıl genellikle temel derslerle başlar: muhasebeye giriş, mikro ve makro ekonomi, pazarlama ilkeleri, örgütsel davranış ve iş hukuku. İkinci yılda finans, insan kaynakları, operasyon yönetimi, dijital pazarlama ve girişimcilik gibi alanlar derinleşir. Matematik ve modelleme ağırlıklı bir program arıyorsanız [İngiltere'de ekonomi okumak](/blog/ingilterede-ekonomi-okumak) yazısına göz atın. Son yılda seçmeli derslerle uzmanlaşır ve bir araştırma projesi (dissertation) ya da danışmanlık projesi yürütürsünüz.
 
 İngiltere’de değerlendirme yalnızca sınavla yapılmaz. Raporlar, sunumlar, grup projeleri ve vaka analizleri notun büyük kısmını oluşturur. Bu yüzden akademik İngilizce yazma ve sunum becerileri en az sayısal beceriler kadar önemlidir.
 

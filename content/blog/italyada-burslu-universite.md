@@ -74,7 +74,7 @@ Vize için gösterilen mali yeterlilik burstan bağımsızdır. DSU sonucu vized
 
 Burs tutarları Milano ile Torino arasında birbirine yakın, kira ise çok farklıdır. Bu yüzden aynı burs Torino veya Padova’da yaşam giderinin büyük kısmını karşılarken Milano’da kiranın ancak bir bölümüne yeter. Fiyatlar sayfamızdaki örnek hesapta, [Torino Politeknik](/universiteler/italya/torino-politeknik-universitesi)’te DSU burslu bir mühendislik öğrencisinin net yıllık maliyeti burs düşülünce yaklaşık 4.300 €’ya iniyor. Bölüm ve şehir seçeneklerini [İtalya’da üniversite](/lisans-programlari/italya) sayfasında karşılaştırabilirsiniz.
 
-Bölüm seçimi henüz net değilse [İtalya’da sınavsız üniversite](/blog/italyada-sinavsiz-universite) yazısında serbest girişli bölümleri bulabilirsiniz.
+Bölüm seçimi henüz net değilse [İtalya’da sınavsız üniversite](/blog/italyada-sinavsiz-universite) yazısında serbest girişli bölümleri bulabilirsiniz. İtalya'yı ücretsiz harçlı Almanya ile tartıyorsanız [İtalya mı Almanya mı](/blog/italya-mi-almanya-mi) karşılaştırmasına bakın.
 
 ## Burs planınızı birlikte kuralım
 
