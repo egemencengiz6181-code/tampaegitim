@@ -355,7 +355,7 @@ export function Apply() {
               <a href={site.calendly} target="_blank" rel="noopener noreferrer" className="btn btn--line btn--md"><Icon name="calendar" size={18} /><span>Online görüşme seçin</span></a>
             </div>
           </div>
-          <LeadForm source="basvuru" title="Başvuru formu" />
+          <LeadForm source="basvuru" title="Başvuru formu" titleAs="h2" />
         </div>
       </section>
       <section className="section section--mist">

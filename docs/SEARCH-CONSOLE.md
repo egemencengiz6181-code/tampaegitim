@@ -11,13 +11,19 @@ Her adres için:
 
 "Kota aşıldı" uyarısı çıkarsa ertesi gün devam edin. Aynı adresi tekrar göndermek sırayı hızlandırmaz.
 
-## Yeni yazılar (20 Aralık 2026): önce bunlar
+## Yeni yazılar (29 Aralık 2026): önce bunlar
+
+- [ ] https://www.tampaegitim.com.tr/blog/ucas-13-ocak-sonrasi-basvuru
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-uluslararasi-iliskiler-okumak
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-moda-tasarimi-okumak
+
+## Yeni yazılar (20 Aralık 2026)
 
 - [ ] https://www.tampaegitim.com.tr/blog/ingilterede-ekonomi-okumak
 - [ ] https://www.tampaegitim.com.tr/blog/ingilterede-dis-hekimligi-okumak
 - [ ] https://www.tampaegitim.com.tr/blog/italya-mi-almanya-mi
 
-## Fiyat listeleri (16 Aralık 2026): önce bunlar
+## Fiyat listeleri (16 Aralık 2026)
 
 - [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi
 - [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/londra
@@ -29,7 +35,7 @@ Her adres için:
 - [ ] https://www.tampaegitim.com.tr/malta-dil-okullari-fiyat-listesi
 - [ ] https://www.tampaegitim.com.tr/irlanda-dil-okullari-fiyat-listesi
 
-## Yeni yazılar (15 Aralık 2026): önce bunlar
+## Yeni yazılar (15 Aralık 2026)
 
 - [ ] https://www.tampaegitim.com.tr/blog/ingiltereye-yatay-gecis
 - [ ] https://www.tampaegitim.com.tr/blog/italyada-sinavsiz-universite

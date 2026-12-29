@@ -4,6 +4,7 @@
 // api/lead.js'in Cloudflare Pages Functions portu.
 import { send, readJson, handle, HttpError, clientIp } from '../_lib/http.js'
 import { verifyTurnstile } from '../_lib/turnstile.js'
+import { verifyHuman } from '../_lib/human.js'
 // Sitenin asıl adresi (content/site.json); Pages Functions build'i JSON'u pakete dahil eder
 import siteConfig from '../../content/site.json'
 
@@ -95,8 +96,9 @@ export const onRequest = handle(async ({ request, env }) => {
 
   const ip = clientIp(request)
   rateLimit(ip)
-  // İnsan doğrulaması (Cloudflare Turnstile); anahtarlar tanımlı değilse atlanır
+  // İnsan doğrulaması: Turnstile anahtarları tanımlıysa Turnstile, değilse yerleşik kutu (biri etkinken diğeri atlanır)
   await verifyTurnstile(env, body.turnstile, ip)
+  const consumeHuman = await verifyHuman(env, body.turnstile)
 
   const name = clean(body.name, 80)
   const phone = clean(body.phone, 30)
@@ -161,6 +163,7 @@ export const onRequest = handle(async ({ request, env }) => {
       })
       const out = await r.json().catch(() => null)
       if (r.ok && out?.ok) {
+        consumeHuman()
         // Kişisel veri yok: yalnızca sayım ve kaynak için
         console.info('[lead] iletildi:', source)
         return send(200, { ok: true })

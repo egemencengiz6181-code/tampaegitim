@@ -445,4 +445,10 @@ export const blogCoverCredits: Record<string, { credit: string; href: string }> 
   "/img/blog/dis-hekimligi-klinik.jpg": { credit: "Harrison Keely / CC BY 4.0", href: "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg" },
   "/img/blog/bank-of-england-londra.jpg": { credit: "Diliff / CC BY-SA 3.0", href: "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg" },
   "/img/blog/heidelberg-catilar.jpg": { credit: "Roman Kraft / CC0", href: "https://commons.wikimedia.org/wiki/File:Heidelberg,_Germany_(Unsplash_Yfo3qWK2pjY).jpg" },
+  "/img/blog/moda-tasarimi.jpg": { credit: "Kris Atomic / CC0", href: "https://commons.wikimedia.org/wiki/File:Seamstress_at_work_(Unsplash).jpg" },
+  "/img/blog/uluslararasi-iliskiler.jpg": { credit: "Groov3 / CC0", href: "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies,_%C3%A0_Gen%C3%A8ve.jpg" },
+  "/img/blog/ucas-gec-basvuru.jpg": { credit: "Ales Krivec / CC0", href: "https://commons.wikimedia.org/wiki/File:Roman_numerals_on_alarm_clock_(Unsplash).jpg" },
+  "/img/blog/valletta-balkonlu-sokak.jpg": { credit: "Rhododendrites / CC BY-SA 4.0", href: "https://commons.wikimedia.org/wiki/File:Saint_Christopher_Street_in_Valletta_(32711).jpg" },
+  "/img/blog/oxford-radcliffe-camera.jpg": { credit: "Julian Herzog / CC BY 4.0", href: "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera_Oxford_2018_02.jpg" },
+  "/img/blog/bolum-secimi-pusula.jpg": { credit: "Aaron Burden / CC0", href: "https://commons.wikimedia.org/wiki/File:Clock_unsplash.jpg" },
 }

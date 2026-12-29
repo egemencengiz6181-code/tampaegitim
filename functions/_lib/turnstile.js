@@ -1,6 +1,6 @@
 // Cloudflare Turnstile (reCAPTCHA benzeri insan doğrulaması) sunucu kontrolü.
 // Ortam değişkenleri: TURNSTILE_SITE_KEY (herkese açık, /api/config ile tarayıcıya verilir),
-// TURNSTILE_SECRET_KEY (gizli). İkisi de tanımlı değilse doğrulama atlanır (form yine honeypot + süre + IP sınırıyla korunur).
+// TURNSTILE_SECRET_KEY (gizli). İkisi de tanımlı değilse bu doğrulama atlanır; başvuru formlarında yerleşik kutu devreye girer (human.js).
 import { HttpError } from './http.js'
 
 export const turnstileEnabled = (env) => Boolean(env.TURNSTILE_SITE_KEY && env.TURNSTILE_SECRET_KEY)

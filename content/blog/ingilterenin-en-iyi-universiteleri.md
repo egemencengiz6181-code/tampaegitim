@@ -27,7 +27,7 @@ Russell Group, araştırma ağırlıklı 24 üniversitenin oluşturduğu bir bir
 
 - [Imperial College London](/universiteler/ingiltere/imperial-college-london): Yalnızca mühendislik, doğa bilimleri, tıp ve işletme. Mühendislik lisansı 2026/27 girişi için yıllık 45.500 £.
 - [University College London (UCL)](/universiteler/ingiltere/university-college-london): Mimarlık (Bartlett), eğitim, nörobilim, ekonomi; neredeyse her alanda geniş seçenek.
-- [London School of Economics (LSE)](/universiteler/ingiltere/london-school-of-economics): Ekonomi, uluslararası ilişkiler, finans ve sosyal politika.
+- [London School of Economics (LSE)](/universiteler/ingiltere/london-school-of-economics): Ekonomi, [uluslararası ilişkiler](/blog/ingilterede-uluslararasi-iliskiler-okumak), finans ve sosyal politika.
 - [King’s College London](/universiteler/ingiltere/kings-college-london): Hukuk, savaş çalışmaları, sağlık bilimleri, psikiyatri ve nörobilim.
 - [Queen Mary University of London](/universiteler/ingiltere/queen-mary-university-of-london): Hukuk, tıp ve diş hekimliği (Barts), mühendislik, ekonomi.
 

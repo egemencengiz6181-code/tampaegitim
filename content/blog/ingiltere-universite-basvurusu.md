@@ -52,7 +52,7 @@ Başvuru ücreti tek seferde ödenir ve beş seçeneğin hepsini kapsar; güncel
 | Diğer tüm lisans programları (eşit değerlendirme) | 13 Ocak 2027, 18.00 (İngiltere saati) |
 | Son tarihten sonra başvuru | 30 Haziran 2027’ye kadar, yer kalan programlara |
 
-Eşit değerlendirme tarihinden sonra gelen başvurular yalnızca boş kontenjan varsa değerlendirilir. Popüler bölümlerde ocak tarihini kaçırmamak gerekir.
+Eşit değerlendirme tarihinden sonra gelen başvurular yalnızca boş kontenjan varsa değerlendirilir. Popüler bölümlerde ocak tarihini kaçırmamak gerekir. Kaçırdıysanız açık kalan yolları [13 Ocak sonrası UCAS başvurusu](/blog/ucas-13-ocak-sonrasi-basvuru) yazısında anlattık.
 
 ### 6. Teklifleri takip edin ve iki seçim yapın
 

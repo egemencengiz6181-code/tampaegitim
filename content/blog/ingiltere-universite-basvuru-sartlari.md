@@ -61,7 +61,7 @@ Referans, sizi tanıyan bir öğretmen veya rehber öğretmen tarafından İngil
 | Hukuk (bazı üniversiteler) | LNAT sınavı ([İngiltere’de hukuk okumak](/blog/ingilterede-hukuk-okumak)) |
 | Oxford ve Cambridge | Bölüme özel giriş sınavları ve mülakat |
 | Matematik (bazı üniversiteler) | TMUA veya STEP gibi sınavlar |
-| Mimarlık, sanat ve tasarım | Portfolyo, bazen mülakat |
+| Mimarlık, sanat ve [moda tasarımı](/blog/ingilterede-moda-tasarimi-okumak) | Portfolyo, bazen mülakat |
 | Müzik, drama | Seçme veya performans kaydı |
 
 Bu sınavların kayıt ve sınav tarihleri UCAS son tarihinden önce olabilir; tıp düşünen öğrencilerin UCAT’e bir önceki yazdan girmesi gerekir. Ayrıntılar: [İngiltere’de tıp okumak](/blog/ingilterede-tip-okumak).
@@ -88,7 +88,6 @@ Teklifinizi kesinleştirdikten sonra Student vizesi için şunlar gerekir:
 - Üniversitenin verdiği **CAS** numarası
 - İlk yılın kalan harcını ve en fazla 9 aylık yaşam giderini gösteren, 28 gün boyunca tutulmuş banka belgeleri (Londra’da aylık 1.570 £, Londra dışında 1.203 £)
 - CAS’ta belirtilen akademik belgeler ve İngilizce sonucu
-- Tüberküloz testi sonucu
 - Vize ücreti ve sağlık katkı payı (IHS) ödemesi
 
 Süreç: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-rehberi). Ödenecek tutarların ayrıntısı: [IHS sağlık katkı payı](/bilgi-bankasi/ihs-saglik-katki-payi).

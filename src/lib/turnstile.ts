@@ -1,6 +1,6 @@
 // Cloudflare Turnstile (insan doğrulaması) istemci yardımcıları.
 // Site anahtarı /api/config'ten gelir: Cloudflare panelinde TURNSTILE_SITE_KEY + TURNSTILE_SECRET_KEY tanımlı değilse
-// widget hiç gösterilmez ve formlar eskisi gibi çalışır (sunucu da doğrulamayı atlar).
+// başvuru formları yerleşik "Ben robot değilim" kutusunu gösterir (humanCheck.ts).
 
 type TurnstileApi = {
   render: (el: HTMLElement, opts: Record<string, unknown>) => string
@@ -13,13 +13,15 @@ declare global {
   }
 }
 
-let configPromise: Promise<string | null> | null = null
-/** Turnstile site anahtarı; yapılandırılmamışsa null. */
-export function turnstileSiteKey(): Promise<string | null> {
+export type CaptchaConfig = { turnstileSiteKey: string | null; humanCheck: boolean }
+
+let configPromise: Promise<CaptchaConfig> | null = null
+/** Sunucuda hangi doğrulamanın etkin olduğu; ikisi de kapalı olabilir (yerel geliştirme). */
+export function captchaConfig(): Promise<CaptchaConfig> {
   configPromise ??= fetch('/api/config')
     .then((r) => (r.ok ? r.json() : null))
-    .then((c: { turnstileSiteKey?: string | null } | null) => c?.turnstileSiteKey ?? null)
-    .catch(() => null)
+    .then((c: Partial<CaptchaConfig> | null) => ({ turnstileSiteKey: c?.turnstileSiteKey ?? null, humanCheck: c?.humanCheck === true }))
+    .catch(() => ({ turnstileSiteKey: null, humanCheck: false }))
   return configPromise
 }
 

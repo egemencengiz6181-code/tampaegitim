@@ -124,9 +124,15 @@ Apps Script hata verirse başvuruyu ayrıca e-postayla almak için [resend.com](
 **KVKK**
 Formlar KVKK aydınlatma metni onayı olmadan gönderilemez. Tabloya erişimi yalnızca başvurularla ilgilenen kişilerle paylaşın.
 
-## İnsan doğrulaması (Cloudflare Turnstile)
+## İnsan doğrulaması ("Ben robot değilim")
 
-Tüm başvuru formları ve /admin giriş formu "Ben robot değilim" kutusu (Cloudflare Turnstile) gösterir.
+Tüm başvuru formlarında yerleşik bir "Ben robot değilim" kutusu vardır. Ek hesap veya anahtar gerektirmez: imza için
+zaten tanımlı olan `LEAD_WEBHOOK_SECRET` kullanılır. Kutu işaretlenince tarayıcı kısa bir hesap yapar, sunucu sonucu doğrular.
+Kod: `functions/_lib/human.js` (sunucu), `functions/api/challenge.js` (soru), `src/lib/humanCheck.ts` (tarayıcı).
+
+### İsteğe bağlı: Cloudflare Turnstile
+
+Daha güçlü koruma için Turnstile anahtarları eklenirse yerleşik kutunun yerini Turnstile alır; /admin girişinde de çalışır.
 Çoğu ziyaretçi kutuyu tıklamadan otomatik geçer; şüpheli trafikte tek tık ister. Ek koruma olarak honeypot alanı,
 2,5 saniye süre kontrolü ve IP başına sınır (10 dakikada 6 başvuru) da çalışmaya devam eder.
 
@@ -138,5 +144,5 @@ Kurulum (bir kez):
    - `TURNSTILE_SECRET_KEY` = Secret Key (**Secret**)
 3. Kaydedin. Yeniden derleme gerekmez; birkaç dakika içinde formlarda doğrulama kutusu görünür.
 
-İki değişken de tanımlı değilse kutu gösterilmez ve sunucu doğrulamayı atlar (formlar eskisi gibi çalışır).
+Anahtarlar tanımlı değilse başvuru formları yerleşik kutuyla çalışmaya devam eder.
 Kod: `functions/_lib/turnstile.js` (sunucu), `src/components/Turnstile.tsx` (kutu), `/api/config` (site anahtarı).

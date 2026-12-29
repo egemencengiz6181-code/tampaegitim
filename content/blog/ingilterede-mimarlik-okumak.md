@@ -66,7 +66,7 @@ Yaşadığınız yerden bir yapı seçip birkaç farklı saatte çizmek iyi bir 
 ## Başvuru takvimi
 
 1. **Şimdi:** Beş okul seçin, her birinin portfolyo biçimini not edin.
-2. **13 Ocak 2027, 18.00 (İngiltere saati):** UCAS'ta eşit değerlendirme için son tarih. Sonrasında da başvurulabilir ama kontenjanı dolan bölümler kapanır.
+2. **13 Ocak 2027, 18.00 (İngiltere saati):** UCAS'ta eşit değerlendirme için son tarih. Sonrasında da başvurulabilir ama kontenjanı dolan bölümler kapanır; ayrıntılar [UCAS geç başvuru](/blog/ucas-13-ocak-sonrasi-basvuru) yazımızda.
 3. **Ocak-nisan:** Portfolyo yükleme ve mülakat. Okul davet gönderdikten sonra size kısa bir süre verebilir, bu yüzden dosya başvurudan önce hazır olmalı.
 4. **Bahar-yaz:** Teklif, dil belgesi, CAS ve vize.
 

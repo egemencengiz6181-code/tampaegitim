@@ -5,6 +5,7 @@
 import { send } from '../functions/_lib/http.js'
 import * as lead from '../functions/api/lead.js'
 import * as config from '../functions/api/config.js'
+import * as challenge from '../functions/api/challenge.js'
 import * as instagram from '../functions/api/instagram.js'
 import * as login from '../functions/api/admin/login.js'
 import * as logout from '../functions/api/admin/logout.js'
@@ -16,6 +17,7 @@ import { redirects } from '../src/data/redirects.ts'
 const ROUTES = new Map([
   ['/api/lead', lead.onRequest],
   ['/api/config', config.onRequest],
+  ['/api/challenge', challenge.onRequest],
   ['/api/instagram', instagram.onRequest],
   ['/api/admin/login', login.onRequest],
   ['/api/admin/logout', logout.onRequest],

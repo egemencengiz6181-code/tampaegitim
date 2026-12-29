@@ -15,7 +15,7 @@ Program adları da biraz kafa karıştırıyor:
 - **Economics and Econometrics, Economics and Finance:** Daha nicel ya da finansa yönelik versiyonlar. Bristol, Nottingham ve Exeter'de var.
 - **MA (Hons) Economics:** İskoçya'daki dört yıllık lisansın adı. Edinburgh'da ekonomi bu adla okunuyor ve bu bir yüksek lisans değil.
 
-İşletme yönündeki seçenekler için [İngiltere'de işletme okumak](/blog/ingilterede-isletme-okumak) yazısına bakabilirsiniz.
+İşletme yönündeki seçenekler için [İngiltere'de işletme okumak](/blog/ingilterede-isletme-okumak) yazısına bakabilirsiniz. Siyaset daha çok ilginizi çekiyorsa [İngiltere'de uluslararası ilişkiler okumak](/blog/ingilterede-uluslararasi-iliskiler-okumak) yazısını okuyun.
 
 ## 2027 girişi için ücretler ve şartlar
 

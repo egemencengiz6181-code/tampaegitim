@@ -106,7 +106,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
     if (kind === 'education' && !v('status')) errs.status = 'Formu kimin doldurduğunu veya öğrencinin durumunu seçin.'
     if (kind === 'summer' && !v('age')) errs.age = 'Çocuğunuzun yaşını seçin.'
     if (!fd.get('kvkk')) errs.kvkk = 'Devam etmek için aydınlatma metnini onaylayın.'
-    if (captcha.current?.required() && !captcha.current.token()) errs.human = 'Lütfen “Ben robot değilim” doğrulamasını tamamlayın.'
+    if (captcha.current?.required() && !captcha.current.token() && !captcha.current.pending()) errs.human = 'Lütfen “Ben robot değilim” doğrulamasını tamamlayın.'
     setErrors(errs)
     if (Object.keys(errs).length) {
       const first = e.currentTarget.querySelector<HTMLElement>('[aria-invalid="true"]')
@@ -116,6 +116,8 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
     if (sent.current) return
     setStatus('sending')
     try {
+      // Kutucuk işaretlenip hemen gönderildiyse hesabın bitmesini bekle
+      await captcha.current?.settle()
       await submitLead(
         {
           name: v('name'),
@@ -233,7 +235,7 @@ export function LeadForm({ variant = 'full', source, defaultProgram = '', defaul
         </span>
       </label>
       {errors.kvkk && <p className="field__err lead__kvkkerr">{errors.kvkk}</p>}
-      <Turnstile ref={captcha} theme={tone === 'dark' ? 'dark' : 'light'} />
+      <Turnstile ref={captcha} fallback onCheck={() => setErrors((e) => ({ ...e, human: undefined }))} theme={tone === 'dark' ? 'dark' : 'light'} />
       {errors.human && <p className="field__err lead__kvkkerr" role="alert">{errors.human}</p>}
       {status === 'error' && <p className="field__err" role="alert">Form şu anda gönderilemedi. Lütfen tekrar deneyin ya da bize <a href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp’tan yazın</a> veya <a href={site.phoneHref}>{site.phone}</a> numarasından arayın.</p>}
       {mobileSteps && (
