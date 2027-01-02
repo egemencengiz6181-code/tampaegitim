@@ -26,7 +26,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Londra, İngiltere’de dil okulu sayısının en yüksek olduğu şehir ve bunun pratik bir sonucu var: hemen her seviyede, her hafta başlayan bir sınıf bulmak kolay. Genel İngilizceden IELTS hazırlığına, iş İngilizcesinden akşam kurslarına kadar program çeşitliliği diğer İngiliz şehirlerinin önünde. Okulların büyük kısmı British Council akreditasyonuna sahip ve English UK üyesi; bu iki kriter, kurs kalitesini ve öğrenci haklarını denetleyen temel güvencedir.',
       'Şehrin asıl farkı ders dışındaki saatlerde ortaya çıkıyor. British Museum, National Gallery ve Tate Modern ücretsiz; West End tiyatrolarında öğrenciler için gün içi indirimli biletler satılıyor; Southbank boyunca neredeyse her akşam bir etkinlik var. Sınıfta öğrendiğiniz kalıpları markette, müzede, toplu taşımada aynı gün kullanmak, Londra’yı dil öğrenmek için yoğun ama verimli bir ortam haline getiriyor.',
-      'Öte yandan Londra pahalı ve büyük bir şehir. Konaklama Zone 1’de çok yüksek olduğu için öğrencilerin çoğu Zone 2–4’teki aile yanı ya da rezidanslarda kalıyor ve okula her gün 40–60 dakikalık bir yolculuk yapıyor. Bu süreyi önceden kabul etmek ve bütçeyi buna göre kurmak gerekiyor. Haftalık maliyetleri görmek için [Londra dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/londra) sayfamıza göz atabilirsiniz.',
+      'Öte yandan Londra pahalı ve büyük bir şehir. Konaklama Zone 1’de çok yüksek olduğu için öğrencilerin çoğu Zone 2–4’teki aile yanı ya da rezidanslarda kalıyor ve okula her gün 40–60 dakikalık bir yolculuk yapıyor. Bu süreyi önceden kabul etmek ve bütçeyi buna göre kurmak gerekiyor. Haftalık maliyetler yukarıdaki [okul fiyat tablosunda](#fiyatlar).',
       'Tampa olarak Londra’yı özellikle kariyer odaklı öğrencilere, sınava hazırlananlara ve şehir hayatından enerji alanlara öneriyoruz. Daha sakin bir ortam ve daha düşük bütçe arayanlar için Brighton ya da Bournemouth gibi sahil şehirleri de iyi birer alternatif; aşağıda bu karşılaştırmayı ayrıca ele aldık.',
     ],
     why: [
@@ -55,8 +55,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Paylaşımlı daire uzun programlarda düşünülebilir ama Londra kiralık piyasası hızlıdır, depozito ve referans istenir. İlk haftalar için aile yanı veya rezidans ayarlayıp şehri tanıdıktan sonra daireye geçmek daha güvenli bir yol.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£260–350', note: 'Zone 2–4' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£320–480', note: 'Kendi banyolu oda' },
       { item: 'Aylık Travelcard (Zone 1–2)', value: '£171,70 (2026)', note: 'Zone 1–4: £246,60' },
       { item: 'Kafede kahve', value: '£3,50–4,50' },
       { item: 'Öğle yemeği', value: '£8–15', note: 'Market sandviç menüsü £4–6' },
@@ -120,7 +118,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Brighton, İngiltere’nin güney sahilinde, South Downs tepeleri ile Manş Denizi arasına sıkışmış bir şehir. Sussex ve Brighton üniversiteleri sayesinde nüfusun önemli bir kısmı öğrenci, bu yüzden şehirde genç, rahat ve sanatsal bir hava hakim. Dil okulları bu atmosferin doğal bir parçası; yıl boyu farklı ülkelerden öğrenci ağırlayan akredite okulların çoğu merkezde birbirine yürüme mesafesinde.',
       'Şehrin en pratik avantajı ölçeği. Okul, sahil, North Laine’in bağımsız dükkanları ve The Lanes’in dar sokakları arasında yürüyerek gidip gelmek mümkün. Londra’da metroda geçen zaman burada sahilde ya da kafede geçiyor. Sınıf arkadaşlarınızla ders sonrası iskeleye yürümek veya Hove’un çim alanlarında dinlenmek, konuşma pratiğinin en doğal hali.',
-      'Brighton yazın çok hareketli: plaj kalabalıklaşır, festivaller ve açık hava etkinlikleri artar, dil okullarında genç öğrenci sayısı belirgin şekilde yükselir. Ekimden marta ise şehir sakinleşir, sınıflarda yetişkin ve uzun dönem öğrenci oranı artar. Hangi dönemi seçeceğiniz, yaşayacağınız deneyimi ciddi şekilde değiştirir; haftalık maliyetler için [Brighton dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/brighton) sayfamıza bakabilirsiniz.',
+      'Brighton yazın çok hareketli: plaj kalabalıklaşır, festivaller ve açık hava etkinlikleri artar, dil okullarında genç öğrenci sayısı belirgin şekilde yükselir. Ekimden marta ise şehir sakinleşir, sınıflarda yetişkin ve uzun dönem öğrenci oranı artar. Hangi dönemi seçeceğiniz, yaşayacağınız deneyimi ciddi şekilde değiştirir; haftalık maliyetler için [okul fiyat tablosuna](#fiyatlar) bakabilirsiniz.',
     ],
     why: [
       { title: 'Yürünebilir şehir merkezi', text: 'Okullar, sahil ve alışveriş bölgeleri birbirine yakın; günlük hayatın büyük kısmı yürüyerek geçiyor.' },
@@ -147,8 +145,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Şehir merkezinde ve istasyona yakın noktalarda öğrenci rezidansları bulunuyor; çoğunda kendi banyolu oda ve ortak mutfak var. Yazın genç gruplar nedeniyle hem aileler hem rezidanslar erken doluyor, haziran–ağustos için en az iki ay önceden yer ayırtmanızı öneriyoruz. Seçenekleri karşılaştırmak için [konaklama seçenekleri](/bilgi-bankasi/konaklama-secenekleri) yazımıza bakabilirsiniz.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£210–280' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£260–380', note: 'Yaz aylarında üst bant' },
       { item: 'Aylık otobüs kartı', value: '£70–90', note: 'Öğrenci indirimleri ile daha düşük olabilir' },
       { item: 'Kafede kahve', value: '£3,20–4' },
       { item: 'Öğle yemeği', value: '£7–12' },
@@ -212,7 +208,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Oxford’da İngilizce öğrenmek, dünyanın en eski üniversite şehirlerinden birinin gündelik hayatına katılmak demek. Merkezdeki taş kolejler, Bodleian kütüphanesi ve Radcliffe Camera’nın çevresinde her gün binlerce öğrenci bisikletle dolaşıyor. Dil okulları da bu dokunun içinde; sınıftan çıktığınızda kendinizi akademik bir ortamın ortasında buluyorsunuz.',
       'Şehrin öne çıkan yönü akademik odak. Oxford’daki okullarda IELTS, akademik İngilizce ve üniversiteye hazırlık programlarına olan ilgi yüksek; sınıflarda yüksek lisans hedefleyen yetişkinler, araştırmacılar ve profesyoneller sıkça bulunuyor. Ders dışında da üniversite müzeleri (Ashmolean ve Pitt Rivers ücretsiz), açık konferanslar ve kitapçılar öğrenmeyi besleyen bir ortam yaratıyor.',
-      'Oxford küçük ve pahalı bir şehir. Konut arzı sınırlı olduğu için kira ve aile yanı fiyatları Londra’ya yakın seyrediyor; buna karşılık ulaşım masrafı düşük, çünkü çoğu öğrenci yürüyor ya da bisiklet kullanıyor. Haftalık kurs ve konaklama ücretlerini [Oxford dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/oxford) sayfamızda bulabilirsiniz.',
+      'Oxford küçük ve pahalı bir şehir. Konut arzı sınırlı olduğu için kira ve aile yanı fiyatları Londra’ya yakın seyrediyor; buna karşılık ulaşım masrafı düşük, çünkü çoğu öğrenci yürüyor ya da bisiklet kullanıyor. Haftalık kurs ve konaklama ücretlerini [okul fiyat tablosunda](#fiyatlar) bulabilirsiniz.',
     ],
     why: [
       { title: 'Akademik atmosfer', text: 'Kolejler, kütüphaneler ve açık konferanslar, akademik İngilizceyi sınıf dışında da duyabileceğiniz bir ortam sunuyor.' },
@@ -239,8 +235,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Rezidans seçenekleri özellikle yaz aylarında artıyor; bazı kolejler tatil dönemlerinde odalarını yaz okulu öğrencilerine açıyor. Yıl boyu rezidans sayısı Londra’ya göre sınırlı olduğu için erken başvuru önemli. Paylaşımlı daire kiraları yüksek ve uzun sözleşme istiyor; 6 aydan kısa kalacaklar için aile yanı daha mantıklı.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£230–310' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£280–420', note: 'Yazın seçenek artar' },
       { item: 'Aylık otobüs kartı', value: '£60–80', note: 'Bisiklet kullananlar için gerekmeyebilir' },
       { item: 'İkinci el bisiklet', value: '£80–150', note: 'Tek seferlik; iyi bir kilit şart' },
       { item: 'Kafede kahve', value: '£3,30–4,20' },
@@ -303,7 +297,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Cambridge, King’s College şapeli, River Cam üzerindeki köprüler ve "Backs" adı verilen kolej bahçeleriyle tanınan bir üniversite şehri. Ama günlük hayat kartpostal görüntüsünden daha sade: insanlar bisikletle işe ve derse gidiyor, pazar meydanında öğle yemeği yiyor, akşamları nehir kenarındaki çayırlarda yürüyüş yapıyor. Dil okulları bu düzenli ritmin içinde ve öğrencilere derse odaklanmak için sakin bir zemin sunuyor.',
       'Şehir aynı zamanda "Silicon Fen" olarak bilinen bir teknoloji ve biyobilim merkezi. Bilim parkları, araştırma enstitüleri ve start-up’lar nedeniyle şehirde çok uluslu, eğitimli bir nüfus var. Bu ortam, IELTS ve akademik İngilizce çalışan, ileride İngiltere’de yüksek lisans düşünen öğrenciler için motive edici. Cambridge sınavlarının ([Cambridge sınavları rehberi](/bilgi-bankasi/cambridge-sinavlari)) adını aldığı şehirde bu sınavlara hazırlık programları da yaygın.',
-      'Cambridge, İngiltere’nin en kurak bölgesi olan Doğu Anglia’da yer alıyor; yıllık yağış Londra’dan bile az. Kışlar soğuk ve rüzgarlı olabiliyor ama gri, yağmurlu günler batıdaki şehirlere göre daha seyrek. Konaklama fiyatları yüksek; haftalık kurs ve konaklama ücretlerini [Cambridge dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/cambridge) sayfamızda görebilirsiniz.',
+      'Cambridge, İngiltere’nin en kurak bölgesi olan Doğu Anglia’da yer alıyor; yıllık yağış Londra’dan bile az. Kışlar soğuk ve rüzgarlı olabiliyor ama gri, yağmurlu günler batıdaki şehirlere göre daha seyrek. Konaklama fiyatları yüksek; haftalık kurs ve konaklama ücretlerini [okul fiyat tablosunda](#fiyatlar) görebilirsiniz.',
     ],
     why: [
       { title: 'Bisiklet şehri', text: 'Düz arazi ve geniş bisiklet ağı sayesinde ulaşım masrafı neredeyse sıfır; şehrin her yerine 20 dakikada ulaşılıyor.' },
@@ -330,8 +324,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Yıl boyu açık öğrenci rezidansları sınırlı sayıda; yazın ise bazı kolejler ve üniversite binaları yaz okulu öğrencilerine oda kiralıyor. Paylaşımlı daire kiraları yüksek ve talep yoğun olduğu için kısa programlarda aile yanını öneriyoruz. Konaklama türlerini [konaklama hizmetimiz](/hizmetler/konaklama) üzerinden karşılaştırabilirsiniz.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£230–300' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£270–400', note: 'Seçenek yazın artar' },
       { item: 'Bisiklet kiralama (aylık)', value: '£20–45' },
       { item: 'Aylık otobüs kartı', value: '£60–80' },
       { item: 'Kafede kahve', value: '£3,20–4' },
@@ -393,7 +385,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Manchester, Avrupa’nın en büyük öğrenci nüfuslarından birine ev sahipliği yapıyor: Manchester Üniversitesi ve Manchester Metropolitan Üniversitesi birlikte on binlerce öğrenciyi Oxford Road boyunca bir araya getiriyor. Bu yoğunluk, şehrin sosyal hayatını, kafelerini ve konaklama piyasasını öğrenci dostu hale getiriyor. Dil okulları da bu hareketli merkezin içinde, tramvay ve tren bağlantısı güçlü noktalarda.',
       'Sanayi devriminin doğduğu bu şehir, bugün medya, teknoloji ve müzik endüstrisiyle tanınıyor. Northern Quarter’ın tuğla depoları kafe ve plak dükkanlarına dönüşmüş, Ancoats eski fabrikalarıyla yeni restoranların adresi olmuş, MediaCityUK ise yayıncılığın kuzeydeki merkezi. Futbol ise günlük hayatın bir parçası; maç günleri şehrin havası değişiyor ve sohbet konusu hazır.',
-      'Manchester’ı Londra’dan ayıran en önemli fark bütçe. Konaklama, ulaşım ve yemek masrafları belirgin şekilde düşük; aynı bütçeyle daha uzun kalmak mümkün. Kuzey İngiltere aksanı başta farklı gelebilir ama birkaç hafta içinde alışılıyor ve gerçek hayattaki İngilizceye karşı kulağı güçlendiriyor. Haftalık maliyetleri [Manchester dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/manchester) sayfamızda bulabilirsiniz.',
+      'Manchester’ı Londra’dan ayıran en önemli fark bütçe. Konaklama, ulaşım ve yemek masrafları belirgin şekilde düşük; aynı bütçeyle daha uzun kalmak mümkün. Kuzey İngiltere aksanı başta farklı gelebilir ama birkaç hafta içinde alışılıyor ve gerçek hayattaki İngilizceye karşı kulağı güçlendiriyor. Haftalık maliyetleri [okul fiyat tablosunda](#fiyatlar) bulabilirsiniz.',
     ],
     why: [
       { title: 'Daha uygun yaşam maliyeti', text: 'Konaklama ve günlük masraflar Londra’ya göre belirgin şekilde düşük; uzun programlar için bütçe açısından mantıklı.' },
@@ -420,8 +412,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Şehir merkezinde ve Oxford Road çevresinde çok sayıda öğrenci rezidansı var; büyük üniversite nüfusu nedeniyle seçenek geniş. Kendi banyolu oda ve ortak mutfaklı daireler yaygın. Eylül başında üniversite öğrencileri geldiği için bu dönemde yer bulmak zorlaşıyor; sonbahar başlangıçlarını erken planlamanızı öneriyoruz. Ayrıntılı karşılaştırma için [konaklama seçenekleri](/bilgi-bankasi/konaklama-secenekleri) yazımıza bakabilirsiniz.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£190–250' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£220–330' },
       { item: 'Aylık toplu taşıma kartı', value: '£80–130', note: 'Sadece otobüs ya da otobüs + tramvay' },
       { item: 'Kafede kahve', value: '£3–3,80' },
       { item: 'Öğle yemeği', value: '£6–11' },
@@ -483,7 +473,7 @@ export const ingiltereACities: LanguageCity[] = [
     intro: [
       'Bournemouth, Dorset sahilinde yaklaşık 11 kilometre uzanan kumsalıyla İngiltere’nin en bilinen sahil şehirlerinden biri. Viktorya döneminden kalma bahçeler, kayalık yamaçlara inen "chine" adı verilen vadiler ve deniz boyunca uzanan yürüyüş yolu şehre sakin bir karakter veriyor. Uzun yıllardır dil öğrencilerine ev sahipliği yapan şehirde, aile yanı konaklama kültürü oldukça yerleşik.',
       'Şehir, Bournemouth Üniversitesi ve Arts University Bournemouth sayesinde genç bir nüfusa da sahip; medya, animasyon ve dijital sektörlerde güçlü bir yerel ekosistem var. Merkez küçük ve derli toplu: okullar, alışveriş caddeleri, Lower Gardens ve iskele birkaç dakikalık yürüyüş mesafesinde. Bu ölçek, ilk kez yurt dışına çıkan öğrencilerin şehre hızla alışmasını kolaylaştırıyor.',
-      'Bournemouth’un en güçlü yanı, sahil yaşamını görece uygun bir bütçeyle sunması. Konaklama fiyatları Londra ve Brighton’ın altında, şehir içi ulaşım kısa. Buna karşılık Londra’ya yaklaşık iki saat mesafe var; büyük şehir hayatını hafta sonları sık sık görmek isteyenler bunu hesaba katmalı. Haftalık ücretler için [Bournemouth dil okulu fiyat listesi](/ingiltere-dil-okullari-fiyat-listesi/bournemouth) sayfamıza bakabilirsiniz.',
+      'Bournemouth’un en güçlü yanı, sahil yaşamını görece uygun bir bütçeyle sunması. Konaklama fiyatları Londra ve Brighton’ın altında, şehir içi ulaşım kısa. Buna karşılık Londra’ya yaklaşık iki saat mesafe var; büyük şehir hayatını hafta sonları sık sık görmek isteyenler bunu hesaba katmalı. Haftalık ücretler için [okul fiyat tablosuna](#fiyatlar) bakabilirsiniz.',
     ],
     why: [
       { title: 'Uzun ve temiz kumsallar', text: 'Sandbanks’ten Hengistbury Head’e kadar uzanan sahil, ders sonrası yürüyüş ve yaz aylarında deniz için ideal.' },
@@ -510,8 +500,6 @@ export const ingiltereACities: LanguageCity[] = [
       'Merkezde ve Lansdowne çevresinde öğrenci rezidansları bulunuyor; yaz aylarında seçenek artıyor. Haziran–ağustos döneminde gençlik grupları nedeniyle talep yükseldiği için erken rezervasyon öneriyoruz. Konaklama türleri hakkında [konaklama seçenekleri](/bilgi-bankasi/konaklama-secenekleri) yazımız fikir verebilir.',
     ],
     costs: [
-      { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£190–250' },
-      { item: 'Öğrenci rezidansı (haftalık)', value: '£230–340', note: 'Yazın üst bant' },
       { item: 'Aylık otobüs kartı', value: '£60–80' },
       { item: 'Kafede kahve', value: '£3–3,80' },
       { item: 'Öğle yemeği', value: '£6–11' },

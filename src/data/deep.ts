@@ -193,13 +193,20 @@ export const deep: Record<string, Deep> = {
     description: 'İngiltere dil okulları: Londra, Brighton, Oxford ve Manchester’da akredite okullar. Genel İngilizce, IELTS hazırlık, konaklama, vize ve 2027 fiyatları.',
     h1: 'İngiltere Dil Okulları',
     lead: 'İngilizceyi doğduğu yerde, British Council akreditasyonlu okullarda öğrenin. 1 haftadan 1 yıla, haftada 15–30 ders saatiyle Londra’dan Bournemouth’a geniş okul seçenekleri.',
+    hide: ['neden', 'program'],
     sections: [
       {
         h: 'Neden İngiltere’de dil okulu?',
         p: ['İngiltere, dil okulları için en köklü akreditasyon sistemine sahip ülkelerden biridir. British Council tarafından denetlenen okullarda öğretmen yeterliliği, ders kalitesi ve öğrenci hizmetleri düzenli olarak kontrol edilir. Ders dışında da İngilizceyi gündelik hayatın her anında kullanırsınız; bu da öğrenme hızını belirgin şekilde artırır.'],
+        list: [
+          '**Esnek süre:** 1 haftadan 1 yıla kadar dilediğiniz süreyi, haftada 15–30 ders arasında yoğunluğu seçebilirsiniz.',
+          '**Sınav hazırlığı:** IELTS ve Cambridge modülleri üniversite veya kariyer hedefinize göre programa eklenir.',
+          '**Çok kültürlü sınıflar:** Başta Londra olmak üzere okullarda dünyanın birçok ülkesinden öğrenci bir araya gelir.',
+        ],
       },
       {
         h: 'Program seçenekleri',
+        p: ['Genel İngilizce programları çoğunlukla her pazartesi başlar ve 16 yaş üzeri katılımcılara açıktır.'],
         table: {
           head: ['Program', 'Haftalık ders', 'Kimler için?'],
           rows: [
@@ -208,6 +215,7 @@ export const deep: Record<string, Deep> = {
             ['IELTS / Cambridge hazırlık', '20–30 ders saati', 'Üniversite veya vize için sınav hedefleyenler'],
             ['İş İngilizcesi', '20–30 ders saati', 'Profesyoneller'],
             ['30 yaş üstü', '15–25 ders saati', 'Yetişkin katılımcılar'],
+            ['Birebir dersler', 'Esnek', 'Belirli bir hedefe yönelik özel ders isteyenler'],
             ['Akademik yıl', '24–52 hafta', 'Üniversite öncesi uzun dönem hazırlık'],
           ],
         },
@@ -220,10 +228,6 @@ export const deep: Record<string, Deep> = {
       {
         h: 'Konaklama',
         p: ['Aile yanı konaklama dil pratiği için en etkili seçenektir; öğrenci rezidansları ise daha bağımsız bir yaşam sunar. [Her Şey Dahil Londra paketimizde](/her-sey-dahil-paketler/londra) tek kişilik, özel banyolu yurt odası fiyata dahildir.'],
-      },
-      {
-        h: 'Vize',
-        p: [`${ukVisa.language} Ayrıntılar: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-rehberi).`],
       },
     ],
     faqs: [

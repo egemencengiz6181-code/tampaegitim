@@ -153,7 +153,7 @@ export const ukProgramBlocks: Partial<Record<ProgramKey, ProgramBlocks>> = {
     popularCities: ['Londra', 'Brighton', 'Oxford'],
     infoTitle: 'Vize, Yaşam ve Çalışma',
     info: [
-      { icon: 'file', title: 'Vize', text: ukVisa.language },
+      { icon: 'file', title: 'Vize', text: `${ukVisa.language} Ayrıntılar: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-rehberi).` },
       { icon: 'globe', title: 'Yaşam maliyeti', text: ukLiving },
       { icon: 'user', title: 'Çalışma hakkı', text: ukWork.visitor },
     ],

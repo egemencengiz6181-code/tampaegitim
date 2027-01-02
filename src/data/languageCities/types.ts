@@ -1,6 +1,6 @@
 // Şehir bazlı dil okulu sayfaları (/yurtdisi-dil-okullari/<ülke>/<şehir>-dil-okullari).
 // Metinlerde [link](/yol) ve **kalın** kullanılabilir (Rich bileşeni).
-// Okul adı yazılmaz: Tampa'nın anlaştığı okullar Tampa tarafından iletilecek.
+// Okul adı ve kurs ücreti burada yazılmaz; okul listesi olan şehirlerde tablolar schoolPrices.ts'den gelir.
 // Tutarlar yaklaşıktır ve yerel para birimiyle verilir; sayfada "yaklaşık" uyarısı görünür.
 import type { Faq } from '../programs'
 

@@ -150,7 +150,6 @@ export const routes: RouteObject[] = [
       { path: 'ogrenci-konaklama', ...page(extrasMod, 'AccommodationPage') },
       { path: 'ogrenci-konaklama/:slug', ...page(extrasMod, 'ResidencePage') },
       { path: 'ingiltere-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'SchoolPricesHub') },
-      { path: 'ingiltere-dil-okullari-fiyat-listesi/:city', ...page(schoolPricesMod, 'SchoolPricesCity') },
       { path: 'malta-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'MaltaPrices') },
       { path: 'irlanda-dil-okullari-fiyat-listesi', ...page(schoolPricesMod, 'IrelandPrices') },
       { path: 'almanyadaki-ozel-universiteler', ...page(germanyMod, 'GermanUnisHub') },

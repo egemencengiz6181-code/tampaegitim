@@ -59,7 +59,8 @@ export const priceListYear = 2027
 export const priceListChecked = '2026-12-16'
 
 const UK_WEEKS = [2, 4, 8, 12, 24, 36]
-const ukBase = '/ingiltere-dil-okullari-fiyat-listesi'
+/** İngiltere tabloları şehir sayfalarında gösterilir (LanguageCity.tsx) */
+const ukBase = '/yurtdisi-dil-okullari/ingiltere'
 const kings = 'https://www.kingseducation.com/learn-english/fees/'
 const ces = 'CES 2027 fiyat listesi (ces-schools.com)'
 
@@ -72,7 +73,7 @@ export function courseTotal(c: PriceCourse, weeks: number): number | null {
 
 export const ukPriceCities: PriceCity[] = [
   {
-    slug: 'londra', path: `${ukBase}/londra`, name: 'Londra', loc: 'Londra’da', code: 'LHR', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'londra', path: `${ukBase}/londra-dil-okullari`, name: 'Londra', loc: 'Londra’da', code: 'LHR', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/dest/ingiltere.jpg',
     intro: 'Londra dil okullarının eğitim, aile yanı, yurt ve kayıt ücretleri tek sayfada. Genel İngilizce ve yoğun programları 2 haftadan 36 haftaya kadar karşılaştırın.',
     about: [
@@ -147,7 +148,7 @@ export const ukPriceCities: PriceCity[] = [
     ],
   },
   {
-    slug: 'brighton', path: `${ukBase}/brighton`, name: 'Brighton', loc: 'Brighton’da', code: 'BSH', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'brighton', path: `${ukBase}/brighton-dil-okullari`, name: 'Brighton', loc: 'Brighton’da', code: 'BSH', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/konaklama/brighton-residence-1.jpg',
     intro: 'Londra’ya trenle bir saat uzaklıktaki sahil şehri Brighton’da dil okullarının eğitim, konaklama ve kayıt ücretlerini süre süre karşılaştırın.',
     about: [
@@ -192,7 +193,7 @@ export const ukPriceCities: PriceCity[] = [
     ],
   },
   {
-    slug: 'oxford', path: `${ukBase}/oxford`, name: 'Oxford', loc: 'Oxford’da', code: 'OXF', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'oxford', path: `${ukBase}/oxford-dil-okullari`, name: 'Oxford', loc: 'Oxford’da', code: 'OXF', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/cities/oxford.jpg',
     intro: 'Üniversite şehri Oxford’da dil okullarının genel İngilizce, yoğun program ve IELTS ücretleri; aile yanı ve yurt fiyatlarıyla birlikte.',
     about: [
@@ -247,7 +248,7 @@ export const ukPriceCities: PriceCity[] = [
     ],
   },
   {
-    slug: 'cambridge', path: `${ukBase}/cambridge`, name: 'Cambridge', loc: 'Cambridge’de', code: 'CBG', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'cambridge', path: `${ukBase}/cambridge-dil-okullari`, name: 'Cambridge', loc: 'Cambridge’de', code: 'CBG', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/cities/cambridge.jpg',
     intro: 'Cambridge dil okullarının haftalık ders saatine ve süreye göre ücretleri, aile yanı ve yurt fiyatları. Sınav hazırlığı düşünenler için de iyi bir başlangıç noktası.',
     about: [
@@ -292,7 +293,7 @@ export const ukPriceCities: PriceCity[] = [
     ],
   },
   {
-    slug: 'manchester', path: `${ukBase}/manchester`, name: 'Manchester', loc: 'Manchester’da', code: 'MAN', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'manchester', path: `${ukBase}/manchester-dil-okullari`, name: 'Manchester', loc: 'Manchester’da', code: 'MAN', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/hero/ingiltere-dil-okullari-fiyat-listesi-manchester.jpg',
     intro: 'Kuzey İngiltere’nin öğrenci şehri Manchester’da dil okullarının eğitim, aile yanı ve yurt ücretleri; kayıt ve konaklama rezervasyon bedelleriyle birlikte.',
     about: [
@@ -337,7 +338,7 @@ export const ukPriceCities: PriceCity[] = [
     ],
   },
   {
-    slug: 'bournemouth', path: `${ukBase}/bournemouth`, name: 'Bournemouth', loc: 'Bournemouth’ta', code: 'BOH', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
+    slug: 'bournemouth', path: `${ukBase}/bournemouth-dil-okullari`, name: 'Bournemouth', loc: 'Bournemouth’ta', code: 'BOH', country: 'ingiltere', currency: '£', weeks: UK_WEEKS,
     image: '/img/cities/bournemouth.jpg',
     intro: 'Güney sahilindeki Bournemouth, incelediğimiz şehirler arasında en uygun toplam bütçelerden birini sunuyor. Okulların 2027 eğitim ve konaklama ücretlerini karşılaştırın.',
     about: [

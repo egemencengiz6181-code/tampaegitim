@@ -1,5 +1,6 @@
-// Dil okulları fiyat listeleri: İngiltere merkez sayfası, 6 şehir, Malta ve İrlanda.
-import { Link, useParams } from 'react-router-dom'
+// Dil okulları fiyat listeleri: İngiltere merkez sayfası, Malta ve İrlanda.
+// İngiltere şehirlerinin tabloları şehir sayfalarındadır (LanguageCity.tsx).
+import { Link } from 'react-router-dom'
 import { ORG_ID, abs } from '../seo/schema'
 import { Seo, Btn, SectionHead, FaqList, CheckList, RouteCode } from '../components/ui'
 import { Icon } from '../components/Icon'
@@ -7,110 +8,15 @@ import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import { Rich } from '../components/Rich'
 import { cardImg } from '../lib/img'
-import { formatDate } from '../data/blog'
+import { Checked, TuitionTable, StayTable, SampleTable } from '../components/SchoolPriceTables'
 import { formatPrice, languageFromByCountry, languageFromLabel } from '../data/packages'
 import { languageCitiesFor, languageCityPath } from '../data/languageCities/list'
-import {
-  ukPriceCities, maltaPrices, irelandPrices, allPriceCities, priceCityBySlug,
-  priceListYear, priceListChecked, fromPrice, courseTotal, sampleTotal, type PriceCity,
-} from '../data/schoolPrices'
-import NotFound from './NotFound'
+import { ukPriceCities, maltaPrices, irelandPrices, allPriceCities, priceListYear, priceListChecked, fromPrice, type PriceCity } from '../data/schoolPrices'
+import { minOf, minHomestay, minSample, listNotes } from '../data/schoolPriceStats'
 
 const HUB = '/ingiltere-dil-okullari-fiyat-listesi'
 const COUNTRY = { ingiltere: 'İngiltere', malta: 'Malta', irlanda: 'İrlanda' } as const
 
-const minOf = (xs: (number | null | undefined)[]) => {
-  const n = xs.filter((x): x is number => typeof x === 'number')
-  return n.length ? Math.min(...n) : null
-}
-const minHomestay = (c: PriceCity) => minOf(c.schools.map((s) => s.homestay))
-const minSample = (c: PriceCity, w: number) => minOf(c.schools.map((s) => sampleTotal(s, w)))
-
-const listNotes = [
-  'Fiyatlar okulların yayımladığı liste fiyatlarıdır; yalnızca eğitim ücretini gösterir. Konaklama ve tek seferlik ücretler ayrı tablodadır.',
-  'Listede yer alması, Tampa’nın okulun temsilcisi olduğu anlamına gelmez. Kayıt öncesinde kontenjanı, güncel fiyatı ve varsa kampanyayı okulla teyit ediyoruz.',
-  'Uçak bileti, vize, sigorta, sınav ücreti ve kişisel harcamalar dahil değildir.',
-]
-
-function Checked() {
-  return <p className="muted small">Son kontrol: <time dateTime={priceListChecked}>{formatDate(priceListChecked)}</time></p>
-}
-
-/* ---------- Tablolar (mobilde kart görünümü) ---------- */
-function TuitionTable({ c }: { c: PriceCity }) {
-  const m = (n: number | null) => (n === null ? 'Teklif alın' : `${formatPrice(n)} ${c.currency}`)
-  return (
-    <div className="tablewrap">
-      <table className="ctable ctable--auto ctable--fees">
-        <caption className="sr-only">{c.name} dil okullarının süreye göre toplam eğitim ücretleri</caption>
-        <thead>
-          <tr><th scope="col">Okul ve program</th>{c.weeks.map((w) => <th key={w} scope="col">{w} hafta</th>)}</tr>
-        </thead>
-        <tbody>
-          {c.schools.flatMap((s) => s.courses.map((k, i) => (
-            <tr key={`${s.school}-${i}`}>
-              <th scope="row">
-                {s.school}{s.year !== priceListYear && <span className="tag">{s.year} fiyatı</span>}
-                <small>{k.name} · {k.hours === 'Yoğun' ? 'yoğun program' : `haftada ${k.hours}`}</small>
-                {k.note && <small>{k.note}</small>}
-              </th>
-              {c.weeks.map((w) => <td key={w} data-label={`${w} hafta`}>{m(courseTotal(k, w))}</td>)}
-            </tr>
-          )))}
-        </tbody>
-      </table>
-    </div>
-  )
-}
-
-function StayTable({ c }: { c: PriceCity }) {
-  const m = (n?: number) => (n ? `${formatPrice(n)} ${c.currency}` : undefined)
-  return (
-    <div className="tablewrap">
-      <table className="ctable ctable--auto ctable--fees">
-        <caption className="sr-only">{c.name} dil okullarında haftalık konaklama ve tek seferlik ücretler</caption>
-        <thead>
-          <tr><th scope="col">Okul</th><th scope="col">Aile yanı (hafta)</th><th scope="col">Yurt (hafta)</th><th scope="col">Kayıt</th><th scope="col">Konaklama rezervasyonu</th></tr>
-        </thead>
-        <tbody>
-          {c.schools.map((s) => (
-            <tr key={s.school}>
-              <th scope="row">{s.school}{s.homestayMeals && <small>Aile yanı: {s.homestayMeals}</small>}</th>
-              <td data-label="Aile yanı (hafta)">{m(s.homestay) ?? '—'}</td>
-              <td data-label="Yurt (hafta)">{m(s.residence) ?? 'Listede yok'}</td>
-              <td data-label="Kayıt">{m(s.registration) ?? 'Listede yok'}</td>
-              <td data-label="Konaklama rezervasyonu">{m(s.accommodationFee) ?? 'Listede yok'}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  )
-}
-
-function SampleTable({ c }: { c: PriceCity }) {
-  const rows = c.schools
-    .map((s) => ({ s, four: sampleTotal(s, 4), twelve: sampleTotal(s, 12) }))
-    .filter((r) => r.four !== null)
-    .sort((a, b) => a.four! - b.four!)
-  return (
-    <div className="tablewrap">
-      <table className="ctable ctable--auto ctable--fees">
-        <caption className="sr-only">{c.name} için örnek toplam bütçeler</caption>
-        <thead><tr><th scope="col">Okul</th><th scope="col">4 hafta toplam</th><th scope="col">12 hafta toplam</th></tr></thead>
-        <tbody>
-          {rows.map(({ s, four, twelve }) => (
-            <tr key={s.school}>
-              <th scope="row">{s.school}<small>{s.courses[0].name}, haftada {s.courses[0].hours}</small></th>
-              <td data-label="4 hafta toplam">{formatPrice(four!)} {c.currency}</td>
-              <td data-label="12 hafta toplam">{twelve ? `${formatPrice(twelve)} ${c.currency}` : 'Teklif alın'}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  )
-}
 
 /** Şehir / ülke karşılaştırması: en düşük fiyatlar */
 function CityCompare({ cities }: { cities: PriceCity[] }) {
@@ -243,24 +149,20 @@ export function SchoolPricesHub() {
   )
 }
 
-/* ---------- Şehir / ülke listesi ---------- */
+/* ---------- Ülke listesi (Malta, İrlanda) ---------- */
 function PriceListView({ c }: { c: PriceCity }) {
-  const uk = c.country === 'ingiltere'
   const countryName = COUNTRY[c.country]
   const title = `${c.name} Dil Okulları ${priceListYear} Fiyat Listesi`
   const from = fromPrice(c)!
   const description = `${c.name} dil okulları ${priceListYear} fiyatları: ${c.schools.length} okulda 4 hafta ${formatPrice(from)} ${c.currency}’dan eğitim, aile yanı, yurt ve kayıt ücretleri, örnek toplam bütçe.`
   const guides = languageCitiesFor(c.country)
-  const guide = uk ? guides.find((x) => x.slug === `${c.slug}-dil-okullari`) : undefined
   const years = [...new Set(c.schools.map((s) => s.year))].sort().join(' ve ')
   return (
     <>
       <Seo title={title} description={description} path={c.path} image={c.image} modified={priceListChecked} jsonLd={article(title, description, c.path)} />
       <PageHero
         image={c.image}
-        crumbs={uk
-          ? [{ label: 'İngiltere fiyat listesi', to: HUB }, { label: c.name }]
-          : [{ label: 'Dil okulları', to: '/yurtdisi-dil-okullari' }, { label: countryName, to: `/yurtdisi-dil-okullari/${c.country}` }, { label: 'Fiyat listesi' }]}
+        crumbs={[{ label: 'Dil okulları', to: '/yurtdisi-dil-okullari' }, { label: countryName, to: `/yurtdisi-dil-okullari/${c.country}` }, { label: 'Fiyat listesi' }]}
         kicker={<RouteCode to={c.code} light />}
         title={title}
         lead={c.intro}
@@ -342,8 +244,7 @@ function PriceListView({ c }: { c: PriceCity }) {
           <div>
             <h2 className="h2">Planlamaya Devam Edin</h2>
             <ul className="klist klist--compact">
-              {guide && <li><Link to={languageCityPath(guide)}><strong>{guide.name} dil okulları rehberi</strong><span>Semtler, konaklama ve yaşam maliyeti</span><Icon name="arrow" size={18} /></Link></li>}
-              {!uk && guides.map((g) => <li key={g.slug}><Link to={languageCityPath(g)}><strong>{g.name} dil okulları</strong><span>Semtler, konaklama ve yaşam maliyeti</span><Icon name="arrow" size={18} /></Link></li>)}
+              {guides.map((g) => <li key={g.slug}><Link to={languageCityPath(g)}><strong>{g.name} dil okulları</strong><span>Semtler, konaklama ve yaşam maliyeti</span><Icon name="arrow" size={18} /></Link></li>)}
               <li><Link to={`/yurtdisi-dil-okullari/${c.country}`}><strong>{countryName} dil okulları</strong><span>Programlar, vize ve başvuru süreci</span><Icon name="arrow" size={18} /></Link></li>
             </ul>
             <h3 className="h3 related-h">Diğer fiyat listeleri</h3>
@@ -368,12 +269,6 @@ function PriceListView({ c }: { c: PriceCity }) {
       <CtaBand />
     </>
   )
-}
-
-export function SchoolPricesCity() {
-  const { city = '' } = useParams()
-  const c = priceCityBySlug[city]
-  return c ? <PriceListView c={c} /> : <NotFound />
 }
 
 export const MaltaPrices = () => <PriceListView c={maltaPrices} />

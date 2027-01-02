@@ -48,7 +48,8 @@ function allPaths(): SitePath[] {
     p('/ogrenci-konaklama', 0.8, 'weekly'),
     ...residences.map((r) => p(`/ogrenci-konaklama/${r.slug}`, 0.6, 'weekly')),
     p('/ingiltere-dil-okullari-fiyat-listesi', 0.8),
-    ...allPriceCities.map((c) => p(c.path, 0.8)),
+    // İngiltere şehirleri languageCityList içinde
+    ...allPriceCities.filter((c) => c.country !== 'ingiltere').map((c) => p(c.path, 0.8)),
     p('/almanyadaki-ozel-universiteler', 0.8),
     ...germanUnis.map((u) => p(`/almanyadaki-ozel-universiteler/${u.slug}`, 0.7)),
     p('/cekya-universiteleri', 0.8),
