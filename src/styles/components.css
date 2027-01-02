@@ -1344,3 +1344,18 @@
     justify-self: start;
   }
 }
+
+/* ---------- Danışman satırı (formun üstünde) ---------- */
+.adviser {
+  margin: 0 0 0.7rem;
+  color: var(--ink-2);
+  font-size: var(--fs-sm);
+}
+.adhero .adviser {
+  color: #fff;
+}
+@media (max-width: 1000px) {
+  .adhero .adviser {
+    padding-inline: 9px;
+  }
+}

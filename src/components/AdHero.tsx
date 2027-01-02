@@ -2,6 +2,7 @@ import { useLocation } from 'react-router-dom'
 import { Breadcrumbs, Stars, type Crumb } from './ui'
 import { Icon } from './Icon'
 import { LeadForm } from './LeadForm'
+import { AdviserLine } from './AdviserLine'
 import { heroFor } from '../data/heroImages'
 import { universities } from '../data/social'
 import { site } from '../data/site'
@@ -11,7 +12,7 @@ import type { AdLanding } from '../data/adLanding'
  * Google Ads landing hero: başlık + son tarih bandı + vaatler solda, form sağda (mobilde başlık ve açıklamanın hemen altında).
  * Hero görseli lazy DEĞİL (LCP); AVIF/WebP, ekran genişliğine göre 800/1600 px.
  */
-export function AdHero({ ad, crumbs, source, country }: { ad: AdLanding; crumbs: Crumb[]; source: string; country: string }) {
+export function AdHero({ ad, crumbs, source, country, adviser }: { ad: AdLanding; crumbs: Crumb[]; source: string; country: string; /** Formun üstünde danışman satırı */ adviser?: boolean }) {
   const hero = heroFor(useLocation().pathname)
   const base = hero?.src.replace(/\.jpg$/, '')
   const logos = ad.logos ? universities.filter((u) => ad.logos!.includes(u.name)) : []
@@ -32,6 +33,7 @@ export function AdHero({ ad, crumbs, source, country }: { ad: AdLanding; crumbs:
           {/* Form DOM'da açıklamanın hemen ardından: mobilde (tek sütun) ilk ekrana girer. Masaüstünde
               grid-column: 2 / grid-row: 1 / span 9 ile sağda durur; DOM sırası masaüstü düzenini değiştirmez. */}
           <div className="adhero__form">
+            {adviser && <AdviserLine />}
             <LeadForm
               id="form"
               anchor

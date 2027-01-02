@@ -36,6 +36,9 @@ export const ukUcas2027 = {
   equalConsiderationAt: '2027-01-13T18:00:00Z',
 }
 
+/** İngiltere danışmanı: yalnızca kısa satır olarak kullanılır (profil sayfası, link, fotoğraf veya unvan eklenmez) */
+export const ukAdviser = { name: 'Dicle Ecem Keskin', years: 15 }
+
 /** Student vizesi yaşam gideri şartı (aylık, en fazla 9 ay). 30 Kasım 2026 ve sonrasındaki başvurular için. TODO: gov.uk'tan dönem başında teyit */
 export const ukMaintenance = {
   updated: '2026-10-20',

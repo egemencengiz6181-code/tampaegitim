@@ -6,6 +6,7 @@ import { BoardingPass, RouteSteps, ReadMore, StudentVideoCard } from '../compone
 import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import { AdHero } from '../components/AdHero'
+import { AdviserLine } from '../components/AdviserLine'
 import { UcasNotice } from '../components/UcasNotice'
 import { adLandings } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
@@ -398,7 +399,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
     <>
       <Seo title={d?.seoTitle ?? p.countrySeoTitle(c)} description={d?.description ?? `${p.countryLead(c)} ${c.name} için vize, şehirler, yaşam maliyeti ve başvuru süreci.`} path={path} image={c.image} jsonLd={serviceLd(d?.h1 ?? title, d?.description ?? p.countryLead(c), path)} />
       {p.key === 'lisans' && c.slug === 'ingiltere' && <UcasNotice />}
-      {ad ? <AdHero ad={ad} crumbs={crumbs} source={formSource} country={c.name} /> : <PageHero
+      {ad ? <AdHero ad={ad} crumbs={crumbs} source={formSource} country={c.name} adviser={c.slug === 'ingiltere'} /> : <PageHero
         image={c.image}
         crumbs={crumbs}
         kicker={<RouteCode to={c.code} light />}
@@ -581,6 +582,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
 
         <aside className="detail__side" id={ad ? 'form-alt' : 'form'}>
           <div className="sticky">
+            {c.slug === 'ingiltere' && <AdviserLine />}
             {ad ? (
               <LeadForm kind={ad.form.kind} source={formSource} defaultProgram={ad.form.program} defaultCountry={c.name} title={ad.form.title} note={ad.form.note} submitLabel={ad.form.cta} />
             ) : (
