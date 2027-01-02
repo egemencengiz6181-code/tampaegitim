@@ -51,7 +51,7 @@ export function AdHero({ ad, crumbs, source, country, adviser }: { ad: AdLanding
           </div>
           <p className="adband" role="note">
             <Icon name="calendar" size={18} />
-            <span>{ad.band.label}: <strong>{ad.band.value}</strong></span>
+            <span>{ad.band.label}: <strong>{ad.band.value}</strong>{ad.band.note && <small>{ad.band.note}</small>}</span>
           </p>
           <ul className="adpromises">
             {ad.promises.map((x) => (

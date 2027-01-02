@@ -3,22 +3,30 @@ import { Link } from 'react-router-dom'
 import { Icon } from './Icon'
 import { ukUcas2027 } from '../data/uk'
 
-const deadline = Date.parse(ukUcas2027.equalConsiderationAt)
+const switches = [Date.parse(ukUcas2027.equalConsiderationAt), Date.parse(ukUcas2027.mainCycleEndsAt)]
+const phaseNow = () => switches.filter((t) => Date.now() >= t).length
 
 /**
  * UCAS eşit değerlendirme tarihi için geçici duyuru (ana sayfa ve /lisans-programlari/ingiltere).
- * Statik HTML'de tarih öncesi metin durur; tarih geçince metin ziyaretçinin tarayıcısında kendiliğinden değişir, yeni yayın gerekmez.
- * Haziran 2027 sonunda (ana başvuru dönemi kapanınca) kaldırın.
+ * Statik HTML'de ilk metin durur; 13 Ocak 21.00'de metin değişir, 30 Haziran 20.00'de (Türkiye saati) duyuru gizlenir.
+ * İkisi de ziyaretçinin tarayıcısında kendiliğinden olur, yeni yayın gerekmez.
  */
 export function UcasNotice() {
-  const [passed, setPassed] = useState(false)
+  const [phase, setPhase] = useState(0)
   useEffect(() => {
-    const left = deadline - Date.now()
-    // setTimeout en fazla ~24,8 gün sayar; süre dolmuşsa hemen çalışır
-    if (left > 2 ** 31 - 1) return
-    const t = setTimeout(() => setPassed(true), Math.max(left, 0))
+    let t: ReturnType<typeof setTimeout>
+    const tick = () => {
+      const p = phaseNow()
+      setPhase(p)
+      // setTimeout en fazla ~24,8 gün sayar; daha uzaktaki geçişi sonraki sayfa açılışı yakalar
+      const left = (switches[p] ?? Infinity) - Date.now()
+      if (left < 2 ** 31) t = setTimeout(tick, left)
+    }
+    t = setTimeout(tick, 0)
     return () => clearTimeout(t)
   }, [])
+  if (phase === 2) return null
+  const passed = phase === 1
   return (
     <aside className="ucasbar" aria-label="UCAS başvuru takvimi">
       <div className="container ucasbar__in">

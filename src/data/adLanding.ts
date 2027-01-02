@@ -8,7 +8,7 @@ export type AdLanding = {
   h1: string
   sub: string
   /** Sakin uyarı bandı (geri sayım yok) */
-  band: { label: string; value: string }
+  band: { label: string; value: string; /** Bandın altında küçük açıklama */ note?: string }
   /** İkonlu kısa maddeler */
   promises: { icon: string; text: string }[]
   /** Vaadin altındaki küçük dipnot */
@@ -31,7 +31,7 @@ export const adLandings: Record<string, AdLanding> = {
   'lisans:ingiltere': {
     h1: 'İngiltere Üniversitelerine Ücretsiz Başvuru',
     sub: 'İngiltere, İskoçya, Galler ve Kuzey İrlanda’daki üniversitelere başvurunuzu profil analizinden kabul mektubuna kadar biz yönetiyoruz. Danışmanlık için ücret almıyoruz.',
-    band: { label: 'Son başvuru', value: ukApplyDeadline },
+    band: { label: 'Tampa üzerinden son başvuru', value: ukApplyDeadline, note: '13 Ocak’tan sonra başvurular yer kalan bölümlere yapılır.' },
     promises: [
       { icon: 'check', text: 'Birleşik Krallık üniversitelerine ücretsiz başvuru' },
       { icon: 'user', text: 'Profil analiziyle bölüm ve üniversiteyi birlikte seçiyoruz' },

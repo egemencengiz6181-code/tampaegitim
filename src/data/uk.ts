@@ -34,6 +34,8 @@ export const ukUcas2027 = {
   equalConsideration: '13 Ocak 2027, 18.00 (İngiltere saati)',
   /** Aynı an, makine biçiminde: Türkiye'de 21.00 (ucas.com, 2 Ocak 2027'de doğrulandı) */
   equalConsiderationAt: '2027-01-13T18:00:00Z',
+  /** Ana başvuru dönemi kapanır, sonrası Clearing: 30 Haziran 2027, 18.00 İngiltere (BST), 20.00 Türkiye */
+  mainCycleEndsAt: '2027-06-30T17:00:00Z',
 }
 
 /** İngiltere danışmanı: yalnızca kısa satır olarak kullanılır (profil sayfası, link, fotoğraf veya unvan eklenmez) */
