@@ -2,7 +2,7 @@
 
 Ön görüşmelerde en sık duyduğumuz sorulardan biri bu. İktisat mezunu yazılıma geçmek istiyor, işletme mezunu psikolojiye, mühendis yönetime. Türkiye’de alan dışından yüksek lisansa başvurmak çoğu zaman bilimsel hazırlık ya da ek ders anlamına gelir. İngiltere’de ise bu ihtiyaç için tasarlanmış ayrı bir program türü vardır: **conversion (dönüşüm) yüksek lisans**.
 
-Bu yazıda conversion programlarının nasıl işlediğini, en yaygın alanları, başvuruda neyin kanıtlanması gerektiğini ve gerçekçi beklentileri anlatıyoruz. İngiltere’de yüksek lisansın genel yapısı için [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans) yazımıza bakabilirsiniz.
+Bu yazıda conversion programlarının nasıl işlediğini, en yaygın alanları, başvuruda neyin kanıtlanması gerektiğini ve gerçekçi beklentileri anlatıyoruz. İngiltere’de yüksek lisansın genel yapısı, şartları ve ücretleri için [İngiltere’de yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere) sayfamıza bakabilirsiniz.
 
 ## İngiltere’de alan dışı yüksek lisans: conversion programı nedir?
 
@@ -32,7 +32,7 @@ Yazılıma geçişte Almanya’yı da düşünüyorsanız [Almanya’da yazılı
 
 ## Başvuruda neyi kanıtlamanız gerekir?
 
-Kabul komisyonu not ortalamanıza bakar. Türk not sisteminin İngiltere’deki karşılıkları için [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans) yazımızdaki 2:1 ve 2:2 tablosuna göz atabilirsiniz. Ancak alan değiştiren adaylarda asıl merak edilen şudur: **“Bu kişi neden alan değiştiriyor ve bu yoğun bir yıla hazır mı?”**
+Kabul komisyonu not ortalamanıza bakar. Türk not sisteminin İngiltere’deki karşılıkları için [İngiltere yüksek lisans şartları](/yurtdisi-yuksek-lisans/ingiltere) sayfamızdaki 2:1 ve 2:2 tablosuna göz atabilirsiniz. Ancak alan değiştiren adaylarda asıl merak edilen şudur: **“Bu kişi neden alan değiştiriyor ve bu yoğun bir yıla hazır mı?”**
 
 **Motivasyon mektubu** bu sorunun cevabını verdiğiniz yerdir. Genel ifadeler burada işe yaramaz:
 

@@ -50,6 +50,16 @@
 /yurtdisi-egitim-danismanligi  /hizmetler/egitim-danismanligi  301
 /izmir  /izmir-yurt-disi-egitim  301
 
+# 2027-01-02: G1 ve G2 ile taşınan sayfalar
+/blog/ingilterede-yuksek-lisans  /yurtdisi-yuksek-lisans/ingiltere  301
+/ingiltere-dil-okullari-fiyat-listesi/londra  /yurtdisi-dil-okullari/ingiltere/londra-dil-okullari  301
+/ingiltere-dil-okullari-fiyat-listesi/brighton  /yurtdisi-dil-okullari/ingiltere/brighton-dil-okullari  301
+/ingiltere-dil-okullari-fiyat-listesi/oxford  /yurtdisi-dil-okullari/ingiltere/oxford-dil-okullari  301
+/ingiltere-dil-okullari-fiyat-listesi/cambridge  /yurtdisi-dil-okullari/ingiltere/cambridge-dil-okullari  301
+/ingiltere-dil-okullari-fiyat-listesi/manchester  /yurtdisi-dil-okullari/ingiltere/manchester-dil-okullari  301
+/ingiltere-dil-okullari-fiyat-listesi/bournemouth  /yurtdisi-dil-okullari/ingiltere/bournemouth-dil-okullari  301
+/lisansprogramlari/ingiltere  /lisans-programlari/ingiltere  301
+
 # Yönetim paneli: /admin altındaki istemci tarafı yollar admin.html'e proxy'lenir
 # (bilinmeyen diğer adresler Cloudflare Pages tarafından otomatik 404.html ile karşılanır)
 /admin/*  /admin.html  200

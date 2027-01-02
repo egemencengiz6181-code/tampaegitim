@@ -71,7 +71,7 @@ Türkiye’de avukatlık, hâkimlik veya savcılık yapmayı düşünüyorsanız
 
 Kurallar zaman zaman değiştiği için, İngiltere’de hukuk okumaya karar vermeden önce YÖK’ün güncel denklik yönetmeliğini mutlaka kontrol edin. Genel süreç için: [YÖK denkliği](/bilgi-bankasi/yok-denkligi)
 
-Türkiye’de avukatlık hedefi olmayan; uluslararası hukuk, şirket hukuku, uyum (compliance), uluslararası kuruluşlar veya akademi düşünen öğrenciler için İngiliz hukuk eğitimi çok güçlü bir temel sunar. LLB’nin ardından LLM (hukuk yüksek lisansı) ile uzmanlaşmak da yaygın bir yoldur: [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans)
+Türkiye’de avukatlık hedefi olmayan; uluslararası hukuk, şirket hukuku, uyum (compliance), uluslararası kuruluşlar veya akademi düşünen öğrenciler için İngiliz hukuk eğitimi çok güçlü bir temel sunar. LLB’nin ardından LLM (hukuk yüksek lisansı) ile uzmanlaşmak da yaygın bir yoldur: [İngiltere’de yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere)
 
 ## İngiltere’de hukuk okumak için hangi üniversiteler?
 

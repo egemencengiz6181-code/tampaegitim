@@ -24,7 +24,7 @@
   "d": "2027-01-02"
  },
  "/yurtdisi-yuksek-lisans": {
-  "h": "ee56e8607aff6053",
+  "h": "0b8d6df6a6cce80c",
   "d": "2027-01-02"
  },
  "/work-and-study": {
@@ -32,8 +32,8 @@
   "d": "2026-12-16"
  },
  "/yurtdisi-dil-okullari/ingiltere": {
-  "h": "9054e5fd5306b180",
-  "d": "2026-12-16"
+  "h": "0e793d88d6e4fa89",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/amerika": {
   "h": "e3fc10a623a172a8",
@@ -248,7 +248,7 @@
   "d": "2027-01-02"
  },
  "/yurtdisi-yuksek-lisans/ingiltere": {
-  "h": "6a951fa2e02a8f74",
+  "h": "c161c07747e26481",
   "d": "2027-01-02"
  },
  "/yurtdisi-yuksek-lisans/amerika": {
@@ -332,28 +332,28 @@
   "d": "2026-11-16"
  },
  "/yurtdisi-dil-okullari/ingiltere/londra-dil-okullari": {
-  "h": "a1c071467332cc9e",
+  "h": "537b7a76bb8c15c4",
   "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/brighton-dil-okullari": {
-  "h": "31d25872fe0ab69d",
-  "d": "2026-12-16"
+  "h": "968837496a32ca3e",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/oxford-dil-okullari": {
-  "h": "25e02cfb6e1c30e8",
-  "d": "2026-12-16"
+  "h": "7dbe53183b69509f",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/cambridge-dil-okullari": {
-  "h": "f3830728d784b9b1",
-  "d": "2026-12-16"
+  "h": "6ac7d7ed87aaa35f",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/manchester-dil-okullari": {
-  "h": "184b1daa52fb0ece",
-  "d": "2026-12-16"
+  "h": "536b3695c40a39cf",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/bournemouth-dil-okullari": {
-  "h": "4f4252744dda9996",
-  "d": "2026-12-16"
+  "h": "1222432489e32269",
+  "d": "2027-01-02"
  },
  "/yurtdisi-dil-okullari/ingiltere/liverpool-dil-okullari": {
   "h": "615a88aecea5466d",
@@ -1708,40 +1708,16 @@
   "d": "2026-12-16"
  },
  "/ingiltere-dil-okullari-fiyat-listesi": {
-  "h": "2f06eb2bda6405d8",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/londra": {
-  "h": "fa175debccaa7e6f",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/brighton": {
-  "h": "b48ec2b5eff2daad",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/oxford": {
-  "h": "b37f621187778055",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/cambridge": {
-  "h": "819bb76db8e61e56",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/manchester": {
-  "h": "d300d014a607f396",
-  "d": "2026-12-16"
- },
- "/ingiltere-dil-okullari-fiyat-listesi/bournemouth": {
-  "h": "bfec09cd2ef98f14",
-  "d": "2026-12-16"
+  "h": "8586cc178a74ea1b",
+  "d": "2027-01-02"
  },
  "/malta-dil-okullari-fiyat-listesi": {
-  "h": "af4659290a811c46",
-  "d": "2026-12-16"
+  "h": "730d77c9d1399910",
+  "d": "2027-01-02"
  },
  "/irlanda-dil-okullari-fiyat-listesi": {
-  "h": "69bbf21e3d19e59f",
-  "d": "2026-12-16"
+  "h": "442174b7e131414c",
+  "d": "2027-01-02"
  },
  "/almanyadaki-ozel-universiteler": {
   "h": "e8e75b6666859a81",
@@ -2092,7 +2068,7 @@
   "d": "2026-11-16"
  },
  "/blog": {
-  "h": "13790604aa88893a",
+  "h": "e564c90337d8512d",
   "d": "2027-01-02"
  },
  "/blog/kategori/yaz-okulu": {
@@ -2108,7 +2084,7 @@
   "d": "2027-01-02"
  },
  "/blog/kategori/yuksek-lisans": {
-  "h": "0d4714a775b35618",
+  "h": "d782be989acfbde0",
   "d": "2027-01-02"
  },
  "/blog/kategori/lise": {
@@ -2224,7 +2200,7 @@
   "d": "2026-11-25"
  },
  "/blog/ingilterede-alan-disi-yuksek-lisans": {
-  "h": "254e75a51d7d9840",
+  "h": "f84d40c8b9e45b74",
   "d": "2026-11-18"
  },
  "/blog/ingilterede-bolum-secimi": {
@@ -2272,7 +2248,7 @@
   "d": "2026-11-03"
  },
  "/blog/ingilterede-burslu-universite": {
-  "h": "7c03364d51d0e1c6",
+  "h": "7644c4e04a857a61",
   "d": "2026-11-03"
  },
  "/blog/ingilterede-tip-okumak": {
@@ -2304,7 +2280,7 @@
   "d": "2026-10-28"
  },
  "/blog/ingilterede-yurt-disi-egitim-rehberi": {
-  "h": "ff7fe09fdb0704ca",
+  "h": "e33e4dd5d08270d1",
   "d": "2026-11-03"
  },
  "/blog/ingiltere-yaz-okulu-rehberi": {
@@ -2334,10 +2310,6 @@
  "/blog/ingilterede-universite-okumak": {
   "h": "9f14cd45f6fe624f",
   "d": "2026-11-10"
- },
- "/blog/ingilterede-yuksek-lisans": {
-  "h": "5d09a5509bb1beab",
-  "d": "2026-10-28"
  },
  "/blog/ingiltere-yaz-okulu-vize": {
   "h": "3c6b24247d3511e9",
@@ -2388,7 +2360,7 @@
   "d": "2026-10-28"
  },
  "/blog/almanyada-yazilim-yuksek-lisansi-mediadesign": {
-  "h": "a185bf966286148b",
+  "h": "43c876db0095364c",
   "d": "2026-11-03"
  },
  "/blog/work-and-study-yas-siniri-var-mi": {
@@ -2840,7 +2812,7 @@
   "d": "2026-12-06"
  },
  "/site-haritasi": {
-  "h": "c13043050c09bf4b",
+  "h": "5f16040c82752744",
   "d": "2027-01-02"
  },
  "/kvkk": {

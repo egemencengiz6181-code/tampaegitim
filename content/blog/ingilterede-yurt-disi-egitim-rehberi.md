@@ -57,8 +57,7 @@ Türkiye'deki lise diplomasıyla İngiltere'deki çoğu üniversiteye doğrudan 
 
 İngiltere'de ders ağırlıklı yüksek lisans programlarının çoğu 12 ay sürer; bu da hem harç hem yaşam gideri açısından iki yıllık programlara göre avantaj sağlar. Not ortalaması veya İngilizce puanı hedef programa yetmeyenler için pre-master programları köprü görevi görür.
 
-- Programlar ve kabul şartları: [İngiltere'de yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere)
-- GPA, IELTS ve burslar: [İngiltere'de yüksek lisans rehberi](/blog/ingilterede-yuksek-lisans)
+- Kabul şartları, GPA, IELTS, ücretler ve burslar: [İngiltere'de yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere)
 
 ## Türkiye'den ayrılamayanlar: online İngiliz diploması
 

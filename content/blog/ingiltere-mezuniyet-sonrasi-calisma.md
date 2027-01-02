@@ -103,4 +103,4 @@ Mezuniyet döneminde sponsor işverenden iş teklifi aldıysanız Student vizesi
 
 ## Planınızı mezuniyetten geriye doğru kuralım
 
-İngiltere’de iş deneyimi hedefiniz varsa, bölüm ve şehir seçimini bu hedefe göre yapmak 18 ayın verimini doğrudan etkiler. Ücretsiz ön görüşmede [İngiltere’de 1 yıllık yüksek lisans](/blog/ingilterede-yuksek-lisans) veya lisans seçeneklerinizi kariyer planınızla birlikte değerlendirelim. İzmir’deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).
+İngiltere’de iş deneyimi hedefiniz varsa, bölüm ve şehir seçimini bu hedefe göre yapmak 18 ayın verimini doğrudan etkiler. Ücretsiz ön görüşmede [İngiltere’de 1 yıllık yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere) veya lisans seçeneklerinizi kariyer planınızla birlikte değerlendirelim. İzmir’deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

@@ -10,7 +10,7 @@ Bu yazıda altı İngiliz üniversitesinin yayımladığı geçiş kurallarını
 - **Birinci sınıftan başlamak:** Bölüm değiştirenler ya da dersleri örtüşmeyenler için. Üniversitede okumuş olmanız başvurunuzu güçlendirir.
 - **Üçüncü sınıfa geçiş:** Neredeyse hiç yok. Queen Mary, King's College London, Sussex ve Loughborough son sınıfa geçişi açıkça kabul etmiyor.
 
-Türkiye'de üç yıl okumuş bir öğrenci de İngiltere'de çoğunlukla en fazla ikinci sınıftan başlayabilir. İngiltere'de lisans üç yıl sürdüğü için önünde iki yıl kalır. Üçüncü sınıfı bitirmiş biri için bu hesabı baştan yapmak gerekir. Çoğu zaman Türkiye'de mezun olup [İngiltere'de bir yıllık yüksek lisans](/blog/ingilterede-yuksek-lisans) yapmak hem daha kısa hem daha ucuzdur.
+Türkiye'de üç yıl okumuş bir öğrenci de İngiltere'de çoğunlukla en fazla ikinci sınıftan başlayabilir. İngiltere'de lisans üç yıl sürdüğü için önünde iki yıl kalır. Üçüncü sınıfı bitirmiş biri için bu hesabı baştan yapmak gerekir. Çoğu zaman Türkiye'de mezun olup [İngiltere'de bir yıllık yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere) yapmak hem daha kısa hem daha ucuzdur.
 
 ## Üniversitelere göre geçiş şartları
 

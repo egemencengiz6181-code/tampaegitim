@@ -62,7 +62,7 @@ Imperial, UCL veya LSE gibi en seçici üniversitelerde otomatik not bursu genel
 
 - **YLSY:** Milli Eğitim Bakanlığı’nın YLSY programı, adından da anlaşılacağı gibi lisansüstü (yüksek lisans ve doktora) öğrenim içindir. Lisans düzeyinde İngiltere’ye öğrenci göndermez.
 - **Öğrenim kredisi:** İngiltere’nin öğrenim kredisi sistemi (Student Finance) uyruk ve İngiltere’de ikamet şartına bağlıdır; Türkiye’den gelen uluslararası öğrenciler bu kredilerden yararlanamaz. Bütçenin tamamını aile kaynağıyla planlamak gerekir.
-- **Yüksek lisans bursları:** Chevening ve GREAT Scholarships gibi bilinen İngiltere bursları yüksek lisans içindir, lisansta geçerli değildir. Ayrıntılar: [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans).
+- **Yüksek lisans bursları:** Chevening ve GREAT Scholarships gibi bilinen İngiltere bursları yüksek lisans içindir, lisansta geçerli değildir. Ayrıntılar: [İngiltere yüksek lisans bursları](/yurtdisi-yuksek-lisans/ingiltere).
 
 Tüm ülkelerdeki burs türlerine genel bakış için [yurt dışı burs rehberi](/bilgi-bankasi/yurtdisi-burs-rehberi) sayfamıza bakabilirsiniz.
 

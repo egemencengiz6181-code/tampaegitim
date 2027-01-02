@@ -39,12 +39,6 @@ Liste: src/data/redirects.ts. Search Console > Dizin oluşturma > Sayfalar > "Bu
 ## Fiyat listeleri (16 Aralık 2026)
 
 - [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/londra
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/brighton
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/oxford
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/cambridge
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/manchester
-- [ ] https://www.tampaegitim.com.tr/ingiltere-dil-okullari-fiyat-listesi/bournemouth
 - [ ] https://www.tampaegitim.com.tr/malta-dil-okullari-fiyat-listesi
 - [ ] https://www.tampaegitim.com.tr/irlanda-dil-okullari-fiyat-listesi
 
@@ -109,7 +103,6 @@ Liste: src/data/redirects.ts. Search Console > Dizin oluşturma > Sayfalar > "Bu
 ## 5. gün
 
 - [ ] https://www.tampaegitim.com.tr/blog/ingilterede-universite-okumak
-- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-yuksek-lisans
 - [ ] https://www.tampaegitim.com.tr/blog/ingiltere-yaz-okulu-vize
 - [ ] https://www.tampaegitim.com.tr/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis
 - [ ] https://www.tampaegitim.com.tr/blog/ingiltere-yaz-okulu-kayit-takvimi

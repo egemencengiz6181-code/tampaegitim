@@ -44,4 +44,13 @@ export const redirects: Record<string, string> = {
   '/dil-okulu': '/yurtdisi-dil-okullari',
   '/yurtdisi-egitim-danismanligi': '/hizmetler/egitim-danismanligi',
   '/izmir': '/izmir-yurt-disi-egitim',
+  // 2027-01-02 (G1, G2): içeriği ana sayfaya / şehir sayfasına taşınan adresler ve eski yazım
+  '/blog/ingilterede-yuksek-lisans': '/yurtdisi-yuksek-lisans/ingiltere',
+  '/ingiltere-dil-okullari-fiyat-listesi/londra': '/yurtdisi-dil-okullari/ingiltere/londra-dil-okullari',
+  '/ingiltere-dil-okullari-fiyat-listesi/brighton': '/yurtdisi-dil-okullari/ingiltere/brighton-dil-okullari',
+  '/ingiltere-dil-okullari-fiyat-listesi/oxford': '/yurtdisi-dil-okullari/ingiltere/oxford-dil-okullari',
+  '/ingiltere-dil-okullari-fiyat-listesi/cambridge': '/yurtdisi-dil-okullari/ingiltere/cambridge-dil-okullari',
+  '/ingiltere-dil-okullari-fiyat-listesi/manchester': '/yurtdisi-dil-okullari/ingiltere/manchester-dil-okullari',
+  '/ingiltere-dil-okullari-fiyat-listesi/bournemouth': '/yurtdisi-dil-okullari/ingiltere/bournemouth-dil-okullari',
+  '/lisansprogramlari/ingiltere': '/lisans-programlari/ingiltere',
 }
