@@ -134,7 +134,7 @@ export function UpvHub() {
               <div className="upvpath__img"><img {...cardImg('/img/upv/hazirlik-ogrenci.jpg')} alt="" loading="lazy" width="480" height="320" /></div>
               <span className="upvpath__tag">İspanyolcanız B2 değilse</span>
               <h3>İspanyolca Hazırlık Programı</h3>
-              <p>Gandia kampüsünde B1’den B2’ye. Program ücreti 9.500 €; 31 Aralık 2026’ya kadar tam ödemede %25 burs.</p>
+              <p>Gandia kampüsünde B1’den B2’ye. Program ücreti 9.500 €, kayıt ücreti 500 €.</p>
               <span className="textlink">Ayrıntılar <Icon name="arrow" size={15} /></span>
             </Link>
             <Link to={upvPaths.pce} className="upvpath">
@@ -230,10 +230,10 @@ export function UpvHub() {
 /* ---------- İspanyolca hazırlık ---------- */
 export function UpvFoundation() {
   const path = upvPaths.foundation
-  const desc = 'UPV İspanyolca hazırlık programı (B1–B2), Gandia kampüsü: 9.500 € program ücreti, 31 Aralık 2026’ya kadar %25 burs, tüm ek ücretler ve sonrası.'
+  const desc = 'UPV İspanyolca hazırlık programı (B1–B2), Gandia kampüsü: 9.500 € program ve 500 € kayıt ücreti, konaklama depozitosu, diğer giderler ve sonrası.'
   return (
     <>
-      <Seo title="UPV İspanyolca Hazırlık Programı 2027: Ücret, Burs" description={desc} path={path} image="/img/upv/hazirlik-ogrenci.jpg" jsonLd={courseLd(path, 'UPV İspanyolca Dil ve Kültür Hazırlık Kursu (B1–B2)', desc, {
+      <Seo title="UPV İspanyolca Hazırlık Programı 2027: Ücretler" description={desc} path={path} image="/img/upv/hazirlik-ogrenci.jpg" jsonLd={courseLd(path, 'UPV İspanyolca Dil ve Kültür Hazırlık Kursu (B1–B2)', desc, {
         offers: { '@type': 'Offer', price: '9500', priceCurrency: 'EUR', category: 'Program ücreti' },
         hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'onsite', location: { '@type': 'Place', name: 'UPV Gandia Kampüsü', address: { '@type': 'PostalAddress', addressLocality: 'Gandia', addressCountry: 'ES' } } },
         inLanguage: 'es',
@@ -277,7 +277,7 @@ export function UpvFoundation() {
               </tbody>
             </table>
           </div>
-          <p className="note"><Icon name="bolt" size={16} /><span>Burslar yalnızca kendi bütçesiyle okuyan (self-funded) öğrenciler içindir. Erken ödeme bursunun yanında güçlü akademik geçmişe (CV) sahip öğrenciler için de talep üzerine burs değerlendirilir.</span></p>
+          <p className="note"><Icon name="bolt" size={16} /><span>Burslar yalnızca kendi bütçesiyle okuyan (self-funded) öğrenciler içindir. Güncel burs ve erken ödeme koşulları için bize sorun. Güçlü akademik geçmişe (CV) sahip öğrenciler için de talep üzerine burs değerlendirilir.</span></p>
         </div>
       </section>
 
@@ -317,7 +317,7 @@ export function UpvFoundation() {
         <p className="note"><Icon name="bolt" size={16} /><span>Vize, homologación ve PCE kurallarının ayrıntıları için <Link to="/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis">İspanya’da foundation ile üniversiteye geçiş</Link> rehberimizi okuyun.</span></p>
         <Sources links={[{ label: 'UPV', href: 'https://www.upv.es' }]} />
       </FaqForm>
-      <CtaBand title="2027 hazırlık dönemi için %25 erken ödeme bursunu kaçırmayın." />
+      <CtaBand title="2027 hazırlık dönemini birlikte planlayalım." />
     </>
   )
 }

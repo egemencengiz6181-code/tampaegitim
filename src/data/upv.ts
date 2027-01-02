@@ -57,7 +57,6 @@ export const foundationFacts = [
   { label: 'Hedef seviye', value: 'B2 İspanyolca (SIELE ile belgelenir)' },
   { label: 'Sonrası', value: 'UPV’de lisans veya yüksek lisans' },
   { label: 'Program ücreti', value: '9.500 €' },
-  { label: 'Erken ödeme bursu', value: '31 Aralık 2026’ya kadar tam ödemede %25' },
 ]
 
 export const foundationSteps = [
@@ -72,7 +71,6 @@ export type FeeRow = { label: string; amount: string; note: string }
 export const foundationFees: FeeRow[] = [
   { label: 'Kayıt ücreti', amount: '500 €', note: 'İade edilmez.' },
   { label: 'Program (eğitim) ücreti', amount: '9.500 €', note: 'Ödeme takvimi ve iade koşullarına tabidir.' },
-  { label: 'Erken ödeme bursu', amount: '%25 indirim (7.125 €)', note: 'Program ücretinin tamamı 31 Aralık 2026’ya kadar ödenirse eğitim ücretine uygulanır.' },
   { label: 'Konaklama depozitosu', amount: 'Yurt 1.000 € · Paylaşımlı daire 500 €', note: 'Ödeme takvimi ve iade koşullarına tabidir.' },
   { label: 'Konaklama ücreti', amount: 'Daha sonra açıklanacak', note: 'Konaklama tipine göre belirlenir.' },
   { label: 'Noter ve vasilik (18 yaş altı)', amount: '75 € + haftalık 35 €', note: 'Noter ücreti ve Eylül’den öğrenci 18 yaşına girene kadar haftalık vasilik ücreti. İade edilmez.' },
@@ -96,7 +94,7 @@ export const foundationMasters = [
 export const foundationFaqs: Faq[] = [
   { q: 'UPV İspanyolca hazırlık programına kimler katılabilir?', a: 'Lise mezunu olup UPV’de lisans okumak isteyen öğrenciler ile lisans mezunu olup UPV’de yüksek lisans yapmak isteyenler katılabilir. Yüksek lisans adaylarının önce yüksek lisans programına başvurup kabul alması, ardından hazırlık programına başlaması gerekir.' },
   { q: 'Programa başlamak için İspanyolca bilmek gerekir mi?', a: 'Program B1 ve B2 seviyelerini kapsar. Başlangıç seviyeniz düşükse, hazırlıktan önce kısa bir İspanyolca kursuyla temel atmanızı öneririz. Seviyenizi ücretsiz ön görüşmede birlikte değerlendiriyoruz.' },
-  { q: 'Hazırlık programı ücreti ne kadar, burs var mı?', a: 'Program ücreti 9.500 €, kayıt ücreti 500 €’dur. Program ücretinin tamamını 31 Aralık 2026’ya kadar ödeyen öğrencilere eğitim ücretinde %25 indirim uygulanır; ücret 7.125 €’ya düşer. Burslar yalnızca kendi bütçesiyle okuyan (self-funded) öğrenciler içindir.' },
+  { q: 'Hazırlık programı ücreti ne kadar, burs var mı?', a: 'Program ücreti 9.500 €, kayıt ücreti 500 €’dur. Güncel burs ve erken ödeme koşulları için bize sorun. Burslar yalnızca kendi bütçesiyle okuyan (self-funded) öğrenciler içindir.' },
   { q: 'Hazırlık bitince UPV’de hangi bölümleri okuyabilirim?', a: 'Program sonunda yapılan seviye sınavında B2’yi belgeleyen öğrenciler; İşletme, Çevre Bilimleri, İnteraktif Teknolojiler, Telekomünikasyon Ses ve Görüntü Mühendisliği, Geomatik ve Harita Mühendisliği, Orman ve Çevre Mühendisliği ile Kimya ve Tekstil Mühendisliği çift diploma programlarına başvurabilir.' },
   { q: '18 yaşından küçükler katılabilir mi?', a: 'Evet. 18 yaş altı öğrenciler için noter onaylı vasilik düzenlemesi yapılır: 75 € noter ücreti ve Eylül’den öğrenci 18 yaşına girene kadar haftalık 35 € vasilik ücreti alınır.' },
   { q: 'Konaklama nasıl ayarlanıyor?', a: 'Yurt veya paylaşımlı daire seçenekleri vardır. Yer ayırtmak için yurtta 1.000 €, paylaşımlı dairede 500 € depozito alınır. Konaklama ücretleri dönem yaklaştığında açıklanır; seçimi sizinle birlikte yapıyoruz.' },
@@ -340,7 +338,7 @@ export const upvHubFaqs: Faq[] = [
   { q: 'Valensiya Politeknik Üniversitesi (UPV) devlet üniversitesi mi?', a: 'Evet. UPV, Valensiya, Gandia ve Alcoy’da üç kampüsü olan bir İspanyol devlet üniversitesidir. Bu yüzden lisans ücretleri özel üniversitelere göre çok daha düşüktür: yıllık yaklaşık 1.535–2.081 €.' },
   { q: 'Türkiye’den UPV’ye nasıl girilir?', a: 'İspanyolca B2’niz varsa lise diplomanızın denkliği (homologación) ve UNEDasiss akreditasyonuyla doğrudan başvurabilir, puanınızı yükseltmek için PCE kursuna katılabilirsiniz. B2’niz yoksa UPV İspanyolca hazırlık programıyla başlarsınız. İngilizce yüksek lisanslar için lisans diploması ve İngilizce yeterlilik yeterlidir.' },
   { q: 'YKS şartı var mı?', a: 'Hayır. İspanya’da kabul YKS ile değil; lise diploması denkliği, UNEDasiss notu ve isteğe bağlı PCE sınavlarıyla yapılır.' },
-  { q: 'UPV’de toplam bütçe ne kadar tutar?', a: 'Lisans eğitim ücreti dört yılda 6.139–11.705 € arasındadır. Hazırlık yılı için 500 € kayıt ve 9.500 € program ücreti (erken ödemede %25 indirim) eklenir. Yaşam giderleri Valensiya’da paylaşımlı dairede aylık yaklaşık 735–1.180 €’dur; Gandia ve Alcoy genellikle daha uygundur.' },
+  { q: 'UPV’de toplam bütçe ne kadar tutar?', a: 'Lisans eğitim ücreti dört yılda 6.139–11.705 € arasındadır. Hazırlık yılı için 500 € kayıt ve 9.500 € program ücreti eklenir. Yaşam giderleri Valensiya’da paylaşımlı dairede aylık yaklaşık 735–1.180 €’dur; Gandia ve Alcoy genellikle daha uygundur.' },
   { q: 'Tampa’nın UPV sürecindeki rolü nedir?', a: 'Program seçimi, başvuru, belgelerin apostil ve tercümesi, homologación, öğrenci vizesi ve konaklama süreçlerinde sizi Türkiye’den yönlendiriyor ve dosyanızı baştan sona takip ediyoruz.' },
 ]
 
