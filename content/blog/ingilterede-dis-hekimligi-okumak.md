@@ -27,7 +27,7 @@ Bristol farklı: Üniversitenin 2027-28 Türkiye rehberi, BDS dahil lisans progr
 
 Okulda IB okuyorsanız bu kapılar kendiliğinden açılır. Normal lise programındaysanız seçenekler A-Level'a geçmek, bir yıl Bristol'ün diş hekimliği hazırlık programını okumak ya da bir hazırlık yıllı programa girmek. Hangi yolun daha uygun olduğunu notlarınıza göre konuşmak için [İngiltere'de foundation programı](/blog/ingilterede-foundation-programi) yazısı iyi bir başlangıç.
 
-## Kabul şartları ve 2027/28 ücretleri
+## İngiltere'de diş hekimliği okumak: kabul şartları ve 2027/28 ücretleri
 
 | Üniversite | A-Level / IB | IELTS (bant) | Uluslararası ücret |
 |---|---|---|---|

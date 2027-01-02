@@ -52,7 +52,7 @@ Kabul komisyonları “insanları anlamayı her zaman sevdim” gibi genel ifade
 
 Yeni üç sorulu format için: [personal statement nasıl yazılır?](/bilgi-bankasi/personal-statement-nasil-yazilir)
 
-## Hangi üniversiteler?
+## İngiltere’de psikoloji okumak için hangi üniversiteler?
 
 Psikolojide güçlü üniversiteler arasında Oxford, Cambridge, UCL, King’s College London, Edinburgh, Bath, Bristol, Exeter, Manchester ve York sayılabilir. Ancak doğru üniversite yalnızca sıralamaya göre seçilmemelidir. BPS akreditasyonu, üçüncü yıldaki seçmeli dersler, araştırma projesi olanakları, staj yılı seçeneği ve giriş şartlarınıza uygunluk da en az sıralama kadar önemlidir. Genel tablo için [İngiltere’nin en iyi üniversiteleri](/blog/ingilterenin-en-iyi-universiteleri) yazımıza bakabilirsiniz.
 
@@ -67,6 +67,8 @@ Evet. Farklı bir alanda lisans mezunu olanlar için İngiltere’de BPS akredit
 - **“Psikoloji sözel bir bölüm”:** İngiltere’de psikoloji, istatistik ve araştırma yöntemleri ağırlıklı bilimsel bir bölümdür.
 - **“Lisanstan sonra terapist olurum”:** Lisans tek başına terapi yapma yetkisi vermez. Klinik alanda çalışmak için ek eğitim gerekir.
 - **“Her psikoloji programı aynı”:** BPS akreditasyonu, seçmeli dersler ve araştırma olanakları programdan programa ciddi farklılık gösterir.
+
+**Resmi kaynaklar:** [British Psychological Society](https://www.bps.org.uk/), [Discover Uni bölüm verileri](https://discoveruni.gov.uk/), [YÖK denklik](https://denklik.yok.gov.tr/tr)
 
 ## Psikoloji başvurusunu birlikte planlayalım
 

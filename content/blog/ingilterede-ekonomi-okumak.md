@@ -2,7 +2,7 @@
 
 Bu yazıda 2027 girişi için sekiz üniversitenin ücretlerini ve şartlarını, Türk lise diplomasıyla hangi okullara doğrudan başvurulabileceğini, TMUA'yı ve mezuniyet sonrası maaşları anlatıyoruz. Bilgileri Aralık 2026'da üniversitelerin, UCAS'ın ve gov.uk'in sayfalarından derledik.
 
-> **Takvim notu:** Ekonomi için UCAS'ta eşit değerlendirme son tarihi 13 Ocak 2027, İngiltere saatiyle 18.00. TMUA'nın Ocak 2027 oturumu 4–8 Ocak arasında yapılacak. Bu oturum için kayıt 21 Aralık 2026, 18.00'de (İngiltere saati) kapanıyor.
+> **Takvim notu:** Ekonomi için UCAS'ta eşit değerlendirme son tarihi 13 Ocak 2027, İngiltere saatiyle 18.00. TMUA'nın Ocak 2027 oturumu 4–8 Ocak arasında. Bu oturumun kaydı 21 Aralık 2026'da kapandı. Kaydınız yoksa 2027 için TMUA istemeyen okullara yönelin.
 
 ## Ekonomi ile işletme arasındaki fark
 
@@ -17,7 +17,7 @@ Program adları da biraz kafa karıştırıyor:
 
 İşletme yönündeki seçenekler için [İngiltere'de işletme okumak](/blog/ingilterede-isletme-okumak) yazısına bakabilirsiniz. Siyaset daha çok ilginizi çekiyorsa [İngiltere'de uluslararası ilişkiler okumak](/blog/ingilterede-uluslararasi-iliskiler-okumak) yazısını okuyun.
 
-## 2027 girişi için ücretler ve şartlar
+## İngiltere'de ekonomi okumak: 2027 ücretleri ve şartlar
 
 | Üniversite | Yıllık uluslararası ücret | A-Level teklifi | TMUA | IELTS (bant) |
 |---|---|---|---|---|
@@ -75,4 +75,4 @@ Mezuniyet sonrası vize için [gov.uk](https://www.gov.uk/graduate-visa) 1 Ocak 
 
 ## Ekonomi başvurunuzu birlikte planlayalım
 
-13 Ocak'a kadar zaman az. Matematik notunuzu ve diplomanızı getirin. Hangi okullara doğrudan başvurabileceğinizi, TMUA'ya girmeye değip değmeyeceğini ve kişisel beyanınızı birlikte çıkaralım. İzmir'deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).
+13 Ocak'a kadar zaman az. Matematik notunuzu ve diplomanızı getirin. Hangi okullara doğrudan başvurabileceğinizi, TMUA istemeyen seçenekleri ve kişisel beyanınızı birlikte çıkaralım. İzmir'deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

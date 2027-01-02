@@ -1,0 +1,50 @@
+{
+  "slug": "londrada-universite-okumak",
+  "title": "Londra’da Üniversite Okumak: Ücretler, Şartlar ve Yurtlar",
+  "metaTitle": "Londra’da Üniversite Okumak 2027: Ücret, Şart ve Yurt",
+  "description": "Londra’da üniversite okumak ne kadar? Altı üniversitenin harcı, Türk lise diplomasını kabul eden okullar, haftalık yurt kirası, ulaşım ve vize parası.",
+  "category": "Üniversite",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "image": "/img/blog/londra-universite.jpg",
+  "imageAlt": "Bir parkta çimlerde oturan insanlar ve arkada Londra’nın gökdelenleri",
+  "focusKeyword": "londra'da üniversite okumak",
+  "keywords": [
+    "londra'da üniversite okumak",
+    "londra üniversiteleri",
+    "londra üniversite ücretleri",
+    "londra'da üniversite şartları",
+    "londra öğrenci yurtları"
+  ],
+  "countries": [
+    "ingiltere"
+  ],
+  "programs": [
+    "lisans"
+  ],
+  "faqs": [
+    {
+      "q": "Londra’da üniversite okumak ne kadar?",
+      "a": "Uluslararası öğrenci için yıllık lisans harcı örnek bölümlerde yaklaşık 17.200 £ (Middlesex) ile 42.900 £ (King’s College London) arasında. Vize hesabında buna 9 ay için 14.130 £ yaşam gideri ekleniyor."
+    },
+    {
+      "q": "Türk lise diplomasıyla Londra’da üniversiteye girilir mi?",
+      "a": "Bazı okullara evet. Westminster %60–70 ortalamayla doğrudan kabul ediyor. Queen Mary yalnızca listesindeki liselerden alıyor. LSE ve Middlesex gibi okullarda çoğu öğrenciye foundation ya da eşdeğer bir yıl gerekiyor."
+    },
+    {
+      "q": "Londra’da öğrenci yurdu haftalık kaç sterlin?",
+      "a": "2026/27’de üniversite yurtlarında tek kişilik oda haftalık yaklaşık 177 £’dan başlıyor. King’s ve University of London yurtlarında 259–456 £ arası yaygın. Sözleşmeler 38–40 hafta sürüyor."
+    },
+    {
+      "q": "Londra’da okurken çalışabilir miyim?",
+      "a": "Student vizesindeki lisans öğrencileri dönem içinde haftada 20 saate kadar, tatillerde tam zamanlı çalışabilir. Foundation gibi lisans altı programlarda sınır haftada 10 saattir."
+    },
+    {
+      "q": "Londra’daki üniversitelere 2027 için son başvuru ne zaman?",
+      "a": "Çoğu bölümde UCAS eşit değerlendirme tarihi 13 Ocak 2027, İngiltere saatiyle 18.00. Yer kalan bölümlere 30 Haziran 2027’ye kadar başvurulabiliyor."
+    }
+  ],
+  "draft": false,
+  "readMin": 5,
+  "words": 995
+}

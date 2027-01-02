@@ -64,6 +64,10 @@ Sınıfta öğretmenler her şehirde standart İngilizce kullanır; fark ders d�
 
 Okul türü, akreditasyon ve sınıf mevcudu gibi şehirden bağımsız kriterler için [dil okulu nasıl seçilir](/bilgi-bankasi/dil-okulu-secimi) rehberimize, tüm seçenekler için [İngiltere dil okulları](/yurtdisi-dil-okullari/ingiltere) sayfamıza göz atabilirsiniz.
 
+Uzun kalacaksanız şehir kadar süre de önemli: [İngiltere’de 6 ay dil okulu](/blog/ingilterede-6-ay-dil-okulu).
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: Short-term Study vizesi](https://www.gov.uk/visa-to-study-english), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
+
 ## Şehri birlikte seçelim
 
 Hedefinizi, bütçenizi ve kalacağınız süreyi ön görüşmede konuşup size uygun iki üç şehri ve okulu yazılı olarak karşılaştırıyoruz. [Ücretsiz ön görüşme için başvurun](/basvuru) ya da Karşıyaka'daki [İzmir ofisimize](/izmir-yurt-disi-egitim) uğrayın.

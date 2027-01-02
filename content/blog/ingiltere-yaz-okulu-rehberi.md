@@ -11,6 +11,12 @@ Yaz okulu, ilk yurt dışı deneyimi için en güvenli başlangıçlardan biridi
 - **15–17 yaş:** Daha fazla bağımsızlık; şehir merkezlerinde kampüsler, akademik İngilizce, liderlik ve sınav hazırlık seçenekleri.
 - **18 yaş ve üzeri:** Yaz okulu yerine yetişkin [dil okulu programları](/yurtdisi-dil-okullari/ingiltere) veya [Her Şey Dahil Londra paketi](/her-sey-dahil-paketler/londra) tercih edilir.
 
+| Yaş | Uygun süre | Konaklama | Öncelik |
+|---|---|---|---|
+| 7–11 | 1–2 hafta | Kapalı kampüs, yaş grubuna özel yatakhane | Gözetmen oranı, alışma |
+| 12–14 | 2–3 hafta | Kampüs yurdu | Ders ve etkinlik dengesi |
+| 15–17 | 3–4 hafta | Kampüs yurdu veya aile yanı | Akademik İngilizce, sınav hazırlığı |
+
 ## Küçük yaştaki çocuklar için (7–12 yaş)
 
 Bu yaş grubunda en önemli kriter, çocuğun aileden ayrı kalmaya hazır olup olmadığıdır. Daha önce izci kampına veya yatılı bir okul gezisine katılmış çocuklar genellikle daha kolay uyum sağlar. Küçük yaş programlarını farklı kılanlar:
@@ -35,15 +41,25 @@ Londra kampüsleri şehrin enerjisini ve müzelerini sunar; Oxford ve Cambridge 
 
 Şehir seçimine dair ayrıntılı karşılaştırmalar için [Londra yaz okulları](/blog/londra-yaz-okullari) ve [Oxford ve Cambridge yaz okulları](/blog/oxford-cambridge-yaz-okulu) yazılarımıza göz atabilirsiniz.
 
+Sahil kasabaları için [Brighton yaz okulu](/blog/brighton-yaz-okulu), spora ağırlık verenler için [İngiltere spor yaz okulu](/blog/ingiltere-spor-yaz-okulu), üniversite deneyimi arayan liseliler için [İngiltere üniversite yaz okulları](/blog/ingiltere-universite-yaz-okullari) yazılarımız var. Ülkeden emin değilseniz [İngiltere, Malta ve İrlanda karşılaştırmasıyla](/blog/yaz-okulu-ingiltere-mi-malta-mi-irlanda-mi) başlayın.
+
 ## Güvenlik ve iletişim
 
 Önerdiğimiz İngiltere yaz okullarında belirli sayıda öğrenciye bir grup lideri düşer; kampüs girişleri kontrol edilir, gece yoklamaları yapılır ve acil durumlar için 7/24 ulaşılabilen bir telefon hattı bulunur. Velilerin en çok merak ettiği bu konuyu [yaz okullarında program güvenliği](/bilgi-bankasi/yaz-okulu-guvenlik) rehberimizde detaylandırdık.
+
+## İngiltere yaz okulu ne kadar tutar?
+
+Okulların yayımladığı listelere göre 2 haftalık yatılı bir İngiltere yaz okulu yaklaşık **1.750 £ ile 4.350 £** arasında. Aradaki farkı şehir, kampüs türü ve fiyata nelerin dahil olduğu belirliyor. Örneğin Bournemouth’ta aile yanı konaklamalı bir program haftalık 878 £’dan başlarken, Londra’da 15–18 yaş için 2 haftalık bir program 4.330 £.
+
+İki teklifi karşılaştırırken transferin, gezilerin, sigortanın ve kayıt ücretinin dahil olup olmadığını sorun. Uçak bileti ve vize ücreti genellikle ayrıdır. Okul okul liste için [İngiltere yaz okulu fiyatları](/blog/ingiltere-yaz-okulu-fiyatlari) yazımıza bakın.
 
 ## Başvuru takvimi ve vize
 
 İngiltere yaz okulları haziran sonundan ağustos sonuna kadar sürer. Popüler kampüsler ocak – mart arasında dolmaya başlar; vize süreci de düşünüldüğünde en geç nisan ayında kaydın tamamlanmasını öneriyoruz. Ayrıntılı takvim için [2027 kayıt takvimi](/blog/ingiltere-yaz-okulu-kayit-takvimi) yazımızı okuyabilirsiniz.
 
 Türk vatandaşı öğrenciler İngiltere’ye yaz okulu için ziyaretçi vizesiyle gider. 18 yaş altı başvurularda veli izni ve finansal belgeler kritik önemdedir; tüm adımları [İngiltere yaz okulu vize rehberimizde](/blog/ingiltere-yaz-okulu-vize) bulabilirsiniz.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
 
 ## Tampa ile İngiltere yaz okulu süreci
 

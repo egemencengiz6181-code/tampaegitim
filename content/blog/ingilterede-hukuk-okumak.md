@@ -34,11 +34,12 @@ LNAT isteyen üniversiteler arasında **Oxford, Cambridge, LSE, UCL, King’s Co
 |---|---|
 | LNAT kaydı ve sınav randevusu | 1 Ağustos 2026’da açıldı |
 | Oxford ve Cambridge: LNAT son sınav tarihi | 15 Ekim 2026 (geçti) |
-| KCL, LSE ve UCL: LNAT son sınav tarihi | 31 Aralık 2026 |
+| KCL, LSE ve UCL: LNAT son sınav tarihi | 31 Aralık 2026 (geçti) |
 | UCAS eşit değerlendirme son tarihi | 13 Ocak 2027, 18.00 (İngiltere saati) |
+| LNAT isteyen diğer üniversiteler: kayıt ve randevu için son gün | 20 Ocak 2027’den önce |
 | LNAT isteyen diğer üniversiteler: son sınav tarihi | 25 Ocak 2027 (Bristol ve Durham gibi bazı üniversitelerin tarihleri farklıdır) |
 
-Bu yazının yayımlandığı tarihte (Kasım 2026 sonu) 2027 girişi için LNAT’a hâlâ yetişmek mümkün. Ancak aralık ve ocak aylarında randevular hızla dolduğu için sınavı **en geç aralık başında** planlamanızı öneririz. Kesin tarihler için hem LNAT’ın resmi tarih sayfasını hem de başvurduğunuz üniversitenin hukuk sayfasını kontrol edin. UCAS süreci adım adım: [İngiltere üniversite başvurusu](/blog/ingiltere-universite-basvurusu)
+2027 girişi için Oxford, Cambridge, KCL, LSE ve UCL’nin LNAT tarihleri geçti. Diğer LNAT üniversitelerine hâlâ yetişebilirsiniz, ancak ocak randevuları hızla dolar. Randevunuzu **hemen** alın. LNAT’a girmediyseniz LNAT istemeyen hukuk fakültelerine de başvurabilirsiniz. Kesin tarihler için hem LNAT’ın resmi tarih sayfasını hem de başvurduğunuz üniversitenin hukuk sayfasını kontrol edin. UCAS süreci adım adım: [İngiltere üniversite başvurusu](/blog/ingiltere-universite-basvurusu)
 
 ## Kişisel beyanda hukuk ilgisini nasıl gösterirsiniz?
 
@@ -72,7 +73,7 @@ Kurallar zaman zaman değiştiği için, İngiltere’de hukuk okumaya karar ver
 
 Türkiye’de avukatlık hedefi olmayan; uluslararası hukuk, şirket hukuku, uyum (compliance), uluslararası kuruluşlar veya akademi düşünen öğrenciler için İngiliz hukuk eğitimi çok güçlü bir temel sunar. LLB’nin ardından LLM (hukuk yüksek lisansı) ile uzmanlaşmak da yaygın bir yoldur: [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans)
 
-## Hangi üniversiteler?
+## İngiltere’de hukuk okumak için hangi üniversiteler?
 
 Hukukta güçlü üniversiteler arasında Oxford, Cambridge, LSE, UCL, King’s College London, Durham, Bristol, Nottingham, Warwick ve Edinburgh sayılabilir. Doğru seçim için sıralamanın yanında LNAT şartı, giriş notları, moot ve hukuk kliniği olanakları, şehrin hukuk sektörüyle bağlantısı ve yaşam maliyeti de değerlendirilmelidir. Çözüm ortaklarımızdan [Queen Mary University of London](/universiteler/ingiltere/queen-mary-university-of-london) ve [University of Liverpool](/universiteler/ingiltere/university-of-liverpool) güçlü hukuk fakülteleriyle öne çıkar. Genel tablo için [İngiltere’nin en iyi üniversiteleri](/blog/ingilterenin-en-iyi-universiteleri) yazımıza bakabilirsiniz.
 
@@ -81,6 +82,8 @@ Hukukta güçlü üniversiteler arasında Oxford, Cambridge, LSE, UCL, King’s 
 - **“İngiltere’den hukuk diploması alınca Türkiye’de doğrudan avukat olurum”:** Hayır. YKS şartı, seviye tespit sınavı veya eksik dersler ve staj süreci vardır.
 - **“LNAT’a çalışılmaz”:** Bilgi sınavı değildir ama soru tipine alışmak ve süreli deneme yazma pratiği yapmak sonucu belirgin şekilde etkiler.
 - **“Hukuk için IELTS 6.5 yeter”:** Hukuk programlarının çoğu 7.0 ve üzeri ister. İngilizce, hukuk eğitiminin ana aracıdır.
+
+**Resmi kaynaklar:** [LNAT tarihleri](https://lnat.ac.uk/registration/dates-and-deadlines/), [SRA: SQE sınavı](https://www.sra.org.uk/become-solicitor/sqe/), [YÖK denklik](https://denklik.yok.gov.tr/tr)
 
 ## Hukuk başvurunuzu birlikte planlayalım
 

@@ -48,7 +48,7 @@ Kabul komisyonları “kendi şirketimi kurmak istiyorum” gibi genel cümleler
 
 Yeni üç sorulu format için: [personal statement nasıl yazılır?](/bilgi-bankasi/personal-statement-nasil-yazilir)
 
-## Hangi üniversiteler?
+## İngiltere’de işletme okumak için hangi üniversiteler?
 
 İşletmede güçlü üniversiteler arasında LSE, Warwick, Bath, UCL, King’s College London, Manchester, Leeds, Lancaster, Durham ve Exeter sayılabilir. Ancak doğru üniversite yalnızca sıralamaya göre seçilmemelidir. Programın içeriği, staj yılı seçeneği, şehrin iş olanakları, akreditasyonlar ve giriş şartlarınıza uygunluk da en az sıralama kadar önemlidir.
 
@@ -69,6 +69,8 @@ Türkiye’ye dönmeyi düşünenler için İngiltere’den alınan lisans diplo
 - **“İşletme kolay bir bölüm”:** Yoğun okuma, rapor yazma ve grup projeleri gerektirir. Muhasebe ve finans derslerinde sayısal beceri de önemlidir.
 - **“Her işletme programı aynı”:** Akreditasyon, staj yılı seçeneği ve uzmanlık alanları programdan programa ciddi farklılık gösterir.
 - **“Londra’da okumak şart”:** Manchester, Birmingham ve Leeds gibi şehirler güçlü iş bağlantıları sunar ve yaşam maliyeti daha düşüktür: [İngiltere’de öğrenci yaşam maliyeti](/blog/ingilterede-ogrenci-yasam-maliyeti)
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [Discover Uni bölüm verileri](https://discoveruni.gov.uk/)
 
 ## İşletme başvurunuzu birlikte planlayalım
 

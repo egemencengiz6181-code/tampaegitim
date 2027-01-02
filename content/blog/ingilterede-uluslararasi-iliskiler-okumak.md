@@ -14,7 +14,9 @@ Bu yazıda sekiz üniversitenin 2027 ücretlerini ve şartlarını, Türk lise d
 
 Matematikle aranız iyiyse PPE'yi, ekonomi ağır basıyorsa [İngiltere'de ekonomi okumak](/blog/ingilterede-ekonomi-okumak) yazısını inceleyin.
 
-## 2027 girişi için ücretler ve şartlar
+Uluslararası hukuka ilginiz varsa [İngiltere’de hukuk okumak](/blog/ingilterede-hukuk-okumak) yazımızı da okuyun.
+
+## İngiltere'de uluslararası ilişkiler okumak: 2027 ücretleri ve şartlar
 
 | Üniversite ve program | Yıllık uluslararası ücret | A-Level teklifi | IELTS (en düşük bölüm) |
 |---|---|---|---|

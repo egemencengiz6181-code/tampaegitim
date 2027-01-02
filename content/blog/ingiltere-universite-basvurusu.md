@@ -106,6 +106,10 @@ Türkiye’de üniversiteye devam ediyor ve ikinci sınıftan başlamak istiyors
 - **Insurance seçimini fazla iddialı yapmak:** Yedek tercihinizin şartı ilk tercihinizden belirgin biçimde düşük olmalıdır.
 - **Vize bütçesini geç planlamak:** 28 günlük banka şartı nedeniyle paranın haziran başında hesapta olması gerekir.
 
+Aynı UCAS formuyla [Galler ve Kuzey İrlanda’daki üniversitelere](/blog/galler-ve-kuzey-irlandada-universite) de başvurabilirsiniz.
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [gov.uk: Student vizesi](https://www.gov.uk/student-visa)
+
 ## Başvurunuzu birlikte planlayalım
 
 UCAS takviminden kişisel beyana, teklif seçiminden CAS ve vizeye kadar İngiltere üniversite başvurusunun her adımında yanınızdayız. İzmir Karşıyaka’daki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebilir, [İngiltere’de üniversite](/lisans-programlari/ingiltere) seçeneklerini birlikte değerlendirebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

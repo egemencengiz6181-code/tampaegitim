@@ -4,7 +4,7 @@
 
 Bu rehberde İngiltere’deki konaklama türlerini, oda seçeneklerini, sözleşme sürelerini, başvuru zamanlamasını ve sık yapılan hataları anlatıyoruz. Kalemlere göre aylık bütçe için [İngiltere’de öğrenci yaşam maliyeti](/blog/ingilterede-ogrenci-yasam-maliyeti) yazımıza bakabilirsiniz.
 
-## Dört temel konaklama seçeneği
+## İngiltere üniversite yurtları ve diğer konaklama seçenekleri
 
 | Seçenek | Kimin işletmesinde? | Kimler için uygun? | Dikkat edilecek nokta |
 |---|---|---|---|
@@ -49,6 +49,8 @@ Bazı yurtlar **yemekli (catered)** seçenek sunar. Bu seçenekte hafta içi kah
 
 Yurt kirası, öğrencinin yıllık bütçesindeki en büyük kalemlerden biridir. Londra’da kira, İngiltere’nin kuzeyindeki ve Galler ile İskoçya’daki şehirlere göre belirgin şekilde yüksektir. Şehir seçimi bu yüzden toplam maliyeti doğrudan değiştirir. Üniversitelere göre harç ve yaşam gideri karşılaştırması için [İngiltere üniversite fiyatları](/fiyatlar/ingiltere-universite-fiyatlari) sayfamıza bakabilirsiniz.
 
+Londra üniversitelerinin yurt ücretlerini [Londra’da üniversite okumak](/blog/londrada-universite-okumak) yazımızda karşılaştırdık.
+
 ## Yurt başvurusu ne zaman yapılır?
 
 Üniversite yurtlarına başvuru, genellikle üniversitenin teklifini kabul ettikten sonra açılır. Bu da çoğu öğrenci için ilkbahar ile yaz arasına denk gelir. Özel yurtlar ise rezervasyonu aylar öncesinden alır.
@@ -62,6 +64,8 @@ Yurt kirası, öğrencinin yıllık bütçesindeki en büyük kalemlerden biridi
 
 Yurt garantisinin son başvuru tarihi her üniversitede farklıdır. Kabul teklifinizi aldığınız gün üniversitenin konaklama sayfasındaki tarihleri not etmenizi öneririz.
 
+Velilerin güvenlik ve bütçe soruları için [veli rehberimiz](/blog/ingilterede-universite-veli-rehberi) var.
+
 ## Sık yapılan hatalar
 
 1. **Garantiyi “istediğim oda” sanmak:** Garanti çoğunlukla yalnızca bir yatak garantisidir. En uygun fiyatlı odalar ilk dolanlardır.
@@ -69,6 +73,8 @@ Yurt garantisinin son başvuru tarihi her üniversitede farklıdır. Kabul tekli
 3. **Sözleşme süresine bakmamak:** 51 haftalık bir sözleşme, lisans öğrencisi için yazın da kira ödemek anlamına gelebilir.
 4. **Vize ve iptal koşullarını okumamak:** Vize reddi ya da kabul koşullarının sağlanamaması durumunda iade yapılıp yapılmadığı sözleşmede yazar.
 5. **Ulaşımı hesaba katmamak:** Kampüse uzak, daha ucuz bir oda ulaşım masrafıyla birlikte daha pahalıya gelebilir.
+
+**Resmi kaynaklar:** [Özel yurtlar için National Code](https://www.nationalcode.org/), [gov.uk: öğrenciler için council tax](https://www.gov.uk/council-tax/discounts-for-full-time-students)
 
 ## İngiltere’de konaklamanızı birlikte planlayalım
 

@@ -99,6 +99,10 @@ Süreç: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-re
 - **Teklif alamadıysanız:** UCAS Extra ve yaz dönemindeki Clearing ile boş kontenjanlara başvurabilirsiniz: [clearing nedir?](/bilgi-bankasi/clearing-nedir)
 - **Türkiye’de üniversiteye başladıysanız:** Bazı İngiliz üniversiteleri, Türkiye’de başarıyla tamamlanmış bir yıllık üniversite eğitimini doğrudan birinci sınıf kabulü için yeterli sayar.
 
+Lise çağındaki öğrenciler için bir başka yol da [İngiltere’de A-Level okumak](/blog/ingilterede-a-level-okumak).
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [LNAT tarihleri](https://lnat.ac.uk/registration/dates-and-deadlines/), [UCAT](https://www.ucat.ac.uk/)
+
 ## Şartlarınızı birlikte değerlendirelim
 
 Diplomanız, notlarınız ve İngilizce seviyenizle hangi İngiliz ve İskoç üniversitelerinden teklif alabileceğinizi ücretsiz ön görüşmede birlikte çıkaralım. İzmir Karşıyaka’daki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

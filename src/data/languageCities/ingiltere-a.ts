@@ -57,7 +57,7 @@ export const ingiltereACities: LanguageCity[] = [
     costs: [
       { item: 'Aile yanı konaklama (haftalık, yarım pansiyon)', value: '£260–350', note: 'Zone 2–4' },
       { item: 'Öğrenci rezidansı (haftalık)', value: '£320–480', note: 'Kendi banyolu oda' },
-      { item: 'Aylık Travelcard (Zone 1–2)', value: '£180–195', note: 'Zone 1–4 yaklaşık £260–280' },
+      { item: 'Aylık Travelcard (Zone 1–2)', value: '£171,70 (2026)', note: 'Zone 1–4: £246,60' },
       { item: 'Kafede kahve', value: '£3,50–4,50' },
       { item: 'Öğle yemeği', value: '£8–15', note: 'Market sandviç menüsü £4–6' },
       { item: 'Süpermarket (haftalık)', value: '£45–70' },

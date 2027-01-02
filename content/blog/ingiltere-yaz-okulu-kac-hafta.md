@@ -2,7 +2,7 @@
 
 Bu yazıda 1, 2, 3 ve 4+ haftalık programları karşılaştırıyor, hangi öğrenciye hangi sürenin uyduğunu ve süre seçerken sık yapılan hataları anlatıyoruz.
 
-## Kısa cevap: süreye göre karşılaştırma tablosu
+## İngiltere yaz okulu kaç hafta sürmeli: karşılaştırma tablosu
 
 | Süre | Kime uygun? | Ne beklenebilir? | Dikkat edilecek nokta |
 |---|---|---|---|
@@ -75,6 +75,8 @@ Süre uzadıkça, popüler tarihlerde (temmuz ortası) yer bulmak zorlaşabilir.
 - **Sadece fiyata göre süre seçmek:** 1 hafta en ucuz seçenek gibi görünür ama sabit giderler (uçak, vize, sigorta) aynı kaldığı için haftalık maliyeti en yüksek seçenektir.
 - **Okul takvimini unutmak:** Lise öğrencilerinde yaz ödevleri, kurslar ve sınav hazırlığı ağustos sonunu sıkıştırabilir.
 - **Çocuğa sormamak:** Süreyi çocukla birlikte belirlemek, uyum sürecini belirgin şekilde kolaylaştırır.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
 
 ## Doğru süreyi birlikte belirleyelim
 

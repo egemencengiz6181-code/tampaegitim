@@ -34,6 +34,8 @@ Bazı üniversiteler foundation’ı anlaşmalı bir pathway koleje bırakır. K
 
 Bazı bölümler foundation yılını lisansın içine yerleştirir: “BSc ... with Foundation Year” gibi tek bir 4 yıllık program olarak UCAS üzerinden başvurulur. Ayrı bir foundation başvurusu yapılmaz, birinci yıla geçiş için belirlenen notu almak yeterlidir. Dezavantajı, bölüm değiştirme esnekliğinin daha az olmasıdır. Bu tür programlar fen ve mühendislik alanlarında yaygındır; ancak bir kısmı yalnızca İngiltere’deki öğrencilere açıktır, uluslararası başvuruya açık olup olmadığı program sayfasından kontrol edilmelidir.
 
+İspanyolca okumak isteyenler için benzer bir yol var: [İspanya’da foundation](/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis).
+
 ## Foundation programına kabul şartları
 
 - **Yaş:** Çoğu programda başlangıçta en az 17 yaş. Queen Mary, programın başladığı akademik yılın 1 Eylül tarihinde 17 yaşını doldurmuş olmayı şart koşuyor.
@@ -76,6 +78,8 @@ Notları güçlü ve İngilizcesi iyi olan öğrenciler için **International Ye
 ## Ne zaman başvurmalısınız?
 
 Foundation başvuruları UCAS dışında, doğrudan üniversiteye veya pathway koleje yapılır. Eylül girişi için başvuruyu bir önceki yılın sonbaharından itibaren yapmak, hem yurt seçiminde hem vize takviminde rahatlık sağlar. Bazı programlarda ocak girişi de vardır. Vize başvurusu en erken programın başlangıcından 6 ay önce yapılabilir.
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications)
 
 ## Size uygun foundation’ı birlikte seçelim
 

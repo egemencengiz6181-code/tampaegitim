@@ -15,7 +15,7 @@ Kısaca evet. Galler ve Kuzey İrlanda’da:
 
 Dersler İngilizcedir. Galler’de Galce ikinci resmi dildir ve tabelalar iki dillidir. Ancak uluslararası öğrencilerin Galce bilmesi gerekmez.
 
-## Galler’deki üniversiteler
+## Galler’de üniversite okumak: üniversiteler ve şehirler
 
 | Üniversite | Şehir | Öne çıkan özellik |
 |---|---|---|
@@ -68,6 +68,8 @@ Türkiye’den lise diplomasıyla başvuran öğrencilerin çoğu, İngiltere’
 | Sakin, doğayla iç içe bir kampüs hayatı | Swansea, Bangor ve Aberystwyth |
 | Londra’ya yakınlık | Cardiff’ten Londra’ya trenle yaklaşık iki saat |
 | Büyük şehir kariyer ağı | Londra veya Manchester daha uygun olabilir |
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [Study in Wales](https://www.studyinwales.ac.uk/)
 
 ## Birleşik Krallık’ın tamamına ücretsiz başvuru
 

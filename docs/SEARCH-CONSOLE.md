@@ -11,7 +11,20 @@ Her adres için:
 
 "Kota aşıldı" uyarısı çıkarsa ertesi gün devam edin. Aynı adresi tekrar göndermek sırayı hızlandırmaz.
 
-## Yeni yazılar (29 Aralık 2026): önce bunlar
+## 2 Ocak 2027: önce bunlar
+
+Yeni ve büyük ölçüde güncellenen yazılar:
+
+- [ ] https://www.tampaegitim.com.tr/blog/londrada-universite-okumak
+- [ ] https://www.tampaegitim.com.tr/blog/stipendium-hungaricum-bursu
+- [ ] https://www.tampaegitim.com.tr/blog/ingiltere-yaz-okulu-rehberi
+- [ ] https://www.tampaegitim.com.tr/blog/ingilterede-hukuk-okumak
+
+404 veren 17 kısa adres (ör. /italya, /ingiltere/ucas, /yaz-okulu) artık güncel sayfalara kalıcı (301) yönleniyor.
+Liste: src/data/redirects.ts. Search Console > Dizin oluşturma > Sayfalar > "Bulunamadı (404)" raporunu açıp
+**Düzeltmeyi doğrula** düğmesine basın. Raporda listede olmayan başka eski adres varsa not edin.
+
+## Yeni yazılar (29 Aralık 2026)
 
 - [ ] https://www.tampaegitim.com.tr/blog/ucas-13-ocak-sonrasi-basvuru
 - [ ] https://www.tampaegitim.com.tr/blog/ingilterede-uluslararasi-iliskiler-okumak

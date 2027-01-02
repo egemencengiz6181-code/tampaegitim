@@ -99,6 +99,8 @@ Okula sorulan soruların yanında, çalıştığınız danışmanlık şirketine
 - Teklif sterlin mi, ödeme kime ve hangi kurdan yapılıyor?
 - Vize dosyasını kim hazırlıyor, randevu sürecini kim takip ediyor?
 
+**Resmi kaynaklar:** [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres), [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study)
+
 ## Bu soruların cevaplarını birlikte alalım
 
 Önerdiğimiz her kampüs için bu soruların cevaplarını okuldan yazılı olarak alıyor, size karşılaştırmalı olarak sunuyoruz. Kayıt zamanlaması için [2027 kayıt takvimimize](/blog/ingiltere-yaz-okulu-kayit-takvimi) göz atabilir, [ücretsiz ön görüşme](/basvuru) için formu doldurabilir ya da [İzmir](/izmir-yurt-disi-egitim) veya Aydın ofisimizde yüz yüze görüşebilirsiniz.

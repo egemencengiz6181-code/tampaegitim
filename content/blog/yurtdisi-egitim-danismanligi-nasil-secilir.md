@@ -70,6 +70,10 @@ Vize süreci ve retten sonra atılacak adımlar için [vize danışmanlığı](/
 
 Online yorumlar fikir verir, ama tek başına karar kriteri olmamalı. Yorumların tarihlerine, hangi program için yazıldığına ve olumsuz yorumlara firmanın nasıl yanıt verdiğine bakın. Mümkünse sizinle aynı programa, aynı ülkeye giden bir öğrenci veya veliyle konuşmak, genel bir puandan daha çok şey anlatır.
 
+Hangi programı arayacağınızdan emin değilseniz önce [İngiltere’de yurt dışı eğitim rehberini](/blog/ingilterede-yurt-disi-egitim-rehberi) okuyun.
+
+**Resmi kaynaklar:** [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres), [UCAS](https://www.ucas.com/)
+
 ## Bizi de aynı listeyle değerlendirin
 
 Bu kontrol listesini ilk görüşmede bize de uygulayabilirsiniz; yukarıdaki soruların hepsini sormanızı, ücret, hizmet kapsamı ve iade koşullarını yazılı olarak istemenizi öneririz. Hizmet kapsamımız [eğitim danışmanlığı](/hizmetler/egitim-danismanligi) sayfamızda; ofislerimiz [İzmir Karşıyaka](/izmir-yurt-disi-egitim) ve [Aydın Efeler](/aydin-yurt-disi-egitim)'de. [Ücretsiz ön görüşme için başvurun](/basvuru).

@@ -86,6 +86,8 @@ Haziran 2027’de liseden mezun olacak ve başlangıç seviyesinde İspanyolca b
 
 İspanyolcası zaten B2 düzeyinde olan öğrenci hazırlık yılını atlayıp doğrudan başvurabilir. Program seçenekleri için [İspanya’da üniversite](/lisans-programlari/ispanya) sayfamıza bakabilirsiniz.
 
+**Resmi kaynaklar:** [UNEDasiss](https://unedasiss.uned.es/)
+
 ## Yolunuzu birlikte belirleyelim
 
 Diplomanızın homologación sürecini, hedef bölümünüzün kabul notunu ve hazırlık yılı için en uygun şehri ücretsiz ön görüşmede birlikte değerlendirelim. [Ücretsiz ön görüşme için başvurun](/basvuru).

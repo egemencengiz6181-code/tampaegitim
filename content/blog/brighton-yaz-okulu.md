@@ -77,6 +77,8 @@ Daha az uygun:
 - Müze, tiyatro ve şehir kampüsü deneyimini önceliğe koyan 16–17 yaş öğrenciler (Londra daha doğru seçim)
 - Akademik ağırlıklı, üniversite hazırlık odaklı bir program arayanlar ([Oxford ve Cambridge](/blog/oxford-cambridge-yaz-okulu) daha uygun)
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
+
 ## Güney sahilinde size uygun programı birlikte seçelim
 
 Çocuğunuzun yaşına, karakterine ve beklentisine göre Brighton, Bournemouth veya Eastbourne'daki programları ve şehir dışı kampüsleri karşılaştırıyor, konaklama ve havalimanı karşılamasını netleştiriyoruz. Vize ve kayıt takvimi için [İngiltere yaz okulu vizesi](/blog/ingiltere-yaz-okulu-vize) rehberimize göz atabilir, [ücretsiz ön görüşme](/basvuru) için formu doldurabilirsiniz.

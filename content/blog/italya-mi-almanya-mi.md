@@ -2,7 +2,7 @@ Avrupa'da düşük harçla üniversite okumak isteyen Türk öğrencilerin liste
 
 Asıl fark, Türk lise diplomasıyla bu üniversitelere nasıl girildiğinde ortaya çıkıyor. Kısaca söylemek gerekirse: Almanya'da bir yıllık hazırlık (Studienkolleg) ve Almanca neredeyse kaçınılmaz, İtalya'da ise birçok İngilizce bölüme doğrudan başvurulabiliyor. Aşağıda iki ülkeyi giriş, dil, maliyet, çalışma hakkı ve mezuniyet sonrası açısından karşılaştırıyoruz. Bilgileri Aralık 2026'da resmi kaynaklardan derledik.
 
-## Kısa karşılaştırma
+## İtalya mı Almanya mı? Kısa karşılaştırma
 
 | | İtalya | Almanya |
 |---|---|---|
@@ -36,6 +36,8 @@ Almanya'da İngilizce lisans programları toplamın küçük bir bölümü. Alma
 İtalya'da İngilizce programlar daha çok yüksek lisans düzeyinde yoğunlaşıyor ama lisansta da seçenek var. Sapienza, 2026/27 için lisans ve yüksek lisans toplamında 59 İngilizce program listeliyor. Mühendislik, ekonomi, mimarlık, tıp ve uluslararası ilişkilerde İngilizce lisans bulmak zor değil. Hukuk ya da psikoloji gibi bölümlerde seçenekler daralıyor. Bölüm bölüm durum için [İtalya'da okunabilecek bölümler](/italyada-egitim/bolumler) sayfasına bakabilirsiniz.
 
 Uzun vadede iki ülke de yerel dili istiyor. İtalya'da İngilizce okuyan öğrencinin staj ve iş için İtalyanca öğrenmesi gerekiyor. Almanya'da ise bu ihtiyaç daha baştan ortaya çıkıyor.
+
+Lisansı bitirip yazılıma yönelenler için ayrı bir yazımız var: [Almanya’da yazılım yüksek lisansı](/blog/almanyada-yazilim-yuksek-lisansi-mediadesign).
 
 ## Maliyet: harç, burs ve yaşam
 
@@ -75,6 +77,8 @@ Türkiye'ye dönüşte süreç iki ülke için aynı. YÖK, tıp, diş hekimliğ
 - Hedefiniz mezuniyet sonrası Almanya'da sanayi, mühendislik ya da sağlıkta çalışmaksa
 
 Ön görüşmelerde sık karşılaştığımız bir durum var: İngilizcesi iyi ama Almancası olmayan bir öğrenci "Almanya ücretsiz" diye yola çıkıyor, Studienkolleg ve dil için iki yıl harcıyor ve o süredeki yaşam masrafları İtalya'daki harcı fazlasıyla geçiyor. Karar verirken yalnızca harcı değil, ilk dersinize oturana kadar geçecek süreyi ve o süredeki masrafı da hesaplayın.
+
+**Resmi kaynaklar:** [Universitaly](https://www.universitaly.it/), [Make it in Germany](https://www.make-it-in-germany.com/en/), [anabin veri tabanı](https://anabin.kmk.org/)
 
 ## İki ülkeyi sizin dosyanızla karşılaştıralım
 

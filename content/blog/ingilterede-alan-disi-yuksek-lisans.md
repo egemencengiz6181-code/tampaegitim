@@ -4,7 +4,7 @@
 
 Bu yazıda conversion programlarının nasıl işlediğini, en yaygın alanları, başvuruda neyin kanıtlanması gerektiğini ve gerçekçi beklentileri anlatıyoruz. İngiltere’de yüksek lisansın genel yapısı için [İngiltere’de yüksek lisans](/blog/ingilterede-yuksek-lisans) yazımıza bakabilirsiniz.
 
-## Conversion yüksek lisans nedir?
+## İngiltere’de alan dışı yüksek lisans: conversion programı nedir?
 
 Conversion programları, başka bir alandan mezun olan öğrencilerin yeni bir alana bir yılda geçebilmesi için tasarlanmış ders ağırlıklı (taught) yüksek lisanslardır. İlk dönem, alanın lisans düzeyindeki temellerini hızla verir. İkinci dönem ve tez aşaması ise uzmanlaşmaya ayrılır.
 
@@ -27,6 +27,8 @@ Program adında her zaman “conversion” kelimesi geçmez. Giriş şartlarınd
 **Psikoloji** conversion programları, British Psychological Society (BPS) tarafından akredite edildiğinde mezuna “Graduate Basis for Chartered Membership” hakkı verir. Bu, İngiltere’de psikoloji alanında meslek yolunun ilk basamağıdır. Türkiye’de klinik psikolog olarak çalışmak ise ayrı bir yasal düzenlemeye tabidir. Bu yüzden hedefiniz Türkiye’de klinik alanda çalışmaksa, başvurudan önce bu düzenlemeyi incelemelisiniz.
 
 **Hukukta** PGDL (Postgraduate Diploma in Law), hukuk dışı mezunların İngiltere ve Galler’de avukatlık yoluna girmesi için tasarlanmıştır. Türkiye’de avukatlık hakkı vermez. Uluslararası ticaret hukuku gibi alanlarda kariyer düşünenler için ise değerli bir altyapıdır.
+
+Yazılıma geçişte Almanya’yı da düşünüyorsanız [Almanya’da yazılım yüksek lisansı](/blog/almanyada-yazilim-yuksek-lisansi-mediadesign) yazımıza bakın.
 
 ## Başvuruda neyi kanıtlamanız gerekir?
 
@@ -55,6 +57,8 @@ Kabul komisyonu not ortalamanıza bakar. Türk not sisteminin İngiltere’deki 
 
 **Ücretler** diğer ders ağırlıklı yüksek lisanslarla benzerdir. Üniversiteye ve şehre göre ayrıntılı tablo için [İngiltere üniversite fiyatları](/fiyatlar/ingiltere-universite-fiyatlari) sayfamıza bakabilirsiniz.
 
+Psikolojide BPS akreditasyonunun ne anlama geldiğini [İngiltere’de psikoloji okumak](/blog/ingilterede-psikoloji-okumak) yazımızda anlattık.
+
 ## Ortalama veya İngilizce yetmiyorsa
 
 Not ortalamanız hedef programın altında kalıyorsa ya da İngilizce skorunuz eksikse, bir dönemlik veya iki dönemlik [pre-master programları](/bilgi-bankasi/pre-master-programlari) yüksek lisansa geçiş için hazırlık sağlar. Bazı pre-master programları, alan değiştiren öğrencilere yeni alanın temel derslerini de verir.
@@ -62,6 +66,8 @@ Not ortalamanız hedef programın altında kalıyorsa ya da İngilizce skorunuz 
 ## Başvuru takvimi
 
 Conversion programları popülerdir ve birçoğu başvuruları sıralı (rolling) değerlendirir: kontenjan dolunca başvuru kapanır. Eylül 2027 girişi için başvurunuzu ocak–mart 2027 arasında tamamlamak güvenli bir hedeftir. Bazı programlarda ocak girişi de vardır. Bu seçenek, motivasyon mektubunu ve hazırlık kanıtlarını güçlendirmek için size birkaç ay daha kazandırabilir.
+
+**Resmi kaynaklar:** [British Psychological Society](https://www.bps.org.uk/), [gov.uk: Graduate vizesi](https://www.gov.uk/graduate-visa)
 
 ## Alan değiştirme planınızı birlikte değerlendirelim
 

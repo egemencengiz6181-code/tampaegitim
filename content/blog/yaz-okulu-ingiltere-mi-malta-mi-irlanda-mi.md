@@ -88,6 +88,8 @@ Her durumda, okulun geçmiş yıllardaki milliyet oranlarını ve Türk öğrenc
 
 Genel seçim kriterleri için [İngiltere yaz okulu rehberi](/blog/ingiltere-yaz-okulu-rehberi) yazımıza da bakabilirsiniz.
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [Identità Malta](https://identita.gov.mt/)
+
 ## Kararsız mı kaldınız?
 
 Çocuğunuzun yaşını, İngilizce seviyesini, daha önce yurt dışı deneyimi olup olmadığını ve beklentisini konuşarak üç ülke arasında birlikte karar verelim. Ücretsiz ön görüşme için [başvuru formunu](/basvuru) doldurabilir, İzmir veya Aydın ofisimizden randevu alabilirsiniz.

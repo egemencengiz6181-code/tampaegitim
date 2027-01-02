@@ -1,4 +1,4 @@
-## Neden İngiltere’de bilgisayar bilimi?
+## İngiltere’de bilgisayar bilimi okumak neden cazip?
 
 Bilgisayar bilimi, ön görüşmelerde en sık sorulan bölümlerden biri. Bunun birkaç somut sebebi var. İngiltere’de lisans 3 yıl sürer, yani Türkiye’ye göre bir yıl önce mezun olursunuz. Programlar ilk haftadan itibaren alan dersleriyle başlar. Birçok üniversite bir yıllık ücretli staj (placement year) seçeneği sunar. Mezuniyetten sonra da Graduate Route ile İngiltere’de çalışma izni almak mümkündür.
 
@@ -21,6 +21,8 @@ Yapay zekâ veya veri bilimi gibi dar alanlı programlar cazip görünür. Ancak
 
 Program seçerken **BCS (The Chartered Institute for IT)** akreditasyonuna da bakın. Akreditasyon programın mesleki standartları karşıladığını gösterir. Siber güvenlik programlarında ise NCSC sertifikası benzer bir kalite işaretidir.
 
+Donanım ve diğer dallar için [İngiltere’de mühendislik okumak](/blog/ingilterede-muhendislik-okumak) yazımızı okuyabilirsiniz.
+
 ## Türk öğrenciler nasıl başvurur?
 
 Türk lise diplomasıyla İngiltere’de doğrudan birinci sınıfa kabul sınırlıdır. Başvuru yolu, lise diplomanıza ve hedeflediğiniz üniversiteye göre değişir:
@@ -29,7 +31,7 @@ Türk lise diplomasıyla İngiltere’de doğrudan birinci sınıfa kabul sını
 - **IB veya A-Level:** IB diploması ya da A-Level ile doğrudan birinci sınıfa başvurulabilir. Üst sıralardaki üniversitelerde matematikten yüksek not istenir. Sistemler arasındaki farklar için: [IB, A-Level ve AP](/bilgi-bankasi/ib-a-level-ap)
 - **Türkiye’de üniversitede bir yıl okumak:** Bazı üniversiteler, Türkiye’de bir üniversitenin birinci sınıfını başarıyla bitirmiş öğrencileri doğrudan kabul eder.
 
-Başvurular UCAS üzerinden yapılır. 2027 girişi için Oxford ve Cambridge başvurularında son tarih 15 Ekim 2026’dır. Diğer üniversiteler için eşit değerlendirme tarihi 13 Ocak 2027, saat 18.00’dir (İngiltere saati). Adım adım süreç için [İngiltere üniversite başvurusu](/blog/ingiltere-universite-basvurusu) rehberimize bakabilirsiniz.
+Başvurular UCAS üzerinden yapılır. 2027 girişi için Oxford ve Cambridge başvurularında son tarih 15 Ekim 2026’ydı. Diğer üniversiteler için eşit değerlendirme tarihi 13 Ocak 2027, saat 18.00’dir (İngiltere saati). Adım adım süreç için [İngiltere üniversite başvurusu](/blog/ingiltere-universite-basvurusu) rehberimize bakabilirsiniz.
 
 ## Matematik şartı: en çok gözden kaçan konu
 
@@ -55,7 +57,7 @@ Lisans mezunları Graduate Route vizesiyle İngiltere’de çalışabilir. 1 Oca
 
 Türkiye’ye dönmeyi düşünenler için bir not: İngiltere’de alınan lisans diplomasının Türkiye’de tanınması YÖK denkliği ile olur. “Mühendis” unvanıyla çalışmak gibi konular ayrıca değerlendirilmelidir. Bu konuda [YÖK denkliği](/bilgi-bankasi/yok-denkligi) sayfamıza bakabilirsiniz.
 
-## Hangi üniversiteler?
+## Bilgisayar bilimi için hangi üniversiteler?
 
 Oxford, Cambridge, Imperial College London, UCL ve Edinburgh bilgisayar biliminde en seçici üniversiteler arasındadır. Manchester, Warwick, Bristol, Southampton, Durham ve Glasgow da güçlü seçeneklerdir. Ancak sıralama tek başına doğru bir seçim kriteri değildir. Staj yılı olanakları, şehirdeki teknoloji sektörü, ders içeriği ve giriş şartlarınıza uygunluk da en az sıralama kadar önemlidir.
 
@@ -67,6 +69,8 @@ Genel tablo için [İngiltere’nin en iyi üniversiteleri](/blog/ingilterenin-e
 - **Matematiği geç fark etmek:** 12. sınıfta matematik notunun yetmediğini görmek, seçenekleri ciddi şekilde daraltır.
 - **Staj yılını sonradan düşünmek:** Staj yılı olan bir programa başvurmak, başlangıçta düşünülmesi gereken bir karardır.
 - **Beş tercihi farklı alanlara dağıtmak:** UCAS’ta beş tercihin hepsi için tek kişisel beyan yazılır. Bilgisayar bilimi, işletme ve psikoloji gibi farklı tercihler beyanı zayıflatır.
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [Discover Uni bölüm verileri](https://discoveruni.gov.uk/), [BCS, The Chartered Institute for IT](https://www.bcs.org/)
 
 ## Bilgisayar bilimi başvurusunu birlikte planlayalım
 

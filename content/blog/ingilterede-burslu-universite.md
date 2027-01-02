@@ -74,6 +74,10 @@ Tüm ülkelerdeki burs türlerine genel bakış için [yurt dışı burs rehberi
 - **Erken ve tam ödeme indirimleri:** Bazı üniversiteler depozitoyu belirli tarihe kadar yatıranlara ya da yıllık ücreti peşin ödeyenlere indirim verir.
 - **Staj yılı:** Sandwich year seçen öğrenci staj yılında çok düşük ücret öder ve maaş alabilir.
 
+İngiltere dışına açıksanız Macaristan devlet bursu [Stipendium Hungaricum](/blog/stipendium-hungaricum-bursu) harcı tamamen karşılıyor.
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications)
+
 ## Burs stratejinizi birlikte kuralım
 
 Notlarınıza ve bütçenize göre hangi üniversitelerde otomatik burs alabileceğinizi ücretsiz ön görüşmede birlikte hesaplayalım. İzmir’deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebilirsiniz. [Ücretsiz ön görüşme için başvurun](/basvuru).

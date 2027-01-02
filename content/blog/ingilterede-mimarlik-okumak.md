@@ -30,7 +30,7 @@ Mimarlık okullarını iki ayrı kurum değerlendirir. ARB yasal sicili tutar, R
 
 Bazı okullar lisans ile yüksek lisansı tek programda birleştiriyor. Sheffield, 2027'de başlayan öğrencilerin Eylül 2028'den itibaren dört yıllık entegre MArch programına geçebileceğini duyurdu.
 
-## 2027 girişi için ücretler ve kabul şartları
+## İngiltere'de mimarlık okumak: 2027 ücretleri ve kabul şartları
 
 Aşağıdaki bilgileri Aralık 2026'da üniversitelerin kendi sayfalarından derledik.
 

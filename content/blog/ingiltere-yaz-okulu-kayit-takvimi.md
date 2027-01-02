@@ -74,6 +74,8 @@ Bazı kampüslerde haziranda da yer bulunabilir, ancak seçenekler azalır ve as
 
 Okul seçerken nelere bakacağınızı merak ediyorsanız [İngiltere yaz okulu seçerken sorulacak sorular](/blog/ingiltere-yaz-okulu-secerken-sorulacak-sorular) yazımız işinizi kolaylaştırır. Refakatçi eşliğinde birlikte uçan gruplar için [grup yaz okulu](/bilgi-bankasi/grup-yaz-okulu) sayfasına göz atabilirsiniz; grup tarihleri genellikle kayıt döneminde netleşir.
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
+
 ## 2027 yazı için yerinizi şimdiden ayırtın
 
 Çocuğunuzun yaşına, İngilizce seviyesine ve okulunuzun kapanış tarihine göre uygun haftaları birlikte belirleyelim. [Ücretsiz ön görüşme](/basvuru) formunu doldurabilir ya da [İzmir](/izmir-yurt-disi-egitim) veya [Aydın](/aydin-yurt-disi-egitim) ofisimizde yüz yüze görüşme ayarlayabilirsiniz.

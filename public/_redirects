@@ -31,6 +31,25 @@
 /bilgi-bankasi/imat  /italyada-egitim/sinavlar/imat  301
 /bilgi-bankasi/italya-giris-sinavlari  /italyada-egitim/sinavlar  301
 
+# 2027-01-02: kısa ülke/program adresleri → aynı konunun güncel sayfası
+/italya  /italyada-egitim  301
+/italya/universite  /lisans-programlari/italya  301
+/italya/tip  /italyada-egitim/bolumler/tip  301
+/italya/tip-fakultesi  /italyada-egitim/bolumler/tip  301
+/ingiltere  /ulkeler/ingiltere  301
+/ingiltere/universite  /lisans-programlari/ingiltere  301
+/ingiltere/lisans  /lisans-programlari/ingiltere  301
+/ingiltere/ucas  /bilgi-bankasi/ucas-nedir  301
+/ingiltere/foundation  /blog/ingilterede-foundation-programi  301
+/ingiltere/yaz-okulu  /yurtdisi-yaz-okullari/ingiltere  301
+/ingiltere/dil-okulu  /yurtdisi-dil-okullari/ingiltere  301
+/almanya  /ulkeler/almanya  301
+/almanya/yuksek-lisans  /yurtdisi-yuksek-lisans/almanya  301
+/yaz-okulu  /yurtdisi-yaz-okullari  301
+/dil-okulu  /yurtdisi-dil-okullari  301
+/yurtdisi-egitim-danismanligi  /hizmetler/egitim-danismanligi  301
+/izmir  /izmir-yurt-disi-egitim  301
+
 # Yönetim paneli: /admin altındaki istemci tarafı yollar admin.html'e proxy'lenir
 # (bilinmeyen diğer adresler Cloudflare Pages tarafından otomatik 404.html ile karşılanır)
 /admin/*  /admin.html  200

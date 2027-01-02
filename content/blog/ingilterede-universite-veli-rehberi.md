@@ -43,6 +43,8 @@ Para velinin hesabında da durabilir. Bu durumda genellikle öğrenciyle veli ar
 
 2027 girişi için güncel başvuru takvimi: [İngiltere üniversitelerine başvuru](/lisans-programlari/ingiltere).
 
+Ödeme yapmadan önce [danışmanlık firması seçme listemizi](/blog/yurtdisi-egitim-danismanligi-nasil-secilir) kontrol edin.
+
 ## 4. Çocuğum güvende olacak mı?
 
 İngiliz üniversitelerinde öğrenci refahına ayrı bir birim bakar. Her öğrencinin akademik sorulardan sorumlu bir **personal tutor**’ı (danışman öğretim üyesi) vardır. Üniversitelerin sağlık, psikolojik destek ve uluslararası öğrenci ofisleri ücretsizdir. Yurtlarda genellikle güvenlik görevlisi ve acil durum hattı bulunur. Yurt görevlileri ve öğrenci temsilcileri de ilk haftalarda öğrencilere destek olur.
@@ -64,6 +66,8 @@ Student vizesindeki lisans öğrencileri dönem içinde haftada 20 saate, founda
 ## 7. Ziyaret ve mezuniyet
 
 Veliler çocuklarını ziyaret etmek ya da mezuniyet törenine katılmak için **Standard Visitor** vizesine başvurur. Mezuniyet için üniversitenin gönderdiği davet belgesi ve çocuğunuzun öğrenci belgesi başvuruda faydalıdır. Ziyaretleri yurt ve sınav takvimine göre planlamak, özellikle ilk yıl için iyi bir fikirdir.
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [gov.uk: sağlık katkı payı (IHS)](https://www.gov.uk/healthcare-immigration-application)
 
 ## 8. Ofiste veli görüşmesi
 

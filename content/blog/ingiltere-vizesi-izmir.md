@@ -58,6 +58,8 @@ Başvuru takvimini programın başlangıç tarihinden geriye doğru kurun:
 
 Karar için standart sürenin 3 hafta olduğunu ve yoğun dönemlerde randevu bulmanın zorlaşabileceğini hesaba katarak en az 6–8 haftalık bir pay bırakın.
 
+Ret alan başvurularda izlenecek yolu [İngiltere vize reddi](/blog/ingiltere-vize-reddi) yazımızda anlattık.
+
 ## Aydın'dan başvuracaklar için not
 
 Aydın'da İngiltere vize başvuru merkezi bulunmuyor; Aydınlı başvuru sahipleri için en yakın seçenek İzmir başvuru merkezi. Efeler'den İzmir'e otoyolla genellikle 1–1,5 saat sürüyor, İzmir–Aydın hattındaki bölgesel trenler de bir seçenek. Randevuyu sabah saatlerine aldıysanız trafiği hesaba katın ve belgelerinizi randevudan önce [Aydın ofisimizde](/aydin-yurt-disi-egitim) birlikte kontrol edelim; eksik bir belge yüzünden yolculuğun boşa gitmesini istemeyiz.
@@ -98,6 +100,8 @@ Belgeler kişiden kişiye değişir; aşağıdaki listeler en sık karşılaşt�
 - IHS ödemesi
 
 Üniversite seçimi ve UCAS süreci için [İngiltere'de lisans](/lisans-programlari/ingiltere) sayfamıza bakabilirsiniz.
+
+**Resmi kaynaklar:** [gov.uk: Standard Visitor başvurusu](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money)
 
 ## İzmir'de vize dosyanızı birlikte hazırlayalım
 

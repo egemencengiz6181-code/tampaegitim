@@ -82,6 +82,8 @@ Vize kararı İngiltere makamlarının takdirindedir. Yaz okulu başvurularında
 
 Ziyaretçi vizesi retlerinde genellikle itiraz hakkı yoktur; ret gerekçesi giderilerek yeniden başvuru yapılır. Bu konuda [vize reddi sonrası ne yapılmalı?](/bilgi-bankasi/vize-reddi-sonrasi) rehberimiz yol gösterir.
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
+
 ## Vize dosyanızı birlikte hazırlayalım
 
 Muvafakatnameden banka dökümlerine kadar dosyanın tutarlı ve eksiksiz olmasını sağlıyor, randevu sürecini takip ediyoruz. Ayrıntılar için [vize danışmanlığı](/hizmetler/vize-danismanligi) sayfamıza bakın, program seçenekleri için [İngiltere yaz okulları](/yurtdisi-yaz-okullari/ingiltere) sayfamızı inceleyin ya da [ücretsiz ön görüşme](/basvuru) için formu doldurun.

@@ -5,7 +5,7 @@
   "description": "İngiltere yaz okulu rehberi 2027: 7–17 yaş için dil, aktivite ve geziyi birleştiren gözetimli programlar; yaş grupları, şehirler, kampüs tipleri ve bütçe.",
   "category": "Yaz Okulu",
   "date": "2026-10-02",
-  "updated": "2026-10-02",
+  "updated": "2027-01-02",
   "image": "/img/blog/oxford-radcliffe-camera.jpg",
   "imageAlt": "Oxford’da çimlerle çevrili Radcliffe Camera ve arkasında şehrin kolejleri",
   "focusKeyword": "ingiltere yaz okulu",
@@ -21,8 +21,29 @@
   "programs": [
     "yaz"
   ],
-  "faqs": [],
+  "faqs": [
+    {
+      "q": "İngiltere yaz okulu kaç yaşından itibaren uygundur?",
+      "a": "Programların çoğu 7–17 yaş arasını kabul eder. 7–11 yaşta 1–2 haftalık, kapalı kampüste geçen programlar daha uygundur. 18 yaşını dolduran öğrenciler yetişkin dil okuluna yönlendirilir."
+    },
+    {
+      "q": "İngiltere yaz okulu fiyatları 2027’de ne kadar?",
+      "a": "Okulların kendi listelerine göre 2 haftalık yatılı program yaklaşık 1.750–4.350 £. Fiyat şehre, kampüse ve dahil olan hizmetlere göre değişir. Uçak bileti ve vize çoğunlukla ayrıdır."
+    },
+    {
+      "q": "İngiltere yaz okulu için hangi vize gerekir?",
+      "a": "Türk vatandaşı öğrenciler 6 aya kadar olan yaz okulları için Standard Visitor vizesine başvurur. 18 yaş altında ebeveyn izni ve ebeveynin finansal belgeleri istenir."
+    },
+    {
+      "q": "İngiltere yaz okuluna ne zaman kayıt yaptırmalı?",
+      "a": "Popüler kampüsler ocak – mart arasında dolmaya başlar. Vize süresini de hesaba katarak kaydı en geç nisan sonunda tamamlamanızı öneririz."
+    },
+    {
+      "q": "İngiltere yaz okulunun güvenilir olduğunu nasıl anlarım?",
+      "a": "Önce okulun British Council gibi bir kurumdan akredite olup olmadığını kontrol edin. Ardından gözetmen oranını, gece yoklamasını, kampüs giriş kontrolünü ve acil durum hattını yazılı olarak sorun."
+    }
+  ],
   "draft": false,
-  "readMin": 2,
-  "words": 499
+  "readMin": 4,
+  "words": 817
 }

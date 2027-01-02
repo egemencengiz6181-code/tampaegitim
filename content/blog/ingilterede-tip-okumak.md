@@ -103,6 +103,8 @@ UKMLA tıp programının içine yerleşmiştir; ayrı bir “denklik sınavı”
 
 Kontenjan, maliyet ya da A-Level/IB şartı nedeniyle İngiltere zor görünüyorsa, Avrupa’da İngilizce tıp programları güçlü bir seçenektir. Macaristan, Polonya, Çekya ve İtalya’da 6 yıllık İngilizce programlar daha düşük ücretli ve kendi giriş sınavlarıyla alınır. Genel çerçeve: [Avrupa’da tıp eğitimi](/bilgi-bankasi/avrupada-tip-egitimi). Ücretler: [Macaristan](/fiyatlar/macaristan-tip-fakultesi-ucretleri), [Polonya](/fiyatlar/polonya-tip-fakultesi-ucretleri), [Çekya](/fiyatlar/cekya-tip-fakultesi-ucretleri) ve [İtalya](/fiyatlar/italya-tip-fakultesi-ucretleri) tıp fakültesi ücretleri.
 
+**Resmi kaynaklar:** [UCAT](https://www.ucat.ac.uk/), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [YÖK denklik](https://denklik.yok.gov.tr/tr)
+
 ## Tıp planınızı birlikte kuralım
 
 Lise programınız, UCAT hazırlığınız ve B planınızla birlikte 2028 girişine yönelik bir yol haritasını ücretsiz ön görüşmede birlikte çıkaralım. [Ücretsiz ön görüşme için başvurun](/basvuru).

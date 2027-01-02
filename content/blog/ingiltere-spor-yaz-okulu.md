@@ -1,4 +1,4 @@
-## İngilizce + spor yaz okulu nedir?
+## İngiltere spor yaz okulu nedir?
 
 Bazı çocuklar için sabahları ders, öğleden sonraları gezi yapılan klasik bir yaz okulu yeterince heyecan verici değildir. Futbolu, tenisi ya da atları seven bir öğrenci için en iyi motivasyon, sevdiği sporu her gün yapabilmektir. İngilizce + spor programları tam da bunun için tasarlanmıştır: Sabahları İngilizce dersi, öğleden sonraları ise uzman antrenörlerle spor eğitimi.
 
@@ -75,6 +75,8 @@ Türk vatandaşı öğrenciler İngiltere yaz okulları için Standard Visitor v
 - **Sporu seviyor ama İngilizcesi zayıfsa:** Spor programı, İngilizce konuşmaya cesaret etmek için en doğal ortamdır. Sahada iletişim kurmak, sınıftan daha az utandırır.
 - **Yoğun bir İngilizce hedefi varsa:** Spor saatleri az olan ya da yalnızca birkaç öğleden sonra spor içeren bir program daha dengeli olabilir.
 - **Kulüpte oynuyorsa:** İleri seviye grubu olan, antrenör yeterliliği belli programları seçin.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
 
 ## Doğru programı birlikte seçelim
 

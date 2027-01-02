@@ -14,7 +14,7 @@ Bunun pratik bir sebebi var. UCAS’ta en fazla beş tercih yapabilirsiniz ve be
 
 **3. Lisede hangi dersleri aldım?** Birçok bölüm belirli derslerde başarı ister. Bu şart, özellikle foundation programında hangi modülleri seçeceğinizi de belirler.
 
-## Bölümlere göre sık görülen ders şartları
+## İngiltere’de bölüm seçimi ve ders şartları
 
 | Bölüm alanı | Sık istenen dersler | Not |
 |---|---|---|
@@ -70,6 +70,10 @@ Genel tablo için [İngiltere’nin en iyi üniversiteleri](/blog/ingilterenin-e
 ## Hâlâ kararsızsanız
 
 Kararsızlık normaldir ve genelde birkaç küçük adımla çözülür. Birçok İngiliz üniversitesi bölüm sayfalarında örnek dersler ve online tanıtım dersleri yayımlar. Lise yıllarında katılınan akademik bir yaz programı da bir alanı yakından görmenin iyi bir yoludur: [liseliler için İngiltere yaz okulu](/blog/liseliler-icin-ingiltere-yaz-okulu). Bir alana ilgi duyuyorsanız, o alanda bir kitap okumak ya da kısa bir online kurs bitirmek hem kararınızı netleştirir hem de kişisel beyanınıza somut bir cümle kazandırır.
+
+Bölüm yazılarımız da yardımcı olur: [psikoloji](/blog/ingilterede-psikoloji-okumak), [hukuk](/blog/ingilterede-hukuk-okumak), [ekonomi](/blog/ingilterede-ekonomi-okumak) ve [mimarlık](/blog/ingilterede-mimarlik-okumak).
+
+**Resmi kaynaklar:** [Discover Uni bölüm verileri](https://discoveruni.gov.uk/), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications)
 
 ## Bölüm seçimini birlikte yapalım
 

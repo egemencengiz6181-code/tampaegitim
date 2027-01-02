@@ -66,9 +66,13 @@ Pratikte üç tip hedef görüyoruz:
 
 Hedefiniz bir başvuru tarihine yetişmekse, sınav tarihini ve sonuç açıklanma süresini de takvime ekleyip geriye doğru planlayın. İngiltere'de 6 aydan uzun İngilizce kursları için Short-term Study vizesi gerektiğini de unutmayın.
 
+Uzun dönem planlayanlar için vize ve bütçe hesabını [İngiltere’de 6 ay dil okulu](/blog/ingilterede-6-ay-dil-okulu) yazımızda yaptık.
+
 ## Yurt dışında dil okulu mu, Türkiye'de kurs mu?
 
 Türkiye'de haftada 4–6 saatlik bir kursla 200 saatlik bir seviye geçişi yaklaşık bir yılı bulur. Yurt dışında haftada 25 derslik bir programda aynı saat 2–3 ayda tamamlanır ve ders dışı maruziyet bu süreyi destekler. İngiltere'de 4 haftalık dil eğitimi 1.000 £'dan başlayan fiyatlarla planlanabiliyor; seçenekler için [yurt dışı dil okulları](/yurtdisi-dil-okullari) ve [İngiltere dil okulları](/yurtdisi-dil-okullari/ingiltere) sayfalarımıza, Avrupa'da daha uygun bir alternatif için [Malta dil okullarına](/yurtdisi-dil-okullari/malta) bakabilirsiniz.
+
+**Resmi kaynaklar:** [Avrupa Konseyi: CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages)
 
 ## Size uygun süreyi birlikte belirleyelim
 

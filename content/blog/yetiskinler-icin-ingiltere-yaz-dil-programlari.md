@@ -25,6 +25,8 @@ Yaş gruplu programlar her şehirde ve her hafta açılmayabilir; bazı okullar 
 
 Kısa süreli bir yaz programında en verimli seçenek genellikle yoğun genel İngilizce veya genel İngilizce + birebir ders kombinasyonudur. Sınav hazırlık kursları ise belirli başlangıç tarihleri ve minimum süre şartıyla açılabilir.
 
+Çalışma hakkı da arıyorsanız [work and study yaş sınırı](/blog/work-and-study-yas-siniri-var-mi) yazımıza bakın.
+
 ## Yaz sezonunda dil okulu: neye hazırlıklı olmalısınız?
 
 Haziran–ağustos arası, İngiltere dil okullarında öğrenci sayısının en yüksek olduğu dönemdir. Bunun pratik sonuçları:
@@ -74,6 +76,8 @@ Vize başvurusunda kurs kabul belgesi, ödeme belgesi, banka hesap dökümü, i�
 İngiltere'de 4 haftalık dil eğitimi, yalnızca ders ücreti olarak 1.000 £'dan başlayan fiyatlarla planlanabilir; konaklama, uçak bileti, vize ve sigorta ayrıca hesaplanır. Okul ve şehir bazında başlangıç fiyatlarını [İngiltere dil okulları fiyat listesinde](/ingiltere-dil-okullari-fiyat-listesi) bulabilirsiniz. Yaz haftalarında sezon farkları nedeniyle toplam maliyet bu başlangıç fiyatlarının üzerinde olabilir.
 
 Her şeyi tek fiyatta görmek isteyenler için [Her Şey Dahil Londra paketimiz](/her-sey-dahil-paketler/londra) 18 yaş üstü katılımcılar için 2–10 hafta arasında planlanır ve İngilizce eğitimi, özel banyolu yurt odası, uçak bileti, vize ücreti ve sağlık sigortasını kapsar.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
 
 ## Yaz programınızı birlikte planlayalım
 

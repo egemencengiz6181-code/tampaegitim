@@ -4,7 +4,7 @@
 
 Bu yaş grubunda iyi bir program seçmek, çocuğun hem yaşına hem de hedefine bakmayı gerektirir. 13 yaşındaki bir öğrenci ile 17 yaşındaki bir öğrenci aynı kampüste olabilir, ama aynı sınıfta, aynı kurallarla ve aynı serbestlikte değildir. Genel bilgi için [İngiltere yaz okulu rehberi](/blog/ingiltere-yaz-okulu-rehberi) yazımıza, küçük yaşlar için [çocuklar için İngiltere yaz okulu](/blog/cocuklar-icin-ingiltere-yaz-okulu) yazımıza bakabilirsiniz.
 
-## Program türleri: hangisi kime uygun?
+## Liseliler için İngiltere yaz okulu türleri: hangisi kime uygun?
 
 | Program türü | Kimin için uygun? | Dikkat edilecek nokta |
 |---|---|---|
@@ -19,6 +19,8 @@ Genel programlarda dersler çoğunlukla sabahları, günde yaklaşık 3 saat yap
 ### Akademik programlar hakkında dürüst bir not
 
 “Oxford yaz okulu” ya da “Cambridge yaz okulu” diye tanıtılan programların büyük çoğunluğu üniversitenin kendisi tarafından değil, yazın kolej binalarını kiralayan özel kurumlar tarafından düzenlenir. Bu, programın kötü olduğu anlamına gelmez. Bu kurumların birçoğu çok iyi programlar yürütür. Ama veli olarak kimin düzenlediğini, dersleri kimin verdiğini ve sınıfların kaç kişi olduğunu sormalısınız. Ayrıntılar: [Oxford ve Cambridge yaz okulu](/blog/oxford-cambridge-yaz-okulu).
+
+Spora ağırlık vermek isteyen öğrenciler için [İngiltere spor yaz okulu](/blog/ingiltere-spor-yaz-okulu) programlarını ayrıca anlattık.
 
 ## 13–14 yaş: ilk uzun ayrılık
 
@@ -51,6 +53,8 @@ Bu yaşta şehir kampüsleri öne çıkar: Londra, Oxford, Cambridge, Canterbury
 Türk vatandaşı öğrenciler İngiltere yaz okulları için Standard Visitor vizesine başvurur. 18 yaş altı başvurularda noter onaylı muvafakatname, ebeveyn finansal belgeleri ve okulun kabul belgesi istenir. Adımlar: [İngiltere yaz okulu vizesi](/blog/ingiltere-yaz-okulu-vize).
 
 Refakatsiz çocuk hizmetinin hangi yaşlarda zorunlu ya da isteğe bağlı olduğu havayoluna göre değişir. Uygun dönemlerde öğrenciler [refakatli grup uçuşlarımızla](/bilgi-bankasi/grup-yaz-okulu) da seyahat edebilir. Popüler kampüsler kışın dolmaya başladığı için kaydın en geç nisan sonuna kadar tamamlanmasını öneriyoruz: [2027 kayıt takvimi](/blog/ingiltere-yaz-okulu-kayit-takvimi).
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
 
 ## Liseli öğrenciniz için doğru programı birlikte seçelim
 

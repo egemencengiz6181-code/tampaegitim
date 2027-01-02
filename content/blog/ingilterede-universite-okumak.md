@@ -27,6 +27,8 @@ Son satır sık sorulan bir konudur: bazı İngiliz üniversiteleri, Türk lise 
 
 Foundation’ı düşünüyorsanız ayrıntılı rehberimizi okuyun: [İngiltere’de foundation programı](/blog/ingilterede-foundation-programi). IB, A-Level ve AP farkları için: [IB, A-Level ve AP](/bilgi-bankasi/ib-a-level-ap).
 
+Türkiye’de üniversiteye başladıysanız [İngiltere’ye yatay geçiş](/blog/ingiltereye-yatay-gecis) de mümkün olabilir.
+
 ## Adım 3: Bütçenizi gerçekçi hesaplayın
 
 Üniversite listesini çıkarmadan önce bütçe aralığınızı bilmek, hangi üniversitelere başvuracağınızı doğrudan belirler. 2026–2027 için yaklaşık aralıklar:
@@ -37,6 +39,8 @@ Foundation’ı düşünüyorsanız ayrıntılı rehberimizi okuyun: [İngiltere
 - **Yaşam gideri:** Londra’da aylık yaklaşık 1.300–2.400 £, diğer şehirlerde 850–1.900 £
 
 Student vizesi başvurusunda ilk yılın kalan harcını ve en fazla 9 aylık yaşam giderini 28 gün boyunca hesapta tutmanız gerekir. Bu yüzden ilk yılın nakit ihtiyacı sonraki yıllardan belirgin biçimde yüksektir. Üniversite bazında tablo: [İngiltere üniversite fiyatları](/fiyatlar/ingiltere-universite-fiyatlari).
+
+Londra düşünüyorsanız ayrı bir hesap gerekir: [Londra’da üniversite okumak](/blog/londrada-universite-okumak).
 
 ## Adım 4: UCAS başvurusunu planlayın
 
@@ -70,6 +74,8 @@ Lisans öğrencileri dönem içinde haftada 20 saate kadar, foundation öğrenci
 - **Bütçeyi yalnızca harç üzerinden hesaplamak:** Vize ücreti, IHS ve 28 gün boyunca hesapta tutulacak yaşam gideri, ilk yılın nakit ihtiyacını belirgin biçimde artırır.
 - **Kişisel beyanı genel yazmak:** Bölüme ilgiyi gösteren okumalar, projeler ve deneyimler somut örneklerle anlatılmalıdır.
 
+Süreci velinizle yürütüyorsanız [İngiltere üniversite veli rehberini](/blog/ingilterede-universite-veli-rehberi) birlikte okuyun.
+
 ## Kısa kontrol listesi
 
 - Diplomanızın ve okulunuzun hedef üniversitede doğrudan kabul alıp almadığını kontrol ettiniz mi?
@@ -78,6 +84,8 @@ Lisans öğrencileri dönem içinde haftada 20 saate kadar, foundation öğrenci
 - IELTS hedefiniz ve sınav tarihiniz belli mi?
 - UCAS son tarihini ve kişisel beyan takvimini planladınız mı?
 - Türkiye’ye dönüş ihtimaline karşı [YÖK denkliği](/bilgi-bankasi/yok-denkligi) koşullarına baktınız mı?
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [Discover Uni bölüm verileri](https://discoveruni.gov.uk/)
 
 ## Kararı birlikte verelim
 

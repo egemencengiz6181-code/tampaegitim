@@ -21,6 +21,8 @@ MEng, yüksek lisansı ayrıca okumadan dört yılda tamamlamanızı sağlar ve 
 
 Yazılımla ilgileniyorsanız mühendislik yerine bilgisayar bilimi programları da uygun olabilir: [İngiltere’de bilgisayar bilimi okumak](/blog/ingilterede-bilgisayar-bilimi-okumak)
 
+Tasarım tarafı ağır basıyorsa [İngiltere’de mimarlık okumak](/blog/ingilterede-mimarlik-okumak) yazımıza bakın.
+
 ## Akreditasyon neden önemli?
 
 İngiltere’de mühendislik programları, Engineering Council adına mesleki kuruluşlar tarafından akredite edilir. Örneğin makine mühendisliğinde IMechE, elektrik ve elektronikte IET, inşaatta ICE, kimya mühendisliğinde IChemE akreditasyon veren kuruluşlardır.
@@ -50,7 +52,7 @@ Mühendislik komisyonları, problem çözme merakınızı somut örneklerle gör
 
 Yeni üç sorulu format için: [personal statement nasıl yazılır?](/bilgi-bankasi/personal-statement-nasil-yazilir)
 
-## Hangi üniversiteler?
+## İngiltere’de mühendislik okumak için hangi üniversiteler?
 
 Mühendislikte güçlü üniversiteler arasında Cambridge, Imperial College London, Oxford, UCL, Bristol, Manchester, Southampton, Sheffield, Loughborough, Bath ve Nottingham sayılabilir. Ancak doğru üniversite yalnızca sıralamaya göre seçilmemelidir. Dal içeriği, laboratuvar olanakları, akreditasyon, staj yılı seçeneği ve giriş şartlarınıza uygunluk da en az sıralama kadar önemlidir.
 
@@ -67,6 +69,8 @@ Mühendislikte güçlü üniversiteler arasında Cambridge, Imperial College Lon
 - **“Matematik notum düşük ama foundation’da kapatırım”:** Mühendislik foundation programları da matematikte belirli bir temel bekler. Eksiklerinizi başvurudan önce tamamlamak kabul şansınızı artırır.
 - **“BEng ile MEng arasında fark yok”:** MEng, yüksek lisans düzeyini de içerir ve Chartered Engineer yolunda avantaj sağlar.
 - **“Her mühendislik programı akreditelidir”:** Değildir. Akreditasyonu program bazında kontrol etmek gerekir.
+
+**Resmi kaynaklar:** [Engineering Council](https://www.engc.org.uk/), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [YÖK denklik](https://denklik.yok.gov.tr/tr)
 
 ## Mühendislik başvurunuzu birlikte planlayalım
 

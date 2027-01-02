@@ -50,6 +50,8 @@ Gelirden bağımsız, akademik başarıya göre verilen burslar da vardır ve ge
 
 Başarı bursu ile DSU her zaman birlikte alınamaz. Polimi çağrısı, DSU bursunun başka kamu veya özel kurumların benzer yardımlarıyla birleştirilemeyeceğini, böyle bir durumda öğrencinin birini seçeceğini yazıyor; mükemmellik programlarına verilen ödüller gibi birkaç istisna sayılıyor. Hangisinin daha avantajlı olduğunu tutarları yan yana koyarak hesaplayın.
 
+Harcı tamamen karşılayan bir devlet bursu arıyorsanız Macaristan’ın [Stipendium Hungaricum](/blog/stipendium-hungaricum-bursu) bursuna bakın.
+
 ## İtalya Hükümeti bursu: Invest Your Talent in Italy
 
 İtalya Dışişleri Bakanlığı’nın Invest Your Talent in Italy programı **lisans için değil**, yüksek lisans ve ileri düzey programlar içindir. Alanlar mühendislik ve ileri teknolojiler, mimarlık ve tasarım, ekonomi ve yönetimdir; dersler tamamen İngilizcedir ve program bir İtalyan şirketinde staj içerir. Seçilen adaylara dokuz aylık burs verilir. Ankara Büyükelçiliği 2026–2027 çağrısını duyurdu; son başvuru 11 Mayıs 2026 saat 18.00’di (İtalya saati).
@@ -75,6 +77,10 @@ Vize için gösterilen mali yeterlilik burstan bağımsızdır. DSU sonucu vized
 Burs tutarları Milano ile Torino arasında birbirine yakın, kira ise çok farklıdır. Bu yüzden aynı burs Torino veya Padova’da yaşam giderinin büyük kısmını karşılarken Milano’da kiranın ancak bir bölümüne yeter. Fiyatlar sayfamızdaki örnek hesapta, [Torino Politeknik](/universiteler/italya/torino-politeknik-universitesi)’te DSU burslu bir mühendislik öğrencisinin net yıllık maliyeti burs düşülünce yaklaşık 4.300 €’ya iniyor. Bölüm ve şehir seçeneklerini [İtalya’da üniversite](/lisans-programlari/italya) sayfasında karşılaştırabilirsiniz.
 
 Bölüm seçimi henüz net değilse [İtalya’da sınavsız üniversite](/blog/italyada-sinavsiz-universite) yazısında serbest girişli bölümleri bulabilirsiniz. İtalya'yı ücretsiz harçlı Almanya ile tartıyorsanız [İtalya mı Almanya mı](/blog/italya-mi-almanya-mi) karşılaştırmasına bakın.
+
+Akdeniz’de bir başka seçenek için [İspanya’da foundation](/blog/ispanyada-foundation-egitimi-ile-universiteye-gecis) yazımıza bakın.
+
+**Resmi kaynaklar:** [Universitaly](https://www.universitaly.it/)
 
 ## Burs planınızı birlikte kuralım
 

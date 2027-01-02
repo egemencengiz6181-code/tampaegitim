@@ -80,6 +80,10 @@ Yine de popüler bölümlerde kontenjanlar erken dolabilir. Eylül 2027 girişi 
 
 Foundation hakkında ayrıntılı bilgi için: [İngiltere foundation programı](/blog/ingilterede-foundation-programi)
 
+Liseyi henüz bitirmediyseniz [İngiltere’de A-Level okumak](/blog/ingilterede-a-level-okumak) seçeneğini de karşılaştırın.
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications)
+
 ## Size uygun yolu birlikte belirleyelim
 
 Ücretsiz ön görüşmede not ortalamanızı, İngilizce seviyenizi, bütçenizi ve hedef bölümünüzü birlikte değerlendiriyor; foundation, International Year One veya doğrudan lisans arasından size en uygun yolu belirliyoruz. Ayrıntılar için [İngiltere’de üniversite eğitimi](/ingiltere-universite-basvuru) sayfamıza bakabilir ya da [ücretsiz görüşme için başvurabilirsiniz](/basvuru).

@@ -25,17 +25,19 @@ Burs; lisans, yüksek lisans, tek aşamalı yüksek lisans (tıp, diş hekimliğ
 
 ## 2027-28 takvimi: ne zaman başvurulur?
 
-2027-28 akademik yılı çağrısının kesin tarihleri bu yazının yayımlandığı tarihte (Kasım 2026 sonu) henüz açıklanmadı. Önceki yılların düzeni şöyleydi:
+**2027-28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati, Türkiye’de 16.00).** Programı yürüten Tempus Public Foundation, süreyi 22 Aralık 2026 tarihli [duyuruyla](https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants) bu tarihe uzattı. Aynı duyuruya göre stipendiumhungaricum.hu 23 Aralık – 4 Ocak arasında kapalı. Başvuru sistemi ve belgeler bu sürede de açık.
+
+Takvimin geri kalanı için beklenti önceki yıllara dayanıyor:
 
 | Aşama | Önceki yıllarda | 2027-28 için beklenti |
 |---|---|---|
-| Online başvurunun açılması | Kasım | Kasım 2026 sonu – Aralık 2026 |
-| Son başvuru tarihi | 15 Ocak, 14.00 (Orta Avrupa saati) — 2026-27 için 15 Ocak 2026 | Ocak 2027 ortası (resmî çağrıyla teyit edilmeli) |
+| Online başvurunun açılması | Kasım | Açık |
+| Son başvuru tarihi | 15 Ocak, 14.00 (Orta Avrupa saati) — 2026-27 için 15 Ocak 2026 | **1 Şubat 2027, 14.00 (Orta Avrupa saati)** |
 | Üniversite değerlendirmesi: sınav ve mülakatlar | Şubat – Nisan | Şubat – Nisan 2027 |
 | Ortak ülke (MEB) aday gösterme ve sonuçlar | İlkbahar – yaz başı | Haziran 2027 civarı |
 | Vize, yurt ve yerleşme | Temmuz – Ağustos | Eylül 2027 başlangıcı için |
 
-Başvuru açıldığında hem resmî burs portalını (stipendiumhungaricum.hu) hem de MEB’in Macaristan burs duyurusunu takip edin. Bu takvim, Macaristan’daki ücretli başvurulardan (genellikle ilkbahar) daha erkendir. Bu yüzden belgelerinizi **aralık ayı içinde** hazır etmenizi öneririz.
+Hem resmî burs portalını (stipendiumhungaricum.hu) hem de MEB’in Macaristan burs duyurusunu takip edin. MEB’in kendi son tarihi daha erken olabilir. Bu takvim, Macaristan’daki ücretli başvurulardan (genellikle ilkbahar) daha erkendir. Bu yüzden belgelerinizi **ocak ayının ortasına kadar** hazır etmenizi öneririz.
 
 ## Türkiye’den başvuru: iki aşamalı süreç
 
@@ -70,7 +72,7 @@ Bursa Macaristan’daki birçok devlet üniversitesi katılır. Türk öğrencil
 
 1. **İki tercihi stratejik kullanın:** Bir rekabetçi (Budapeşte’de popüler bir program), bir de daha ulaşılabilir (taşrada veya daha az talep gören bir program) tercih yapın.
 2. **Motivasyon mektubunu programa özel yazın:** Programın derslerine, araştırma alanlarına ve neden Macaristan’ı seçtiğinize değinin. Tüm tercihlere aynı metni göndermeyin.
-3. **Dil belgesini erken alın:** Başvuru ocak ortasında kapandığı için IELTS veya TOEFL’a en geç aralık başında girin.
+3. **Dil belgesini erken alın:** 2027-28 başvurusu 1 Şubat’ta kapanıyor. Elinizde belge yoksa IELTS veya TOEFL’a ocağın ilk yarısında girin. Sonraki yıl için sınavı aralık başına kadar tamamlayın.
 4. **Not ortalamanızı güçlü gösterin:** Burs rekabetçidir; notlar değerlendirmenin önemli bir parçasıdır.
 5. **Giriş sınavına hazırlanın:** Mühendislik ve fen programlarında matematik ve fizik, sağlık alanlarında biyoloji ve kimya soruları gelebilir.
 6. **MEB aşamasını unutmayın:** Yalnızca burs portalına başvurup MEB sistemindeki adımı atlamak, sık yapılan ve başvuruyu riske atan bir hatadır.
@@ -82,6 +84,8 @@ Macaristan’dan alınan diplomanın Türkiye’de kullanılabilmesi için YÖK 
 ## Burs alamazsam ne olur?
 
 Stipendium Hungaricum alamayan adaylar için ücretli programlar güçlü bir alternatiftir. Macaristan’da İngilizce lisans programları yıllık yaklaşık 3.600–8.000 € arasındadır ve yaşam maliyeti Batı Avrupa’ya göre belirgin şekilde düşüktür. Bazı üniversiteler başarılı öğrencilere ücret indirimi de sunar. Ücretli programların başvuruları genellikle ilkbaharda olduğu için, burs sonucu beklenirken paralel başvuru planlanabilir. Ülke hakkında genel bilgi: [Macaristan’da üniversite](/lisans-programlari/macaristan) ve [Macaristan’da yüksek lisans](/yurtdisi-yuksek-lisans/macaristan)
+
+**Resmi kaynaklar:** [Stipendium Hungaricum: 1 Şubat 2027 son başvuru duyurusu](https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants)
 
 ## Başvurunuzu birlikte planlayalım
 

@@ -68,6 +68,8 @@ Hazırlık süresini tahmin etmek için: [İngilizce öğrenme süresi kaç ay?]
 - **Foundation veya pre-master:** Dil desteği programın içindedir: [İngiltere’de foundation programı](/blog/ingilterede-foundation-programi), [pre-master programları](/bilgi-bankasi/pre-master-programlari).
 - **Yurt dışında IELTS hazırlık:** İngiltere’de sınav hazırlık modüllü bir [dil okulu programı](/yurtdisi-dil-okullari/ingiltere), dil seviyesini ortamın içinde hızla yükseltir. Süre ve takvim: [İngiltere’de IELTS kursu](/blog/ingilterede-ielts-kursu).
 
+**Resmi kaynaklar:** [gov.uk: Student vizesi İngilizce şartı](https://www.gov.uk/student-visa/knowledge-of-english), [IELTS](https://ielts.org/)
+
 ## Hedef skorunuzu birlikte belirleyelim
 
 Hangi program için hangi sınava, hangi skorla girmeniz gerektiğini başvuru listenize göre ücretsiz ön görüşmede birlikte çıkaralım. Üniversite ve yüksek lisans başvurusu düşünüyorsanız [İngiltere’de üniversite](/lisans-programlari/ingiltere) ve [İngiltere’de yüksek lisans](/yurtdisi-yuksek-lisans/ingiltere) sayfalarımıza da göz atın. [Ücretsiz ön görüşme için başvurun](/basvuru).

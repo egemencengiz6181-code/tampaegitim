@@ -117,6 +117,10 @@ Bu soruların tamamını ve iyi bir cevabın neye benzediğini [İngiltere yaz o
 
 Yaz okulları 7–17 yaş içindir. 18 yaş ve üzeri katılımcılar için eğitim, konaklama, uçak bileti, vize ücreti ve sigortanın tek fiyatta toplandığı [Her Şey Dahil Londra paketimiz](/her-sey-dahil-paketler/londra) 2 hafta için £2.950'den başlıyor.
 
+Süre bütçeyi doğrudan etkiler. Karar vermeden önce [İngiltere yaz okulu kaç hafta olmalı?](/blog/ingiltere-yaz-okulu-kac-hafta) yazımıza göz atın.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
+
 ## Kişiye özel 2027 teklifi alın
 
 Okulların güncel 2027 fiyatlarını ve kampanyalarını takip ediyor, çocuğunuzun yaşına uygun 2–3 seçeneği tüm kalemleriyle yazılı ve karşılaştırmalı olarak sunuyoruz. [Ücretsiz ön görüşme](/basvuru) formunu doldurabilir veya İzmir ofisimizde yüz yüze görüşebilirsiniz.

@@ -78,6 +78,8 @@ Yüksek lisans için Student vizesi gerekir. Ders ağırlıklı (taught) yüksek
 
 Programı başarıyla bitiren öğrenciler iş teklifi olmadan Graduate Route’a başvurabilir. 1 Ocak 2027 ve sonrasındaki başvurularda süre 18 aydır; yani Eylül 2027’de başlayan bir yüksek lisansın mezunları bu süreye tabi olacaktır. Ayrıntılar: [İngiltere’de mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).
 
+**Resmi kaynaklar:** [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [gov.uk: Graduate vizesi](https://www.gov.uk/graduate-visa)
+
 ## Başvurunuzu birlikte hazırlayalım
 
 Ortalamanızın hedef programlara uyup uymadığını, motivasyon mektubunuzu ve burs takvimini ücretsiz ön görüşmede birlikte değerlendirelim. İzmir’deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimize gelebilir veya online görüşebilirsiniz. [Ücretsiz ön görüşme için başvurun](/basvuru).

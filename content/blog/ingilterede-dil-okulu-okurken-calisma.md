@@ -4,7 +4,7 @@ Kısa cevap: İngiltere'de dil okulu için verilen vizelerle çalışma izni yok
 
 Bu yazıda "İngiltere dil okulu çalışma izni" konusunu vize türüne göre açıyor, gönüllü çalışma ve staj kurallarını, kuralları ihlal etmenin sonuçlarını ve okurken yasal olarak çalışmak isteyenler için alternatif ülkeleri anlatıyoruz. Kurallar gov.uk'ta yayımlanan güncel düzenlemelere göre derlendi; başvurudan önce son durumu birlikte kontrol ediyoruz.
 
-## Vize türüne göre çalışma hakkı
+## İngiltere dil okulu çalışma izni: vize türüne göre haklar
 
 | Vize | Kimler için | Çalışma hakkı |
 |---|---|---|
@@ -69,6 +69,8 @@ Dil eğitimini yasal çalışmayla birleştirmek istiyorsanız İngiltere yerine
 
 Avrupa'da kalmak isteyen ve İngilizceyi çalışarak geliştirmek isteyen öğrencilerin çoğu İrlanda'yı tercih ediyor; iki ülkeyi karşılaştırmak için [Avustralya mı, İrlanda mı?](/bilgi-bankasi/avustralya-mi-irlanda-mi) yazımıza da göz atabilirsiniz.
 
+Bu ülkelerde yaşınız sorun olur mu? [Work and study yaş sınırı](/blog/work-and-study-yas-siniri-var-mi) yazımızda ülke ülke anlattık.
+
 ## Dil kursundan sonra İngiltere'de vize değiştirebilir miyim?
 
 Hayır, kural olarak değiştiremezsiniz. Short-term Study vizesiyle İngiltere içinden başka bir vizeye geçilemez ve vize uzatılamaz; Standard Visitor sahipleri de İngiltere'deyken Student vizesine geçemez. Dil kursunun ardından İngiltere'de üniversite veya foundation okumak istiyorsanız Türkiye'ye dönüp CAS ile yeni bir Student vizesi başvurusu yapmanız gerekir. Bu yolu baştan planlarsanız dil kursu ve akademik program arasında zaman kaybetmezsiniz; seçenekler için [İngiltere'de lisans](/lisans-programlari/ingiltere) sayfamıza bakabilirsiniz.
@@ -76,6 +78,8 @@ Hayır, kural olarak değiştiremezsiniz. Short-term Study vizesiyle İngiltere 
 ## İngiltere'de çalışmadan dil okulu bütçesi nasıl kurulur?
 
 Çalışma geliri olmayacağı için bütçeyi baştan, kalış süresinin tamamına göre kurmak gerekir. İngiltere'de 4 haftalık dil eğitimi 1.000 £'dan başlayan fiyatlarla planlanabiliyor; konaklama ve günlük giderler şehre göre büyük fark gösterir. Kalem kalem bir hesap için [İngiltere'de öğrenci yaşam maliyeti](/blog/ingilterede-ogrenci-yasam-maliyeti) yazımıza, programlar için [İngiltere dil okulları](/yurtdisi-dil-okullari/ingiltere) sayfamıza bakabilirsiniz. Daha düşük bütçeyle daha uzun kalmak isteyenler için Manchester, Liverpool veya Leeds gibi şehirler iyi birer seçenek.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: Short-term Study vizesi](https://www.gov.uk/visa-to-study-english), [gov.uk: Student vizesi](https://www.gov.uk/student-visa)
 
 ## İngiltere mi, çalışma hakkı olan bir ülke mi? Birlikte karar verelim
 

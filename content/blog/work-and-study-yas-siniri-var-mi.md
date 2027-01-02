@@ -56,6 +56,8 @@ Working Holiday (ya da Avustralya'daki adıyla Work and Holiday) vizesi bir öğ
 
 Yani 30 yaşını geçtiyseniz ya da Working Holiday kontenjanına giremediyseniz, okula kayıtla yürüyen work and study programları hâlâ açık bir seçenektir. İki ülkeyi karşılaştırmak için [Avustralya mı, İrlanda mı?](/bilgi-bankasi/avustralya-mi-irlanda-mi) yazımıza bakın.
 
+**Resmi kaynaklar:** [Avustralya öğrenci vizesi (subclass 500)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500), [Identità Malta](https://identita.gov.mt/)
+
 ## Size uygun ülkeyi birlikte seçelim
 
 Yaşınızı, dil seviyenizi, bütçenizi ve çalışma beklentinizi ön görüşmede birlikte değerlendirip beş ülkeden hangisinin gerçekçi olduğunu yazılı olarak çıkarıyoruz. Tüm seçenekler için [Work and Study](/work-and-study) sayfamıza göz atabilir ya da [ücretsiz ön görüşme için başvurabilirsiniz](/basvuru).

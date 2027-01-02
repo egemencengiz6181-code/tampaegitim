@@ -70,6 +70,8 @@ Kabaca hesaplarsak: devlette ücretsiz bir eyalette yıllık bütçe bloke hesap
 - CV ve motivasyon mektubu
 - Devlet üniversitelerinde gerekiyorsa uni-assist değerlendirmesi veya VPD
 
+**Resmi kaynaklar:** [Make it in Germany](https://www.make-it-in-germany.com/en/), [anabin veri tabanı](https://anabin.kmk.org/), [YÖK denklik](https://denklik.yok.gov.tr/tr)
+
 ## Hangi yolun size uygun olduğunu birlikte bulalım
 
 Transkriptinizin devlet üniversitelerinin ders şartlarını karşılayıp karşılamadığını, not ortalamanızın Alman sistemindeki karşılığını ve özel üniversite seçeneklerinin bütçenize uyup uymadığını ücretsiz ön görüşmede birlikte değerlendirelim. [Ücretsiz ön görüşme için başvurun](/basvuru).

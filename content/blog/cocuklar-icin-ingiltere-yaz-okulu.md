@@ -91,6 +91,10 @@ Pratikte bunun anlamı şudur: 7–12 yaş yaz okullarının büyük çoğunluğ
 
 Valizi hazırlarken çocuğunuzun eşyalarına isim etiketi yapıştırmayı unutmayın; tam liste için [İngiltere yaz okulu valiz listesi](/blog/ingiltere-yaz-okulu-valiz-listesi).
 
+Ülke kararını vermediyseniz [İngiltere, Malta ve İrlanda yaz okulu karşılaştırmamızı](/blog/yaz-okulu-ingiltere-mi-malta-mi-irlanda-mi) okuyun.
+
+**Resmi kaynaklar:** [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18), [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
+
 ## İlk yurt dışı deneyimini birlikte planlayalım
 
 Çocuğunuzun yaşını, İngilizce seviyesini ve karakterini dinleyip ona uygun junior programları karşılaştırıyoruz; uçuş, muvafakatname ve vize sürecini birlikte planlıyoruz. [Ücretsiz ön görüşme](/basvuru) için formu doldurabilir ya da [İzmir ofisimize](/izmir-yurt-disi-egitim) uğrayabilirsiniz.

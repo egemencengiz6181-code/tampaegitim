@@ -72,6 +72,8 @@ Yaz okullarının büyük çoğunluğu 2–3 hafta sürdüğü için kural genel
 
 Konaklama tipi fiyatı etkileyen kalemlerden biridir; ancak hangisinin daha uygun olduğu şehre, kampüse ve programa göre değişir. Teklifleri karşılaştırırken yemek sayısını, aile yanında okul servisi veya ulaşım kartının dahil olup olmadığını ve akşam aktivitelerini kontrol edin. Kalem kalem karşılaştırma için [İngiltere yaz okulu fiyatları](/blog/ingiltere-yaz-okulu-fiyatlari) yazımıza bakın.
 
+**Resmi kaynaklar:** [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
+
 ## Konaklama kararını birlikte verelim
 
 Çocuğunuzun yaşını, bağımsızlık düzeyini ve beklentisini dinleyip ona uygun konaklama modelini ve programı birlikte seçiyoruz; oda düzeni, yemek ve ulaşım bilgilerini okuldan yazılı olarak alıyoruz. [Ücretsiz ön görüşme](/basvuru) için formu doldurabilirsiniz.

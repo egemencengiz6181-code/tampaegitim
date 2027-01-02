@@ -103,6 +103,8 @@ Türk vatandaşı öğrenciler için vize gerekir; 18 yaş altı başvurunun bel
 
 18 yaşını doldurmuş öğrenciler yaz okulu yerine yetişkin dil okullarına katılır. Uçak bileti, yurt odası, vize ücreti ve sigortanın tek fiyatta olduğu [Her Şey Dahil Londra paketimize](/her-sey-dahil-paketler/londra) ya da [Londra dil okulları](/yurtdisi-dil-okullari/ingiltere/londra-dil-okullari) sayfamıza göz atabilirsiniz.
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [British Council akredite okul listesi](https://www.britishcouncil.org/education/accreditation/centres)
+
 ## Londra yaz okulu için ilk adım
 
 Çocuğunuzun yaşını, İngilizce seviyesini ve beklentisini konuşarak merkez kampüs mü, dış bölge mi, yoksa şehir dışında bir kampüs mü daha uygun, birlikte karar verelim. Ücretsiz ön görüşme için [başvuru formunu](/basvuru) doldurabilir ya da İzmir ve Aydın ofislerimizden randevu alabilirsiniz.

@@ -86,6 +86,8 @@ Yurt dışında üniversite hedefi olan öğrenciler için bu deneyim, ilerideki
 
 Fiyatları belirleyen kalemler için [İngiltere yaz okulu fiyatları](/blog/ingiltere-yaz-okulu-fiyatlari), vize belgeleri için [İngiltere yaz okulu vizesi](/blog/ingiltere-yaz-okulu-vize) yazılarımıza bakabilirsiniz. Akademik programlar kontenjan açısından daha sınırlı olduğundan [2027 kayıt takvimini](/blog/ingiltere-yaz-okulu-kayit-takvimi) erkenden takip etmek önemlidir. Tüm şehir ve programlar [İngiltere yaz okulları](/yurtdisi-yaz-okullari/ingiltere) sayfamızda.
 
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
+
 ## Ücretsiz ön görüşme
 
 Çocuğunuzun yaşına, İngilizce seviyesine ve ilgi alanına uygun Oxford veya Cambridge programını, düzenleyen kurumu açıkça belirterek birlikte değerlendirelim. Ön görüşme için [başvuru formunu](/basvuru) doldurabilir ya da İzmir ve Aydın ofislerimizden randevu alabilirsiniz.

@@ -26,10 +26,9 @@ Hesapta iki kalem birlikte görünmelidir:
 
 | Başvuru tarihi | Londra (aylık) | Londra dışı (aylık) | 9 ay toplam (Londra / dışı) |
 |---|---|---|---|
-| 29 Kasım 2026’ya kadar | 1.529 £ | 1.171 £ | 13.761 £ / 10.539 £ |
 | 30 Kasım 2026 ve sonrası | 1.570 £ | 1.203 £ | 14.130 £ / 10.827 £ |
 
-Eylül 2027 girişi için başvuranların neredeyse tamamı yeni tutarlara (1.570 £ / 1.203 £) tabi olacaktır. Belirleyici olan CAS ya da banka dökümünün değil, **vize başvurusunun tarihidir**. Üniversite yurduna peşin ödeme yaptıysanız bu tutarın bir kısmı yaşam giderinden düşülebilir.
+Eylül 2027 girişi için başvuranlar bu tutarlara tabidir. Belirleyici olan CAS ya da banka dökümünün değil, **vize başvurusunun tarihidir**. Üniversite yurduna peşin ödeme yaptıysanız bu tutarın bir kısmı yaşam giderinden düşülebilir.
 
 ### 28 gün kuralı
 
@@ -69,7 +68,7 @@ Lisans, foundation ve ders ağırlıklı (taught) yüksek lisans öğrencileri e
 
 ## Mezuniyetten sonra ne olur?
 
-Programı bitiren lisans ve yüksek lisans mezunları Student vizesi bitmeden İngiltere içinden Graduate Route’a geçebilir. 31 Aralık 2026’ya kadarki başvurularda süre 2 yıl, **1 Ocak 2027 ve sonrasındaki başvurularda 18 ay**dır (doktora mezunlarında 3 yıl). Ayrıntılar: [İngiltere’de mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).
+Programı bitiren lisans ve yüksek lisans mezunları Student vizesi bitmeden İngiltere içinden Graduate Route’a geçebilir. Süre, 1 Ocak 2027’den beri yapılan başvurularda **18 ay**dır (doktora mezunlarında 3 yıl). Ayrıntılar: [İngiltere’de mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).
 
 ## Student vizesi başvurusu adım adım
 
@@ -89,6 +88,8 @@ Programı bitiren lisans ve yüksek lisans mezunları Student vizesi bitmeden İ
 - Tercümeli belgeler: [apostil ve yeminli tercüme](/bilgi-bankasi/apostil-ve-yeminli-tercume)
 
 Biyometri randevusu İzmir’deki vize başvuru merkezinden alınabilir. Olası bir ret durumu için: [İngiltere vize reddi](/blog/ingiltere-vize-reddi).
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi](https://www.gov.uk/student-visa), [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [gov.uk: sağlık katkı payı (IHS)](https://www.gov.uk/healthcare-immigration-application)
 
 ## Vize dosyanızı birlikte hazırlayalım
 

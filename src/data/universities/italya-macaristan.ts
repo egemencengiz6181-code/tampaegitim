@@ -855,7 +855,7 @@ export const italyaMacaristanUnis: University[] = [
       { label: 'Akademik yıl', value: 'Eylül başlangıç' },
       { label: 'Tıp başvuruları', value: 'Genellikle sonbahardan bahara kadar; giriş sınavları birden fazla tarih ve yerde yapılır' },
       { label: 'Hazırlık programı', value: 'Genellikle Eylül veya Ocak başlangıçlı; ayrı başvuru' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
     ],
     faqs: [
       { q: 'Semmelweis Üniversitesi YÖK tarafından tanınıyor mu?', a: 'Semmelweis, Macaristan’ın devlet üniversitesidir ve tıp diplomaları uluslararası alanda bilinir. Türkiye’de hekimlik yapabilmek için YÖK denklik süreci ve ÖSYM’nin Seviye Tespit Sınavı (STS) gerekebilir; YÖK ayrıca yurt dışında tıp okuyacak öğrenciler için YKS başarı şartı arayabilir. Kayıt öncesi [YÖK denkliği](/bilgi-bankasi/yok-denkligi) mevzuatını mutlaka kontrol edin.' },
@@ -934,7 +934,7 @@ export const italyaMacaristanUnis: University[] = [
     calendar: [
       { label: 'Akademik yıl', value: 'Eylül başlangıç; bazı programlarda Şubat girişi' },
       { label: 'Ücretli program başvuruları', value: 'Genellikle kış sonu–bahar aylarında; programa göre farklı son tarihler' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
       { label: 'Ücret ödeme', value: 'Dönemlik; güz dönemi için 15 Ekim, bahar dönemi için 15 Mart civarı' },
     ],
     faqs: [
@@ -1013,7 +1013,7 @@ export const italyaMacaristanUnis: University[] = [
     calendar: [
       { label: 'Akademik yıl', value: 'Eylül başlangıç' },
       { label: 'Tıp başvuruları', value: 'Genellikle sonbahardan yaz başına kadar; giriş sınavları farklı tarihlerde yapılır' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
       { label: 'Basic Medicine Course', value: 'Genellikle Eylül başlangıçlı; ayrı başvuru' },
     ],
     faqs: [
@@ -1092,7 +1092,7 @@ export const italyaMacaristanUnis: University[] = [
     calendar: [
       { label: 'Akademik yıl', value: 'Eylül başlangıç' },
       { label: 'Tıp başvuruları', value: 'Genellikle sonbahardan yaz başına kadar; giriş sınavları birden fazla tarihte' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
       { label: 'Ücret ödeme', value: 'Dönemlik: güz 9.000 USD, bahar 7.750 USD (2025/26)' },
     ],
     faqs: [
@@ -1170,7 +1170,7 @@ export const italyaMacaristanUnis: University[] = [
     calendar: [
       { label: 'Akademik yıl', value: 'Eylül başlangıç' },
       { label: 'Tıp başvuruları', value: 'Genellikle sonbahardan yaz başına kadar; giriş sınavları farklı tarihlerde' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
       { label: 'Ücret ödeme', value: 'Dönemlik' },
     ],
     faqs: [
@@ -1251,7 +1251,7 @@ export const italyaMacaristanUnis: University[] = [
     calendar: [
       { label: 'Akademik yıl', value: 'Eylül başlangıç; bazı programlarda Şubat girişi' },
       { label: 'Ücretli başvurular', value: 'Eylül 2026 girişi için 1 Nisan – 31 Mayıs 2026; sonraki dönem takvimi xplore.bme.hu’da' },
-      { label: 'Stipendium Hungaricum', value: 'Son başvuru genellikle Ocak ortası (2026/27 için 15 Ocak 2026 idi)' },
+      { label: 'Stipendium Hungaricum', value: '2027/28 için son başvuru 1 Şubat 2027, 14.00 (Orta Avrupa saati)' },
       { label: 'Ücret ödeme', value: 'Dönemlik' },
     ],
     faqs: [

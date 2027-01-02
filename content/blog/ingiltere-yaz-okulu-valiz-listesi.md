@@ -109,6 +109,8 @@ Okul tişörtleri, sertifika, hediyelikler… Dönüşte bavul genellikle daha d
 
 Genel bir kontrol listesi için [yaz okulu öncesi hazırlık listesi](/bilgi-bankasi/yaz-okulu-hazirlik-listesi) sayfasına, vize belgeleri için [İngiltere yaz okulu vize rehberine](/blog/ingiltere-yaz-okulu-vize) bakabilirsiniz. Okulun telefon, harçlık ve sağlık kurallarını önceden öğrenmek için [İngiltere yaz okulu seçerken sorulacak sorular](/blog/ingiltere-yaz-okulu-secerken-sorulacak-sorular) yazımız yardımcı olur.
 
+**Resmi kaynaklar:** [gov.uk: el bagajı kuralları](https://www.gov.uk/hand-luggage-restrictions), [gov.uk: İngiltere’ye yiyecek getirme](https://www.gov.uk/bringing-food-into-great-britain)
+
 ## Yola çıkmadan önce son kontrol
 
 Kayıt yaptıran velilere okula özel ayrıntılı listeyi yolculuktan önce gönderiyor, son soruları birlikte yanıtlıyoruz. Programları [İngiltere yaz okulları](/yurtdisi-yaz-okullari/ingiltere) sayfamızda inceleyebilir, [ücretsiz ön görüşme](/basvuru) için formu doldurabilirsiniz.

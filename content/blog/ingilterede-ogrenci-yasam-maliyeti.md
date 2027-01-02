@@ -24,7 +24,7 @@ Uzun dönem kalanlar için ekonomik seçenektir. Paylaşımlı dairede bir oda L
 
 ## Ulaşım: Oyster, Student Oyster ve 16-25 Railcard
 
-Londra'da metro ve otobüste Oyster kart ya da temassız banka kartı kullanılır. Zone 1–2 aylık Travelcard'ın tam ücreti yaklaşık 180–195 £'dur; Zone 1–4 ise 260–280 £ civarına çıkar.
+Londra'da metro ve otobüste Oyster kart ya da temassız banka kartı kullanılır. Zone 1–2 aylık Travelcard'ın tam ücreti 2026 tarifesinde 171,70 £'dur; Zone 1–4 ise 246,60 £'dur.
 
 - **18+ Student Oyster photocard:** TfL'nin öğrenci indirimi, aylık ve daha uzun Travelcard ile Bus & Tram Pass aboneliklerinde %30 indirim sağlar; tek binişlerde (pay as you go) indirim yoktur. 18 yaş üstü olmanız, Londra'da yaşamanız, TfL programına kayıtlı bir kurumda haftada en az 15 saatlik ve en az 14 hafta süren tam zamanlı bir kursa kayıtlı olmanız gerekir. Bu nedenle birkaç haftalık dil kursu öğrencileri çoğunlukla bu karttan yararlanamaz; uzun dönem programlarda okulunuzun programa kayıtlı olup olmadığını sorun.
 - **16-25 Railcard:** 16–25 yaş arası herkes ve tam zamanlı okuyan 26 yaş üstü öğrenciler için; 1 yıllığı 35 £, 3 yıllığı 80 £. Tren biletlerinde üçte bir indirim sağlar; hafta içi 04.30–09.59 arasında 12 £ asgari ücret uygulanır. Oyster karta tanımlatıldığında Londra'da yoğun saat dışı (off-peak) tek binişlerde de üçte bir indirim alırsınız.
@@ -56,11 +56,13 @@ Dil öğrencisi için 4 haftalık örnek (aile yanı, yarım pansiyon, okul ücr
 | Kalem (4 hafta) | Londra | Manchester |
 |---|---|---|
 | Aile yanı konaklama | £1.040–1.400 | £760–1.000 |
-| Ulaşım | £180–195 | £80–130 |
+| Ulaşım | £172 | £80–130 |
 | Okul günlerinde öğle yemeği | £160–300 | £120–220 |
 | Telefon | £10–20 | £10–20 |
 
 Lisans ücretleri ve tek seferlik giderler için [İngiltere üniversite fiyatları](/fiyatlar/ingiltere-universite-fiyatlari) sayfamıza bakabilirsiniz.
+
+Londra’daki üniversitelerin harçlarıyla birlikte toplam bütçe için: [Londra’da üniversite okumak](/blog/londrada-universite-okumak).
 
 ## Vize için ne kadar para göstermek gerekiyor?
 
@@ -76,6 +78,8 @@ Student vizesinde, 30 Kasım 2026 ve sonrasındaki başvurular için Londra'da a
 - Ulusal müzelerin çoğu ücretsizdir; öğrenci kartıyla tiyatro ve sinemada indirim alın.
 - Aynı bütçeyle daha uzun kalmak istiyorsanız Manchester, Liverpool veya Leeds'i değerlendirin. Şehir karşılaştırması için [İngiltere'de dil okulu için hangi şehir](/blog/ingilterede-dil-okulu-sehir-secimi) yazımıza bakın.
 - Sürprizsiz bir bütçe isteyenler için [Her Şey Dahil Londra paketimiz](/her-sey-dahil-paketler/londra) konaklamayı da kapsayan tek fiyat sunar.
+
+**Resmi kaynaklar:** [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [TfL 18+ Student Oyster](https://tfl.gov.uk/how-to-pay/discounts-and-photocards/18-plus-student-oyster-photocard), [gov.uk: öğrenciler için council tax](https://www.gov.uk/council-tax/discounts-for-full-time-students)
 
 ## Bütçenizi birlikte çıkaralım
 

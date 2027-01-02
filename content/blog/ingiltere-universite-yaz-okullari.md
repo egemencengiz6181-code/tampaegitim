@@ -1,4 +1,4 @@
-## Üniversite yaz okulu nedir?
+## İngiltere üniversite yaz okulları ne sunar?
 
 Her yaz İngiltere’deki birçok üniversite, kendi kampüslerinde kısa süreli programlar düzenler. Bu programlar genellikle iki gruba hitap eder: üniversiteyi yakından görmek isteyen lise öğrencileri ve kredi kazanmak ya da farklı bir ülkede ders almak isteyen üniversite öğrencileri.
 
@@ -68,6 +68,8 @@ Türk vatandaşı öğrenciler İngiltere’deki kısa süreli yaz okulları iç
 - **Amacınız İngilizce geliştirmek ve İngiltere’yi tanımaksa:** Kampüste düzenlenen İngilizce ve aktivite programları daha uygundur.
 - **Bir bölümü denemek istiyorsanız ve İngilizceniz B2 üzerindeyse:** Pre-university programlarına bakın.
 - **Üniversite öğrencisiyseniz ve ders almak istiyorsanız:** Undergraduate yaz okulları ve kredi transferi seçeneklerini değerlendirin.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: 18 yaş altı ziyaretçiler](https://www.gov.uk/standard-visitor/if-youre-under-18)
 
 ## Doğru programı birlikte seçelim
 

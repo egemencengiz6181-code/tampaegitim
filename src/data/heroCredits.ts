@@ -451,4 +451,5 @@ export const blogCoverCredits: Record<string, { credit: string; href: string }> 
   "/img/blog/valletta-balkonlu-sokak.jpg": { credit: "Rhododendrites / CC BY-SA 4.0", href: "https://commons.wikimedia.org/wiki/File:Saint_Christopher_Street_in_Valletta_(32711).jpg" },
   "/img/blog/oxford-radcliffe-camera.jpg": { credit: "Julian Herzog / CC BY 4.0", href: "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera_Oxford_2018_02.jpg" },
   "/img/blog/bolum-secimi-pusula.jpg": { credit: "Aaron Burden / CC0", href: "https://commons.wikimedia.org/wiki/File:Clock_unsplash.jpg" },
+  "/img/blog/londra-universite.jpg": { credit: "[Duncan] from Nottingham, UK / CC BY 2.0", href: "https://commons.wikimedia.org/wiki/File:London_from_Primrose_Hill_May_2013.jpg" },
 }

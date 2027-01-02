@@ -87,6 +87,10 @@ Edinburgh ve Glasgow; finans, teknoloji, oyun ve yaratıcı endüstriler, Aberde
 | Bütçe öncelikli | İskoçya’nın küçük şehirleri veya İngiltere’nin kuzeyi |
 | Londra’da yaşamak istiyorsunuz | İngiltere |
 
+Daha küçük şehirleri de listeye alacaksanız [Galler ve Kuzey İrlanda’da üniversite okumak](/blog/galler-ve-kuzey-irlandada-universite) yazımızı okuyun.
+
+**Resmi kaynaklar:** [UCAS başvuru tarihleri](https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications), [gov.uk: Student vizesi para şartı](https://www.gov.uk/student-visa/money), [Scotland.org: İskoçya’da eğitim](https://www.scotland.org/study)
+
 ## İskoçya’da üniversite planınızı birlikte yapalım
 
 Notlarınıza ve hedef bölümünüze göre İskoçya’daki üniversitelerin birinci yıl için diplomanızı kabul edip etmediğini birlikte kontrol edelim. İzmir Karşıyaka’daki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde ya da online görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

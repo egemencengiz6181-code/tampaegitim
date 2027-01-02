@@ -8,6 +8,8 @@ Uzun dönem dil okulu İngiltere'de en çok şu üç gruba uyar:
 - Kariyerinde İngilizceyi aktif kullanacak ve 3 ay ile 1 yıl arasında ara verebilen çalışanlar,
 - B1 civarında takılıp kalmış, Türkiye'deki kurslarla bir türlü bir üst seviyeye geçemeyenler.
 
+Dil okulu dışındaki seçenekleri [İngiltere’de yurt dışı eğitim](/blog/ingilterede-yurt-disi-egitim-rehberi) yazımızda karşılaştırdık.
+
 ## 3, 6, 9 ve 11 ay: hangi süre hangi vizeyle?
 
 İngiltere'de dil okulu için gereken vize kursun süresine göre belirlenir. Kural basit ama sınırı yanlış hesaplamak planı bozabilir:
@@ -78,6 +80,8 @@ Student vizesi gerektiren bir programa geçecekseniz İngilizce yeterliliğinizi
 ## Uzun dönem için şehir seçimi
 
 3–4 haftalık bir programda şehrin pahalılığı tolere edilebilir, 6 ayda ise bütçeyi doğrudan belirler. Londra'nın okul seçeneği ve iş dünyasına yakınlığı güçlü; ama kira ve ulaşım giderleri Leeds, Manchester veya Liverpool gibi şehirlerin belirgin biçimde üzerinde. Daha sakin bir sahil ya da tarihi şehir ortamı isteyenler için Bournemouth, Brighton ya da York gibi seçenekler de var; uzun dönemde aile yanı konaklama imkânı ve okulun sınıflarındaki milliyet dağılımı, şehrin kendisi kadar önemlidir. Şehir şehir karşılaştırma için [İngiltere'de dil okulu hangi şehirde?](/blog/ingilterede-dil-okulu-sehir-secimi) yazımıza, okul ve program seçenekleri için [İngiltere dil okulları](/yurtdisi-dil-okullari/ingiltere) sayfamıza bakabilirsiniz.
+
+Yalnızca yazın vakti olan yetişkinler için: [yetişkinler için yaz dil okulu](/blog/yetiskinler-icin-ingiltere-yaz-dil-programlari).
 
 ## Süreyi ve bütçeyi birlikte netleştirelim
 

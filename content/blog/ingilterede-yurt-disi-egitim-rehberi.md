@@ -72,6 +72,10 @@ Türkiye'deki lise diplomasıyla İngiltere'deki çoğu üniversiteye doğrudan 
 4. **Bütçe hangi şehre yetiyor?** Londra ile Leeds veya Manchester arasındaki fark özellikle konaklamada belirgindir. Bkz. [İngiltere'de öğrenci yaşam maliyeti](/blog/ingilterede-ogrenci-yasam-maliyeti).
 5. **Vize takvimi neye göre kurulmalı?** Visitor ve Student vizelerinin belge listesi farklıdır; Student vizesi için [İngiltere öğrenci vizesi rehberimize](/blog/ingiltere-ogrenci-vizesi-rehberi) bakabilirsiniz.
 
+Danışman seçerken neye bakacağınızı [yurt dışı eğitim danışmanlığı nasıl seçilir?](/blog/yurtdisi-egitim-danismanligi-nasil-secilir) yazımızda listeledik.
+
+**Resmi kaynaklar:** [gov.uk: İngiltere’de ziyaretçi olarak eğitim](https://www.gov.uk/standard-visitor/visit-to-study), [gov.uk: Short-term Study vizesi](https://www.gov.uk/visa-to-study-english), [gov.uk: Student vizesi](https://www.gov.uk/student-visa)
+
 ## Hangi programın size uygun olduğunu birlikte belirleyelim
 
 Ön görüşmede yaşınızı, hedefinizi, takviminizi ve bütçenizi dinleyip yukarıdaki seçeneklerden hangisinin gerçekçi olduğunu yazılı olarak çıkarıyoruz. İzmir'de [Karşıyaka ofisimizde](/izmir-yurt-disi-egitim), Aydın'da [Efeler ofisimizde](/aydin-yurt-disi-egitim) ya da online görüşebiliriz. [Ücretsiz ön görüşme için başvurun](/basvuru).

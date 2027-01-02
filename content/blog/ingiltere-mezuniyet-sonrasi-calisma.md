@@ -8,7 +8,7 @@ Graduate Route bir sonraki adıma hazırlık olarak da önemlidir: birçok mezun
 
 İngiltere hükümeti Graduate Route süresini kısalttı. Belirleyici olan, Graduate vizesine **başvurduğunuz tarihtir**:
 
-| Mezuniyet derecesi | 31 Aralık 2026’ya kadar başvuru | 1 Ocak 2027 ve sonrası başvuru |
+| Mezuniyet derecesi | Eski kural (31 Aralık 2026’ya kadar) | Güncel kural (1 Ocak 2027’den beri) |
 |---|---|---|
 | Lisans | 2 yıl | 18 ay |
 | Yüksek lisans | 2 yıl | 18 ay |
@@ -98,6 +98,8 @@ Mezuniyet döneminde sponsor işverenden iş teklifi aldıysanız Student vizesi
 - **Sandwich year’lı bir lisans seçin.** Bir yıllık staj, mezuniyette CV’nizi güçlendirir: [sandwich year nedir?](/bilgi-bankasi/sandwich-year-nedir)
 - **Şehri işe göre seçin.** Londra, Manchester, Leeds ve Birmingham farklı sektörlerde güçlüdür.
 - **Okurken çalışın.** Student vizesinde dönem içinde haftada 20 saate kadar çalışma hakkınız vardır: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-rehberi).
+
+**Resmi kaynaklar:** [gov.uk: Graduate vizesi](https://www.gov.uk/graduate-visa), [gov.uk: Skilled Worker vizesi](https://www.gov.uk/skilled-worker-visa)
 
 ## Planınızı mezuniyetten geriye doğru kuralım
 

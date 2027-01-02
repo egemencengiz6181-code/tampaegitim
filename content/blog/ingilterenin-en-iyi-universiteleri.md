@@ -31,6 +31,8 @@ Russell Group, araştırma ağırlıklı 24 üniversitenin oluşturduğu bir bir
 - [King’s College London](/universiteler/ingiltere/kings-college-london): Hukuk, savaş çalışmaları, sağlık bilimleri, psikiyatri ve nörobilim.
 - [Queen Mary University of London](/universiteler/ingiltere/queen-mary-university-of-london): Hukuk, tıp ve diş hekimliği (Barts), mühendislik, ekonomi.
 
+Şehrin ücret, yurt ve ulaşım hesabını [Londra’da üniversite okumak](/blog/londrada-universite-okumak) yazımızda yaptık.
+
 ## Russell Group üyesi üniversiteler: Londra dışı
 
 - **Kuzey İngiltere:** [Manchester](/universiteler/ingiltere/university-of-manchester) (malzeme bilimi, işletme, mühendislik), [Leeds](/universiteler/ingiltere/university-of-leeds) (işletme, medya, ulaştırma), [Sheffield](/universiteler/ingiltere/university-of-sheffield) (mühendislik, mimarlık, gazetecilik), [Liverpool](/universiteler/ingiltere/university-of-liverpool) (veterinerlik, tıp, mimarlık), [Newcastle](/universiteler/ingiltere/newcastle-university) (mimarlık, deniz teknolojisi), [Durham](/universiteler/ingiltere/durham-university) (kolej sistemi; ekonomi, hukuk, fizik).
@@ -86,6 +88,10 @@ Bu tablo UCAS tercihlerinizi dengelemek için de kullanışlıdır. Beş tercihi
 ## Kısa liste çıkarmak için örnek yaklaşım
 
 Örneğin IB tahmini notu 34 olan, ekonomi okumak isteyen ve Londra dışını düşünen bir öğrenci için dengeli bir liste şöyle kurulabilir: iddialı olarak Durham ya da Bristol, gerçekçi olarak Leeds, Birmingham ve Nottingham, güvenli olarak Sussex ya da Kent. Bu yalnızca bir örnektir; gerçek liste bölümün güncel koşullarına ve bütçenize göre değişir.
+
+Listeyi bütçeyle daraltmak için [İngiltere’de burslu üniversite](/blog/ingilterede-burslu-universite) yazımızdaki bursları kontrol edin.
+
+**Resmi kaynaklar:** [Russell Group](https://www.russellgroup.ac.uk/), [THE dünya sıralaması](https://www.timeshighereducation.com/world-university-rankings), [Discover Uni bölüm verileri](https://discoveruni.gov.uk/)
 
 ## Listeyi birlikte netleştirelim
 
