@@ -91,6 +91,8 @@ export type ProgramBlocks = {
   /** "Vize, Yaşam ve …" bölümünün başlığı ve kartları */
   infoTitle: string
   info: InfoCard[]
+  /** Bölüm altındaki kaynak satırı ([metin](url) kullanılabilir) */
+  sources?: string
 }
 
 const universityCities: City[] = [
@@ -188,15 +190,18 @@ export const ukProgramBlocks: Partial<Record<ProgramKey, ProgramBlocks>> = {
     ],
   },
   'yuksek-lisans': {
-    highlights: [degreeHighlights[3], degreeHighlights[0], degreeHighlights[1], { title: 'Kariyer odaklı programlar', text: 'İşletme, veri bilimi, mühendislik ve hukuk gibi alanlarda sektörle bağlantılı, uygulamalı yüksek lisans programları.' }],
-    cities: universityCities,
+    // "Neden İngiltere" ve şehir kartları bu sayfada gösterilmez (deep.ts > 'yuksek-lisans:ingiltere' > hide)
+    highlights: [],
+    cities: [],
     popularCities: ['Londra', 'Manchester', 'Leeds'],
-    infoTitle: 'Vize, Yaşam ve Çalışma',
+    infoTitle: 'Student Vizesi, Aile ve Mezuniyet Sonrası',
     info: [
-      { icon: 'file', title: 'Vize', text: ukVisa.degree },
-      { icon: 'globe', title: 'Yaşam maliyeti', text: ukLiving },
-      { icon: 'user', title: 'Çalışma hakkı', text: `${ukWork.student} ${ukWork.graduateRoute}` },
+      { icon: 'file', title: 'Vize', text: 'Yüksek lisans Student vizesiyle okunur. Başvuru için üniversitenin düzenlediği CAS numarası, harç ve yaşam giderini karşılayan finansal belge ve İngilizce yeterliliği gerekir. Adımlar: [İngiltere öğrenci vizesi rehberi](/blog/ingiltere-ogrenci-vizesi-rehberi).' },
+      { icon: 'user', title: 'Eş ve çocuklar', text: 'Ders ağırlıklı yüksek lisans öğrencileri 2024’ten bu yana eş ve çocuklarını bağımlı (dependant) olarak getiremez. Bu hak doktora ve araştırma ağırlıklı yüksek lisans öğrencileri ile devlet burslu öğrencilerle sınırlıdır.' },
+      { icon: 'globe', title: 'Okurken çalışma', text: 'Student vizesiyle dönem içinde haftada 20 saate kadar çalışabilirsiniz. Bir yıllık programın temposu yoğun olduğu için bütçenizi bu gelire dayandırmamanızı öneririz.' },
+      { icon: 'cap', title: 'Mezuniyet sonrası', text: 'Programı bitirenler iş teklifi olmadan Graduate Route’a başvurabilir. 1 Ocak 2027 ve sonrasındaki başvurularda süre 18 aydır; Eylül 2027’de başlayan bir yüksek lisansın mezunları da buna tabidir. Ayrıntılar: [mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).' },
     ],
+    sources: 'Resmi kaynaklar: [gov.uk Student vizesi](https://www.gov.uk/student-visa), [gov.uk Graduate vizesi](https://www.gov.uk/graduate-visa)',
   },
 }
 

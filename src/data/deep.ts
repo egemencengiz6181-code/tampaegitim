@@ -28,6 +28,16 @@ export type Deep = {
   reviewProgram?: string
   sections: DeepSection[]
   faqs?: Faq[]
+  /** "… kısa bakış" bölümünün metni; verilirse genel ülke tanıtımı yerine geçer */
+  intro?: string[]
+  /** Genel bakış bölümünün başlığı (varsayılan: "<Ülke>’de <program>") */
+  introTitle?: string
+  /** Bu sayfada gösterilmeyecek şablon bölümleri (içerik `sections` içinde zaten varsa) */
+  hide?: ('neden' | 'program' | 'sehirler' | 'belgeler')[]
+  /** Önerilen rehberler (guides.ts slug'ları); verilmezse ülke + program rehberleri gösterilir */
+  guideSlugs?: string[]
+  /** true: SSS'ye ülke/program şablonundan soru eklenmez */
+  ownFaqsOnly?: boolean
   /** "Program Seçenekleri" maddelerini bu sayfa için değiştirir (programs.ts > features yerine) */
   features?: { title: string; text: string }[]
 }
@@ -329,14 +339,144 @@ export const deep: Record<string, Deep> = {
     ],
   },
 
+  // Ücretler: prices/anglo-avrupa.ts > ingiltere-universite-fiyatlari tablolarıyla aynı tutulmalı.
   'yuksek-lisans:ingiltere': {
-    seoTitle: 'İngiltere’de Yüksek Lisans: 1 Yıllık Master Programları',
-    description: 'İngiltere’de yüksek lisans: 12 ay süren master programları, kabul şartları, IELTS, motivasyon mektubu, Student vizesi ve 18 aylık Graduate Route.',
-    h1: 'İngiltere’de Yüksek Lisans',
+    seoTitle: 'İngiltere Yüksek Lisans 2027: Şartlar ve Ücretler | Tampa',
+    description: 'İngiltere’de yüksek lisans kaç yıl, şartları ve ücreti ne? 2:1 ve 2:2 not karşılıkları, IELTS, 2026-27 ücret tablosu, burslar, vize ve başvuru takvimi.',
+    h1: 'İngiltere’de Yüksek Lisans: Şartlar, Ücretler ve Burslar',
+    lead: 'Bir yıllık master programlarında kabul, bütçe, burs ve vize adımları.',
+    summary: {
+      text: 'İngiltere’de ders ağırlıklı yüksek lisans çoğunlukla 12 ay sürer. Programların çoğu, 4’lük sistemde yaklaşık 2.50–2.80 ve üzeri not ortalaması ile IELTS Academic 6.5–7.0 ister. Eğitim ücreti 2026-27’de çoğunlukla 16.000–45.000 £ arasındadır; MBA programları daha pahalıdır. Konaklama, yaşam ve vize giderleri bu tutara dahil değildir.',
+      facts: [
+        { label: 'Süre', value: 'Çoğunlukla 12 ay' },
+        { label: 'Not ortalaması', value: '2:2 için 2.50, 2:1 için 2.80’den' },
+        { label: 'IELTS', value: 'Genellikle 6.5–7.0' },
+        { label: 'Ücret (2026-27)', value: 'Çoğunlukla 16.000–45.000 £' },
+      ],
+    },
+    introTitle: 'İngiltere’de master neden bir yıl sürüyor?',
+    intro: [
+      'Ders ağırlıklı MSc ve MA programları eylülde başlar, dersler mayıs–haziran gibi biter, yaz aylarında tez (dissertation) yazılır ve program eylül sonunda tamamlanır. İki yıllık bir programa göre hem bir yıl daha erken iş hayatına dönersiniz hem de bir yıllık yaşam giderinden tasarruf edersiniz.',
+      'Kısa sürenin karşılığı yoğun tempodur: ödev ve okuma yükü ilk haftadan başlar. Akademik İngilizcesi zayıf olan öğrenciler için ilk dönem zorlayıcı olabilir. Queen Mary University of London, Manchester Metropolitan ve Liverpool gibi çözüm ortaklarımız arasından profilinize uygun programı birlikte belirliyoruz.',
+    ],
+    hide: ['neden', 'program', 'sehirler', 'belgeler'],
+    guideSlugs: ['yuksek-lisans-basvurusu', 'mba-rehberi', 'pre-master-programlari', 'motivasyon-mektubu-nasil-yazilir', 'referans-mektubu', 'yurtdisi-burs-rehberi'],
+    ownFaqsOnly: true,
     sections: [
-      { h: '12 ayda master', p: ['İngiltere’de ders ağırlıklı (taught) yüksek lisans programlarının çoğu 12 ay sürer. Bu, kariyerine hızla dönmek isteyenler için hem zaman hem maliyet avantajı sağlar. Ayrıntılar: [İngiltere’de 1 yıllık yüksek lisans](/blog/ingilterede-yuksek-lisans).'] },
-      { h: 'Kabul şartları', list: ['Lisans diploması ve not ortalaması', 'IELTS (genellikle 6.5–7.0)', 'Programa özel motivasyon mektubu', '2 referans mektubu', 'CV, bazı programlarda portfolyo'] },
-      { h: 'Mezuniyet sonrası', p: ['Mezunlar Graduate Route ile İngiltere’de iş deneyimi kazanabilir. Güncel koşullar: [mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).'] },
+      {
+        h: 'Taught ve research yüksek lisans farkı',
+        table: {
+          head: ['Tür', 'Dereceler', 'Süre', 'Kimler için?'],
+          rows: [
+            ['Taught (ders ağırlıklı)', 'MSc, MA, LLM, MBA', 'Çoğunlukla 12 ay', 'Kariyer odaklı, belirli bir alanda uzmanlaşmak isteyenler'],
+            ['Research (araştırma ağırlıklı)', 'MRes, MPhil', '1–2 yıl', 'Doktoraya hazırlanan, akademik kariyer düşünenler'],
+            ['Doktora', 'PhD', 'Genellikle 3–4 yıl', 'Araştırma projesi ve danışmanı belli olanlar'],
+          ],
+        },
+        p: ['MRes, taught programlar ile doktora arasında bir köprüdür: ders yükü azdır, uzun bir araştırma projesi vardır. MBA ise çoğunlukla birkaç yıllık iş deneyimi ister ve ücreti belirgin şekilde yüksektir; ayrıntılar [MBA rehberimizde](/bilgi-bankasi/mba-rehberi).'],
+      },
+      {
+        h: 'İngiltere’de yüksek lisans şartları',
+        table: {
+          head: ['Şart', 'Genel beklenti', 'İstisna ve notlar'],
+          rows: [
+            ['Lisans diploması ve transkript', 'İngilizce tercümeli; çoğunlukla 2:1 veya 2:2 karşılığı ortalama', 'Bazı programlar yakın bir lisans alanı arar; conversion programları farklı alanlardan kabul eder'],
+            ['İngilizce', 'IELTS Academic 6.5–7.0, alt bantlarda 6.0–6.5', 'Programa göre değişir: [IELTS kaç puan gerekir?](/blog/ielts-kac-puan-gerekir)'],
+            ['Motivasyon mektubu', 'Programa özel yazılmış mektup', 'Aynı metni bütün başvurularda kullanmayın: [motivasyon mektubu nasıl yazılır?](/bilgi-bankasi/motivasyon-mektubu-nasil-yazilir)'],
+            ['Referans', 'İki mektup, genellikle akademik', 'Alan değiştirenlerde işyerinden bir referans da işe yarar'],
+            ['CV', 'Eğitim, staj ve iş deneyimi', 'Bazı programlarda portfolyo, yazı örneği veya araştırma önerisi de istenir'],
+            ['GRE / GMAT', 'Çoğu programda zorunlu değil', 'MBA ve bazı finans programları isteyebilir'],
+            ['İş deneyimi', 'Çoğu programda şart değil', 'MBA ve bazı yönetim programlarında genellikle 2–3 yıl'],
+          ],
+        },
+      },
+      {
+        h: 'Türk diplomasında 2:1 ve 2:2 kaç ortalamaya karşılık gelir?',
+        p: ['İngiliz üniversiteleri lisans derecelerini First, 2:1 (upper second) ve 2:2 (lower second) olarak sınıflandırır ve giriş şartını çoğu zaman bu terimlerle yazar. University of Warwick’in Türkiye sayfasındaki asgari karşılıklar şöyledir:'],
+        table: {
+          head: ['İngiltere sınıfı', '4’lük sistemde yaklaşık karşılık'],
+          rows: [['First', '3.30 ve üzeri'], ['2:1', '2.80–3.29'], ['2:2', '2.50–2.79']],
+        },
+      },
+      {
+        h: 'Ortalamanız veya lisans alanınız uymuyorsa',
+        p: [
+          '[University of Manchester](/universiteler/ingiltere/university-of-manchester), Türkiye sayfasında saygın bir üniversiteden 2.8 (veya %65) ortalamayı genel asgari şart olarak gösteriyor; hukuk fakültesi gibi bazı bölümler 3.0 istiyor. Bunlar alt sınırlardır. Rekabetçi programlarda, özellikle Londra’daki seçkin kurumlarda daha yüksek ortalama beklenir ve mezun olduğunuz üniversite de değerlendirmeye girer.',
+          'Ortalamanız ya da İngilizceniz yetmiyorsa [pre-master programları](/bilgi-bankasi/pre-master-programlari) bir veya iki dönemlik hazırlıkla yüksek lisansa geçiş sağlar. Farklı bir alana geçmek istiyorsanız [alan dışı yüksek lisans](/blog/ingilterede-alan-disi-yuksek-lisans) yazımızda conversion programlarını ve hangi bölümlerde mümkün olduğunu anlattık.',
+        ],
+      },
+      {
+        h: 'İngiltere yüksek lisans ücretleri (2026-27)',
+        p: ['Ders ağırlıklı yüksek lisans ücretleri 2026-27’de çoğunlukla 16.000–45.000 £ arasındadır; MBA ve bazı finans programları bu aralığın üzerine çıkar. Aşağıdaki tutarlar uluslararası öğrenciler için yaklaşık eğitim ücretleridir.'],
+        table: {
+          head: ['Program', 'Yaklaşık eğitim ücreti', 'Not'],
+          rows: [
+            ['İşletme, ekonomi ve finans', '18.000–50.000 £', 'Finans ve iş analitiği genelde en pahalı grupta'],
+            ['Bilgisayar ve veri bilimi', '20.000–45.000 £', 'Yapay zekâ ve veri bilimi üst bantta'],
+            ['Mühendislik', '20.000–45.000 £', 'Laboratuvar ağırlıklı programlar daha pahalı'],
+            ['Hukuk (LLM)', '18.000–40.000 £', ''],
+            ['Mimarlık', '20.000–40.000 £', ''],
+            ['Psikoloji ve sosyal bilimler', '17.000–35.000 £', 'Psikolojide BPS akreditasyonuna bakın'],
+            ['Sanat, tasarım ve moda', '20.000–35.000 £', 'Malzeme ve sergi giderleri ayrıca hesaplanır'],
+            ['Medya, iletişim ve film', '18.000–30.000 £', ''],
+            ['Araştırma yüksek lisansı / doktora', 'Yaklaşık 20.000–35.000 £', 'Yıllık; fen ve laboratuvar alanlarında üst bant'],
+            ['MBA', '35.000–125.000 £', 'Program toplamı'],
+          ],
+        },
+      },
+      {
+        h: 'Bir yıllık bütçeye eklenecek giderler',
+        p: ['Üniversite ve şehir bazında örnek bütçeler için [İngiltere üniversite fiyatları](/fiyatlar/ingiltere-universite-fiyatlari) sayfamıza bakabilirsiniz.'],
+        table: {
+          head: ['Gider', 'Yaklaşık tutar', 'Not'],
+          rows: [
+            ['Yaşam gideri, Londra', 'Aylık 1.300–2.400 £', 'Konaklama dahil'],
+            ['Yaşam gideri, diğer şehirler', 'Aylık 850–1.900 £', 'Şehre ve oda tipine göre'],
+            ['Başvuru ücreti', 'Program başına 0–150 £', 'Bazı üniversitelerde ücretsiz'],
+            ['Kabul depozitosu', 'Genellikle 2.000–5.000 £', 'Eğitim ücretinden düşülür'],
+            ['Student vizesi', '558 £', 'Türkiye’den başvuruda'],
+            ['Sağlık katkı payı (IHS)', 'Bir yıllık program için yaklaşık 1.164 £', 'Vize başvurusunda peşin ödenir'],
+          ],
+        },
+      },
+      {
+        h: 'Program seçerken nelere bakmalısınız?',
+        p: ['Aynı adı taşıyan iki MSc programının içeriği ve mezunlarının gittiği işler çok farklı olabilir. Listenizdeki programları şu başlıklarda karşılaştırın:'],
+        list: [
+          '**Modüller:** Zorunlu ve seçmeli dersler hedeflediğiniz işle örtüşüyor mu?',
+          '**Tez veya proje:** Akademik tez mi, şirketle ortak uygulamalı proje mi?',
+          '**Akreditasyon:** Mühendislik, psikoloji ve muhasebe gibi alanlarda meslek kuruluşu onayı var mı?',
+          '**Kariyer desteği:** Mezunlar hangi sektörlerde çalışıyor, kariyer merkezi uluslararası öğrencilere ne sunuyor?',
+          '**Şehir:** Londra’da iş bağlantıları güçlü ama yaşam pahalıdır. Manchester, Leeds ve Birmingham daha uygun bütçeyle güçlü iş piyasaları sunar.',
+          '**Üniversite grubu:** Russell Group üyeliği tek başına program kalitesini göstermez: [Russell Group nedir?](/bilgi-bankasi/russell-group-nedir)',
+        ],
+      },
+      {
+        h: 'Başvuru ne zaman yapılır?',
+        p: [
+          'Yüksek lisans başvuruları UCAS üzerinden değil, doğrudan üniversitenin kendi portalından yapılır. Eylül girişi için başvurular genellikle bir önceki yılın ekim–kasım aylarında açılır. Birçok program başvuruları geliş sırasına göre değerlendirir ve kontenjan dolunca kapanır.',
+          'Eylül 2027 girişi için başvurunuzu ocak–mart 2027 arasında tamamlamak güvenli bir hedeftir. Popüler işletme, veri bilimi ve finans programlarında aşamalı son tarihler olabilir; bazı programlarda ocak girişi de vardır. Başvuru dosyanızı İzmir’deki [İngiltere Üniversite Temsilciliği](/ingiltere-universite-temsilciligi) ofisimizde veya online birlikte hazırlayabiliriz.',
+        ],
+      },
+      {
+        h: 'İngiltere yüksek lisans bursları',
+        p: [
+          '**Chevening**, İngiliz hükümetinin tam burslu yüksek lisans programıdır ve Türkiye vatandaşları başvurabilir. 2027/2028 dönemi başvuruları 6 Ekim 2026’da kapandı; dönemler genellikle ağustosta açılıp ekim başında kapanır. Lisans mezuniyetinden sonra en az 2.800 saat (yaklaşık iki yıl) iş deneyimi, burs sonrasında en az iki yıl Türkiye’ye dönme taahhüdü ve üç uygun programa başvurup birinden belirlenen tarihe kadar koşulsuz kabul almak gerekir.',
+          '**GREAT Scholarships**, British Council ve İngiliz üniversitelerinin ortak programıdır. 2026-27 için Türk vatandaşlarına bir yıllık ders ağırlıklı yüksek lisans ücretinde en az 10.000 £ katkı sağlar; katılan üniversiteler her yıl değişir ve başvuru üniversite üzerinden yapılır.',
+          '**Jean Monnet Burs Programı**, kamu ve özel sektör çalışanlarına, akademik personele ve son sınıf öğrencilerine AB ile ilgili alanlarda yüksek lisans ve araştırma bursu verir. 2027–2028 başvuruları 27 Ekim 2026’da sona erdi. Hangi ülkelerdeki üniversitelerin uygun sayıldığı her yılın duyurusunda belirtilir; İngiltere’yi hedefliyorsanız güncel duyuruyu kontrol edin.',
+          '**Üniversite bursları** çoğunlukla başarıya göre verilen harç indirimleridir. Tüm seçenekler için [yurt dışı burs rehberimize](/bilgi-bankasi/yurtdisi-burs-rehberi) bakabilirsiniz.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'İngiltere’de yüksek lisans kaç yıl sürüyor?', a: 'Ders ağırlıklı MSc, MA ve LLM programlarının çoğu bir yıl (12 ay) sürer. Araştırma ağırlıklı MRes ve MPhil 1–2 yıl, doktora genellikle 3–4 yıldır.' },
+      { q: 'İngiltere’de yüksek lisans ücreti ne kadar?', a: 'Ders ağırlıklı programların ücreti 2026-27’de çoğunlukla 16.000–45.000 £ arasındadır. MBA programlarında program toplamı 35.000–125.000 £’dur. Yaşam gideri, vize ve sağlık katkı payı ayrıca hesaplanır.' },
+      { q: 'İngiltere’de yüksek lisans için kaç ortalama gerekir?', a: 'Programların çoğu 2:1 veya 2:2 ister. Warwick’in Türkiye sayfasına göre 4’lük sistemde 2:1 yaklaşık 2.80–3.29, 2:2 yaklaşık 2.50–2.79’a karşılık gelir; Manchester genel asgari şart olarak 2.8 gösterir.' },
+      { q: 'Not ortalamam düşükse kabul alabilir miyim?', a: 'Mümkün. Ortalama önemli bir kriterdir ama iş deneyimi, güçlü bir motivasyon mektubu ve referanslar dosyayı dengeleyebilir. Pre-master programları da yüksek lisansa geçiş için bir başka yoldur.' },
+      { q: 'İngiltere’de yüksek lisans için ALES veya GRE gerekiyor mu?', a: 'İngiliz üniversiteleri ALES istemez. GRE ve GMAT de çoğu programda zorunlu değildir; MBA ve bazı finans programları isteyebilir.' },
+      { q: 'Türk vatandaşları Chevening bursuna başvurabilir mi?', a: 'Evet. 2027/2028 dönemi başvuruları 6 Ekim 2026’da kapandı; dönemler genellikle ağustosta açılır.' },
+      { q: 'Yüksek lisans öğrencisi eşini İngiltere’ye götürebilir mi?', a: 'Ders ağırlıklı yüksek lisans öğrencileri 2024’ten bu yana eş ve çocuklarını bağımlı olarak getiremez. Bu hak doktora ve araştırma ağırlıklı yüksek lisans öğrencileri ile devlet burslu öğrencilerle sınırlıdır.' },
+      { q: 'Mezun olunca İngiltere’de çalışabilir miyim?', a: 'Evet. Programı başarıyla bitirenler iş teklifi olmadan Graduate Route’a başvurabilir. 1 Ocak 2027 ve sonrasındaki başvurularda süre 18 aydır. Ayrıntılar: [İngiltere’de mezuniyet sonrası çalışma](/blog/ingiltere-mezuniyet-sonrasi-calisma).' },
     ],
   },
 

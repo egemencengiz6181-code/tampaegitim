@@ -15,7 +15,7 @@ import { cities, type City } from '../data/cities'
 import { ukProgramBlocks, ukUpdated, type InfoCard, type ProgramBlocks } from '../data/uk'
 import { dedupeFaqs } from '../lib/faq'
 import { reviews, universities, studentVideosFor } from '../data/social'
-import { guidesForProgram, guidesForCountry } from '../data/guides'
+import { guideBySlug, guidesForProgram, guidesForCountry } from '../data/guides'
 import { deep, countryDeep, type DeepSection } from '../data/deep'
 import { postsForCountry, postsForProgram, formatDate, type Post } from '../data/blog'
 import { Rich } from '../components/Rich'
@@ -378,14 +378,15 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
   const title = p.countryTitle(c)
   const note = c.notes?.[programKey]
   const d = deep[`${p.key}:${c.slug}`]
-  const faqs = dedupeFaqs([...(d?.faqs ?? []), ...countryFaqs(p, c)])
+  const faqs = d?.ownFaqsOnly && d.faqs ? d.faqs : dedupeFaqs([...(d?.faqs ?? []), ...countryFaqs(p, c)])
+  const hidden = new Set(d?.hide)
   const blocks = programBlocks(programKey, c)
   const ownPosts = postsForCountry(c.slug).filter((x) => x.programs?.includes(p.key))
   const relPosts = ownPosts.concat(postsForProgram(p.key).filter((x) => !x.countries?.includes(c.slug))).slice(0, 3)
   const siblings = countriesFor(p.key).filter((x) => x.slug !== c.slug)
   const otherPrograms = c.programs.filter((k) => k !== programKey).map((k) => programByKey[k])
   const path = `/${p.slug}/${c.slug}`
-  const relGuides = [...guidesForCountry(c.slug), ...guidesForProgram(p.key)].filter((g, i, a) => a.findIndex((x) => x.slug === g.slug) === i).slice(0, 6)
+  const relGuides = d?.guideSlugs ? d.guideSlugs.map((s) => guideBySlug[s]) : [...guidesForCountry(c.slug), ...guidesForProgram(p.key)].filter((g, i, a) => a.findIndex((x) => x.slug === g.slug) === i).slice(0, 6)
   // Google Ads landing page'i ise (src/data/adLanding.ts): dönüşüm odaklı hero + üstte form
   const ad = adLandings[`${p.key}:${c.slug}`]
   const crumbs = [{ label: p.name, to: `/${p.slug}` }, { label: c.name }]
@@ -422,7 +423,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
       {d?.summary && (
         <section className="container snippet" aria-labelledby="ozet-h">
           <div className="snippet__in">
-            <h2 id="ozet-h" className="sr-only">{d.h1 ?? title}: özet</h2>
+            <h2 id="ozet-h" className="sr-only">{d.h1 && !d.h1.includes(':') ? d.h1 : title}: özet</h2>
             <p>{d.summary.text}</p>
             <dl className="facts facts--row">
               {d.summary.facts.map((f) => (<div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>))}
@@ -435,9 +436,10 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
         <div className="container">
           {videos.length > 0 && <a href="#ogrencimiz">Öğrencimiz</a>}
           <a href="#genel">Genel bakış</a>
-          <a href="#neden">Neden {c.name}?</a>
-          <a href="#program">Program</a>
-          <a href="#sehirler">Şehirler</a>
+          {d && d.sections.length > 0 && hidden.has('program') && <a href="#detay">Program ve şartlar</a>}
+          {!hidden.has('neden') && <a href="#neden">Neden {c.name}?</a>}
+          {!hidden.has('program') && <a href="#program">Program</a>}
+          {!hidden.has('sehirler') && <a href="#sehirler">Şehirler</a>}
           <a href="#vize">{blocks.infoTitle}</a>
           <a href="#sss">SSS</a>
         </div>
@@ -453,10 +455,14 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
       <div className="container detail">
         <article className="detail__main">
           <section id="genel" className="dsec">
-            <h2>{ad && d?.h1 && d.h1 !== ad.h1 ? d.h1 : `${c.loc} ${p.short.toLowerCase()}`}</h2>
-            <p className="lead-strong">{c.intro}</p>
-            {note ? <p>{note}</p> : <p>{p.intro[0]}</p>}
-            <p>{p.promise}</p>
+            <h2>{d?.introTitle ?? (ad && d?.h1 && d.h1 !== ad.h1 ? d.h1 : `${c.loc} ${p.short.toLowerCase()}`)}</h2>
+            {d?.intro ? d.intro.map((t, i) => <p key={t.slice(0, 32)} className={i === 0 ? 'lead-strong' : undefined}><Rich text={t} /></p>) : (
+              <>
+                <p className="lead-strong">{c.intro}</p>
+                {note ? <p>{note}</p> : <p>{p.intro[0]}</p>}
+                <p>{p.promise}</p>
+              </>
+            )}
             {(p.key === 'lisans' || p.key === 'yuksek-lisans') && priceList.filter((x) => x.country === c.slug).map((x) => (
               <p key={x.slug} className="note"><Icon name="bolt" size={16} /> Eğitim ücretleri, yaşam giderleri ve örnek bütçeler: <Link to={pricePath(x)}>{titleCase(x.label)}</Link></p>
             ))}
@@ -467,14 +473,14 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
 
           {d?.sections.map((sec, i) => <DeepBlock key={sec.h} sec={sec} id={i === 0 ? 'detay' : undefined} />)}
 
-          <section id="neden" className="dsec">
+          {!hidden.has('neden') && <section id="neden" className="dsec">
             <h2>Neden {c.name}?</h2>
             <dl className="featlist featlist--2">
               {blocks.highlights.map((h) => (<div key={h.title}><dt>{h.title}</dt><dd>{h.text}</dd></div>))}
             </dl>
-          </section>
+          </section>}
 
-          <section id="program" className="dsec">
+          {!hidden.has('program') && <section id="program" className="dsec">
             <h2>Program Seçenekleri</h2>
             <dl className="facts facts--row">
               {p.facts.map((f) => (<div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>))}
@@ -482,9 +488,9 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
             <ul className="optlist">
               {(d?.features ?? p.features).map((f) => (<li key={f.title}><strong>{f.title}</strong><span>{f.text}</span></li>))}
             </ul>
-          </section>
+          </section>}
 
-          <section id="sehirler" className="dsec">
+          {!hidden.has('sehirler') && <section id="sehirler" className="dsec">
             <h2>Popüler Şehirler</h2>
             {programKey === 'dil' && languageCitiesFor(c.slug).length > 0 ? (
               <ul className="citylist citylist--grid">
@@ -498,7 +504,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
             ) : (
               <CityList country={c} list={blocks.cities} />
             )}
-          </section>
+          </section>}
 
           {(programKey === 'lisans' || programKey === 'yuksek-lisans') && universitiesFor(c.slug).length > 0 && (
             <section id="universiteler" className="dsec">
@@ -514,8 +520,9 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
           <section id="vize" className="dsec">
             <h2>{blocks.infoTitle}</h2>
             <div className="infogrid">
-              {blocks.info.map((x) => <div key={x.title}><h3><Icon name={x.icon} size={18} /> {x.title}</h3><p>{x.text}</p></div>)}
+              {blocks.info.map((x) => <div key={x.title}><h3><Icon name={x.icon} size={18} /> {x.title}</h3><p><Rich text={x.text} /></p></div>)}
             </div>
+            {blocks.sources && <p className="small"><Rich text={blocks.sources} /></p>}
             <p className="muted small">Vize ve çalışma koşulları ülkelerin göç mevzuatına göre değişebilir. Başvuru öncesinde güncel koşulları birlikte kontrol ediyoruz.{c.slug === 'ingiltere' && <> Son güncelleme: <time dateTime={ukUpdated}>{formatDate(ukUpdated)}</time>.</>}</p>
           </section>
 
@@ -524,10 +531,10 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
             <RouteSteps steps={p.steps} />
           </section>
 
-          <section className="dsec">
+          {!hidden.has('belgeler') && <section className="dsec">
             <h2>Gerekli Belgeler</h2>
             <CheckList items={p.requirements} cols={2} />
-          </section>
+          </section>}
 
           {d?.reviewProgram && reviews.some((r) => r.program === d.reviewProgram) && (
             <section className="dsec">
@@ -565,7 +572,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
           )}
 
           <section id="sss" className="dsec">
-            <h2>{d?.h1 ?? title} Hakkında Sık Sorulanlar</h2>
+            <h2>{d?.h1 && !d.h1.includes(':') ? d.h1 : title} Hakkında Sık Sorulanlar</h2>
             <FaqList items={faqs} />
           </section>
         </article>
