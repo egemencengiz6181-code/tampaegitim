@@ -4,6 +4,7 @@ import { Seo, Btn, SectionHead, FaqList, Stars, RouteCode } from '../components/
 import { Icon } from '../components/Icon'
 import { DepartureBoard, BoardingPass, RouteSteps, LogoMarquee, ReviewRail, ReadMore, StudentWall } from '../components/signature'
 import { LeadForm } from '../components/LeadForm'
+import { UcasNotice } from '../components/UcasNotice'
 import { programs, countriesFor } from '../data/programs'
 import { countryBySlug, featuredCountries } from '../data/countries'
 import { packages, formatPrice } from '../data/packages'
@@ -32,6 +33,8 @@ export default function Home() {
         description="İzmir ve Aydın’da yurt dışı eğitim danışmanlığı: İngiltere yaz okulları, üniversite başvurusu, dil okulları ve yüksek lisans. 15 yıllık tecrübe."
         path="/"
       />
+
+      <UcasNotice />
 
       {/* HERO */}
       <section className="hero">

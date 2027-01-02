@@ -6,6 +6,7 @@ import { BoardingPass, RouteSteps, ReadMore, StudentVideoCard } from '../compone
 import { PageHero, CtaBand } from '../components/layouts'
 import { LeadForm } from '../components/LeadForm'
 import { AdHero } from '../components/AdHero'
+import { UcasNotice } from '../components/UcasNotice'
 import { adLandings } from '../data/adLanding'
 import { scrollToVisibleForm } from '../lib/analytics'
 import { programs, programByKey, countriesFor, type Program } from '../data/programs'
@@ -396,6 +397,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
   return (
     <>
       <Seo title={d?.seoTitle ?? p.countrySeoTitle(c)} description={d?.description ?? `${p.countryLead(c)} ${c.name} için vize, şehirler, yaşam maliyeti ve başvuru süreci.`} path={path} image={c.image} jsonLd={serviceLd(d?.h1 ?? title, d?.description ?? p.countryLead(c), path)} />
+      {p.key === 'lisans' && c.slug === 'ingiltere' && <UcasNotice />}
       {ad ? <AdHero ad={ad} crumbs={crumbs} source={formSource} country={c.name} /> : <PageHero
         image={c.image}
         crumbs={crumbs}

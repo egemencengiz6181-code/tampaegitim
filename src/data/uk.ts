@@ -32,6 +32,8 @@ export const ukUcas2027 = {
   opens: 'Eylül 2026',
   earlyDeadline: '15 Ekim 2026',
   equalConsideration: '13 Ocak 2027, 18.00 (İngiltere saati)',
+  /** Aynı an, makine biçiminde: Türkiye'de 21.00 (ucas.com, 2 Ocak 2027'de doğrulandı) */
+  equalConsiderationAt: '2027-01-13T18:00:00Z',
 }
 
 /** Student vizesi yaşam gideri şartı (aylık, en fazla 9 ay). 30 Kasım 2026 ve sonrasındaki başvurular için. TODO: gov.uk'tan dönem başında teyit */

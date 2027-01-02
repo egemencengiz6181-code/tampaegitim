@@ -1,6 +1,8 @@
-"UCAS son başvuru tarihi 13 Ocak, biz geç kaldık." Bu cümle çoğu bölüm için yanlış. 13 Ocak 2027, başvurunuzun diğerleriyle eşit değerlendirilmesinin garanti olduğu son gün. Sistem o gün kapanmıyor. 2027 girişi için ana başvuru dönemi 30 Haziran'a kadar sürüyor, ardından Clearing açılıyor.
+UCAS'ın 2027 girişi için eşit değerlendirme tarihi 13 Ocak 2027, İngiltere saatiyle 18.00, Türkiye saatiyle 21.00. Bu saate kadar ulaşan başvuruları üniversiteler eşit değerlendirmek zorunda. Sonrasında yer kalan bölümlere yine başvurabilirsiniz, ama dosyanızın değerlendirilmesi garanti değil.
 
-Yine de geç başvurunun bir bedeli var: bazı bölümler doluyor, bazı üniversiteler kapıyı kapatıyor ve vize için kalan süre kısalıyor. Bu yazıda 13 Ocak'tan sonra neyin açık kaldığını, yedi üniversitenin geç başvuru kuralını ve Türkiye'den başvuran biri için gerçekçi takvimi anlatıyoruz. Bilgileri Aralık 2026'da UCAS, gov.uk ve üniversite sayfalarından derledik.
+Son tarihi 15 Ekim olan bölümler buna dahil değil: Oxford, Cambridge ve çoğu tıp, diş hekimliği, veterinerlik programı 2027 girişi için başvuruyu 15 Ekim 2026'da kapattı. Diğer bölümlerde ana başvuru dönemi 30 Haziran'a kadar sürüyor, ardından Clearing açılıyor.
+
+Geç başvurunun yine de bir bedeli var: bazı bölümler doluyor, bazı üniversiteler kapıyı kapatıyor ve vize için kalan süre kısalıyor. Bu yazıda 13 Ocak'tan sonra neyin açık kaldığını, yedi üniversitenin geç başvuru kuralını ve Türkiye'den başvuran biri için gerçekçi takvimi anlatıyoruz. UCAS tarihlerini 2 Ocak 2027'de [UCAS'ın duyurusundan](https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546) kontrol ettik; üniversite ve vize bilgilerini Aralık 2026'da derledik.
 
 > **Henüz 13 Ocak gelmediyse:** Son saat İngiltere'de 18.00, Türkiye'de 21.00. Referansınız hazırsa ve seçimlerinizden eminseniz bu tarihe yetişin. Referans eklenmeden başvuru gönderilemiyor.
 
@@ -10,7 +12,7 @@ Yine de geç başvurunun bir bedeli var: bazı bölümler doluyor, bazı üniver
 
 UCAS'a göre her yıl çok sayıda aday bu tarihten sonra başvurup yerleşiyor ve bölümlerin çoğunda hâlâ yer oluyor. Dolan bölümler ise UCAS'ta başvuruya kapatılıyor.
 
-## UCAS son başvuru tarihi geçtikten sonra açık kalan yollar
+## 13 Ocak geçtikten sonra açık kalan yollar
 
 | Tarih (2027) | Ne oluyor? | Kimin için? |
 |---|---|---|
@@ -70,7 +72,7 @@ Lisansa ocakta başlamak da mümkün, ama seçenek daha az. Kent ve Oxford Brook
 1. **Ocak:** Kişisel beyanı ve referansı tamamlayın. Bölümde açık yer olup olmadığını üniversiteye sorun.
 2. **Şubat – mart:** Başvuruyu gönderin. Beş hakkınız dolu ve teklifiniz yoksa 25 Şubat'tan itibaren Extra'yı kullanın.
 3. **Nisan – mayıs:** IELTS'i bitirin. Koşullu teklifin şartlarını tek tek kontrol edin.
-4. **Haziran:** Ana dönem için son ay. 30 Haziran'a kadar gelen başvurulara üniversitelerin 14 Temmuz'a kadar karar vermesi gerekiyor.
+4. **Haziran:** Ana dönem için son ay. 30 Haziran 18.00'e (Türkiye'de 20.00) kadar ulaşan başvurular üniversitelere iletiliyor, sonrakiler Clearing'e giriyor.
 5. **Temmuz:** Diplomayı iletin, depozitoyu yatırın, vize parasını hesapta tutun. Teklif yoksa 2 Temmuz'da Clearing'e bakın.
 6. **Ağustos:** CAS'ı alın ve vizeye başvurun.
 7. **Eylül:** Vize yetişmediyse üniversiteye geç kayıt, ocak girişi ya da ertelemeyi sorun.

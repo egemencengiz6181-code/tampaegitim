@@ -1306,3 +1306,41 @@
     padding: clamp(1.5rem, 1rem + 1.5vw, 2.5rem);
   }
 }
+
+/* ---------- UCAS tarih duyurusu (geçici) ---------- */
+.ucasbar {
+  background: var(--coral-50);
+  border-block: 1px solid var(--line-2);
+}
+.ucasbar__in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem 0.9rem;
+  padding-block: 0.7rem;
+}
+.ucasbar__in > svg {
+  color: var(--coral);
+  flex: none;
+}
+.ucasbar p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+.ucasbar strong {
+  color: var(--ink);
+}
+@media (max-width: 600px) {
+  .ucasbar__in {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    align-items: start;
+  }
+  .ucasbar .textlink {
+    grid-column: 2;
+    justify-self: start;
+  }
+}

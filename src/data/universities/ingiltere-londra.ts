@@ -65,7 +65,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül (yılda tek giriş)' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00 (eşit değerlendirme tarihi)' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Tıp (MBBS)', value: '15 Ekim 2026, 18:00' },
       { label: 'Yüksek lisans', value: 'Başvurular genellikle Ekim’de açılır; popüler programlar kış aylarında dolabilir, Ocak’tan önce başvurmak önerilir' },
     ],
@@ -140,7 +140,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül/Ekim (yılda tek giriş)' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Tıp', value: '15 Ekim 2026, 18:00' },
       { label: 'Yüksek lisans', value: 'Çoğu programda Ekim’den itibaren başvuru dönemleri (round) halinde değerlendirme; erken dönemlerde başvurmak avantaj sağlar' },
     ],
@@ -216,7 +216,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Tıp ve diş hekimliği', value: '15 Ekim 2026, 18:00' },
       { label: 'Foundation', value: 'Doğrudan KCL’ye başvuru; kontenjan dolana kadar, erken başvuru önerilir' },
       { label: 'Yüksek lisans', value: 'Programa göre farklı kapanış tarihleri; bazı programlar Mart–Nisan’da kapanır' },
@@ -291,7 +291,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Başvurular Ekim civarında açılır; programlar kontenjan durumuna göre kapanır, burs için ayrı son tarihler olabilir' },
       { label: 'Burs başvurusu', value: 'Graduate Support Scheme tarihleri genellikle ilkbahardadır' },
     ],
@@ -367,7 +367,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül; bazı foundation programlarında Ocak girişi olabilir' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Tıp ve diş hekimliği', value: '15 Ekim 2026, 18:00' },
       { label: 'Yüksek lisans', value: 'Başvurular genellikle Ekim’de açılır; uluslararası öğrencilerin vize süreci için en geç ilkbaharda başvurması önerilir' },
     ],
@@ -443,7 +443,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Tıp', value: '15 Ekim 2026, 18:00' },
       { label: 'Yüksek lisans', value: 'Başvurular sonbaharda açılır; Bayes programları kontenjan dolunca kapanabilir' },
     ],
@@ -518,7 +518,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Foundation', value: 'Hazırlık merkezinde yılda birden fazla giriş olabilir; doğrudan başvuru' },
       { label: 'Yüksek lisans', value: 'Programa göre; uluslararası öğrenciler için ilkbahar sonuna kadar başvuru önerilir' },
     ],
@@ -594,7 +594,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Eylül; bazı programlarda Ocak girişi' },
       { label: 'Depozito', value: 'Burs indirimi için depozitonun üniversitenin belirttiği tarihe kadar ödenmesi gerekir' },
     ],
@@ -670,7 +670,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Eylül ve bazı programlarda Ocak girişi' },
       { label: 'Portfolyo', value: 'Sanat ve tasarım başvurularında portfolyo değerlendirmesi başvuru sonrası istenir' },
     ],
@@ -744,7 +744,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Eylül ve Ocak girişleri; Ocak girişi için Ekim–Kasım’da başvuru önerilir' },
       { label: 'Vize', value: 'Kabul ve depozito sonrası [CAS](/bilgi-bankasi/cas-nedir) düzenlenir; vizeye en az 2–3 ay önceden hazırlanın' },
     ],
@@ -818,7 +818,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Eylül; bazı programlarda Ocak girişi' },
       { label: 'Portfolyo / mülakat', value: 'Yaratıcı programlarda başvuru sonrası planlanır; çevrim içi yapılabilir' },
     ],
@@ -892,7 +892,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül; bazı programlarda Ocak' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Eylül ve Ocak girişleri; doğrudan üniversiteye başvuru' },
       { label: 'Vize hazırlığı', value: 'Depozito ve CAS sonrası vize başvurusu; banka belgesi için 28 günlük bakiye koşuluna dikkat edin. Destek için [vize danışmanlığı](/hizmetler/vize-danismanligi)' },
     ],
@@ -966,7 +966,7 @@ export const ingiltereLondraUnis: University[] = [
     ],
     calendar: [
       { label: 'Lisans girişi', value: 'Eylül' },
-      { label: 'UCAS son başvuru (2027 girişi)', value: '13 Ocak 2027, 18:00' },
+      { label: 'UCAS eşit değerlendirme (2027 girişi)', value: '13 Ocak 2027, 18:00' },
       { label: 'Yüksek lisans', value: 'Başvurular sonbaharda açılır; MFA gibi rekabetçi programların kapanış tarihleri daha erkendir' },
       { label: 'Portfolyo', value: 'Yaratıcı programlarda başvuru sonrası portfolyo teslimi ve gerekiyorsa çevrim içi mülakat' },
     ],
