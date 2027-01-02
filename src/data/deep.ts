@@ -5,6 +5,7 @@ import { ukVisa, ukWork, ukSummer, ukUcas2027, ukMaintenance, ukTuitionRange, uk
 import { site } from './site'
 import { ukApplyDeadline } from './adLanding'
 import { ukPriceCities, ukSummerPrices, fromPrice } from './schoolPrices'
+import { languageFromByCountry } from './packages'
 
 export type DeepSection = {
   h: string
@@ -57,6 +58,10 @@ function ukLanguageCityRows() {
     return [`[${c.name}](${c.path})`, `${fromPrice(c)!.toLocaleString('tr-TR')} £’dan`, ukLanguageCityFit[c.slug] ?? '']
   })
 }
+
+/** Tampa başlangıç fiyatı ile okulların liste fiyatı farkı (packages.ts > languageFromPrices) */
+const ukFrom = languageFromByCountry.ingiltere
+const ukFromNote = `Aynı sayfada iki farklı başlangıç rakamı görebilirsiniz: **${ukFrom.price!.toLocaleString('tr-TR')} £**, Tampa’nın ${ukFrom.weeks} haftalık dil eğitimi başlangıç fiyatıdır. Tablodaki tutarlar ise her şehirde okulların kendi yayımladığı en düşük liste fiyatıdır; okul, ders saati ve tarih değiştikçe tutar da değişir.`
 
 export const deep: Record<string, Deep> = {
   'yaz:ingiltere': {
@@ -223,7 +228,10 @@ export const deep: Record<string, Deep> = {
       {
         h: 'Şehir karşılaştırması: hangi şehir kime uygun?',
         table: { head: ['Şehir', '4 hafta eğitim', 'Kime uygun?'], rows: ukLanguageCityRows() },
-        p: ['4 haftalık fiyatlar okulların yalnızca eğitim ücretidir; konaklama ayrıca hesaplanır. Okul okul karşılaştırma için [İngiltere dil okulları fiyat listesine](/ingiltere-dil-okullari-fiyat-listesi), şehir seçimi için [İngiltere’de dil okulu için hangi şehir?](/blog/ingilterede-dil-okulu-sehir-secimi) yazımıza bakın.'],
+        p: [
+          ukFromNote,
+          'Tablodaki tutarlar yalnızca eğitim ücretidir; konaklama ayrıca hesaplanır. Okul okul karşılaştırma için [İngiltere dil okulları fiyat listesine](/ingiltere-dil-okullari-fiyat-listesi), şehir seçimi için [İngiltere’de dil okulu için hangi şehir?](/blog/ingilterede-dil-okulu-sehir-secimi) yazımıza bakın.',
+        ],
       },
       {
         h: 'Konaklama',

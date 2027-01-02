@@ -411,7 +411,7 @@ export function ProgramCountry({ programKey }: { programKey: ProgramKey }) {
               <div><dt>Uçuş</dt><dd>{c.flightHours}</dd></div>
               <div><dt>Popüler şehir</dt><dd>{blocks.popularCities.join(', ')}</dd></div>
               {programKey === 'dil' && languageFromByCountry[c.slug]?.price && (
-                <div><dt>Başlangıç</dt><dd>{languageFromLabel(languageFromByCountry[c.slug])}</dd></div>
+                <div><dt>{c.slug === 'ingiltere' ? 'Tampa başlangıç fiyatı' : 'Başlangıç'}</dt><dd>{languageFromLabel(languageFromByCountry[c.slug])}</dd></div>
               )}
             </dl>
           </div>
