@@ -1,6 +1,6 @@
 UCAS'ın 2027 girişi için eşit değerlendirme tarihi 13 Ocak 2027, İngiltere saatiyle 18.00, Türkiye saatiyle 21.00. Bu saate kadar ulaşan başvuruları üniversiteler eşit değerlendirmek zorunda. Sonrasında yer kalan bölümlere yine başvurabilirsiniz, ama dosyanızın değerlendirilmesi garanti değil.
 
-Son tarihi 15 Ekim olan bölümler buna dahil değil: Oxford, Cambridge ve çoğu tıp, diş hekimliği, veterinerlik programı 2027 girişi için başvuruyu 15 Ekim 2026'da kapattı. Diğer bölümlerde ana başvuru dönemi 30 Haziran'a kadar sürüyor, ardından Clearing açılıyor.
+Son tarihi 15 Ekim olan bölümler buna dahil değil: Oxford, Cambridge ve çoğu tıp, diş hekimliği, veterinerlik programında 2027 girişinin son tarihi 15 Ekim 2026'ydı. Diğer bölümlerde ana başvuru dönemi 30 Haziran'a kadar sürüyor, ardından Clearing açılıyor.
 
 Geç başvurunun yine de bir bedeli var: bazı bölümler doluyor, bazı üniversiteler kapıyı kapatıyor ve vize için kalan süre kısalıyor. Bu yazıda 13 Ocak'tan sonra neyin açık kaldığını, yedi üniversitenin geç başvuru kuralını ve Türkiye'den başvuran biri için gerçekçi takvimi anlatıyoruz. UCAS tarihlerini 2 Ocak 2027'de [UCAS'ın duyurusundan](https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546) kontrol ettik; üniversite ve vize bilgilerini Aralık 2026'da derledik.
 
